@@ -1,0 +1,8 @@
+﻿const enexiaMobSprites = {
+
+};
+
+const enexiaNameSprites = {
+
+};
+

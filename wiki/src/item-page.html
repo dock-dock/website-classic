@@ -1,0 +1,67 @@
+<div id="classic-wiki-prototype" data-page="items" data-item-document aria-label="Detail item Nexia Classic">
+  <header class="cw-header"><div class="cw-brand"><span class="cw-crest" aria-hidden="true">⚔️</span><div>NEXIA CLASSIC<small>CATATAN PERLENGKAPAN</small></div></div><a id="item-back" class="item-return" href="monsters.html">← Kembali ke tab sebelumnya</a></header>
+  <div class="item-page-location">Wiki <span>/</span> Detail Item <span>/</span> <strong data-item-title></strong></div>
+  <section id="item-fallback" hidden></section>
+  <section id="item-content">__EQUIP_FRAGMENT__</section>
+</div>
+<style>
+__CLASSIC_STYLE__
+#classic-wiki-prototype[data-item-document] .eq-browser,#classic-wiki-prototype[data-item-document] .eq-mobile-picker{display:none}
+#classic-wiki-prototype[data-item-document] .eq-workspace{display:block;padding:0 28px 28px}
+#classic-wiki-prototype[data-item-document] .eq-content{max-width:1000px}
+#classic-wiki-prototype[data-item-document] .item-return{color:#ddc28a;border:1px solid #a17c3d;border-radius:5px;padding:10px 14px;background:#352818;text-decoration:none;font:500 12px/1.5 'Inter',sans-serif;max-width:100%;text-align:center}
+#classic-wiki-prototype[data-item-document] .item-page-location{padding:19px 28px;font:400 12px/1.7 'Inter',sans-serif;color:#bca98a}
+#classic-wiki-prototype[data-item-document] .item-page-location span{margin:0 9px;color:#7c6138}
+#classic-wiki-prototype[data-item-document] .item-page-location strong{font-weight:500;color:#dfc38f}
+#classic-wiki-prototype #item-fallback{padding:12px 28px 30px;font:400 13px/1.7 'Inter',sans-serif;color:#d5c3a3}
+#classic-wiki-prototype #item-fallback h1{font:600 28px/1.2 'Cormorant Garamond',serif;color:#dfc18b}
+#classic-wiki-prototype #item-fallback a{display:block;padding:12px;border:1px solid #876632;background:#292015;margin-top:10px;color:#d7b97c;text-decoration:none;border-radius:5px}
+@media(max-width:650px){#classic-wiki-prototype[data-item-document] .cw-header{align-items:start;flex-direction:column;gap:17px}#classic-wiki-prototype[data-item-document] .item-page-location{padding:16px}#classic-wiki-prototype[data-item-document] .eq-workspace{padding:0 12px 18px}}
+</style>
+<script>
+(() => {
+  const params=new URLSearchParams(location.search);
+  const requested=params.get('item')||'';
+  const id=params.get('id');
+  const data=window.NexiaWikiItemData;
+  const alternatives=data.variants[requested]||[];
+  let selected=data.equipment[requested] ? requested : null;
+  if(alternatives.length && id) selected=alternatives.find(key=>String(data.equipment[key].ItmId)===id)||null;
+  const escape=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const from=params.get('from')||'monsters.html';
+  const allowed=['index.html','monsters.html','database.html','maps.html','skills.html'];
+  let safeFrom=allowed.includes(from.split('?')[0]) ? from : 'monsters.html';
+  if (window.NexiaWikiRoutes?.web) {
+    const pages={'index.html':'explore','monsters.html':'mobs','database.html':'recipes','maps.html':'maps','skills.html':'skills'};
+    const part=safeFrom.split('?')[0];
+    const query=safeFrom.includes('?') ? safeFrom.slice(safeFrom.indexOf('?')) : '';
+    safeFrom=window.NexiaWikiRoutes.href(pages[part])+query;
+  }
+  const back=document.getElementById('item-back');
+  back.href=safeFrom;
+  back.addEventListener('click',event=>{
+    event.preventDefault();
+    if(history.length<=1) window.close();
+    setTimeout(()=>location.assign(safeFrom),120);
+  });
+  const name=data.names[requested]?.name || data.equipment[selected]?.ItmDescription || requested;
+  document.querySelector('[data-item-title]').textContent=name;
+  document.title=(name||'Detail Item')+' — Nexia Classic Wiki';
+  if(selected) {
+    window.NexiaWikiRequestedItem=selected;
+    data.keys=[selected];
+    document.getElementById('nx-equip').dispatchEvent(new CustomEvent('classic:equip-select',{detail:{key:selected,tab:'overview'}}));
+  } else {
+    document.getElementById('item-content').hidden=true;
+    const panel=document.getElementById('item-fallback');
+    panel.hidden=false;
+    panel.innerHTML=alternatives.length
+      ? '<h1>'+escape(name)+'</h1><p>Ada beberapa definisi item dengan identifier yang sama. Pilih variannya:</p>'+alternatives.map(key=>{
+        const item=data.equipment[key];
+        const url=new URL(location.href);url.searchParams.set('id',item.ItmId);
+        return '<a href="'+escape(url.href)+'">'+escape(item.ItmDescription)+' · Lv. '+item.ItmLevel+' · ID '+item.ItmId+'</a>';
+      }).join('')
+      : '<h1>'+escape(name||'Item belum tercatat')+'</h1><p>Stat item ini belum tersedia di cuplikan database lokal.</p>';
+  }
+})();
+</script>

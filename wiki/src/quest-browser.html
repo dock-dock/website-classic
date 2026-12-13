@@ -1,0 +1,216 @@
+<section class="qd-browser" data-gd-quests hidden aria-label="Katalog quest">
+  <div class="qd-intro"><div><span class="gd-eyebrow">RENCANAKAN PETUALANGANMU</span><h2 data-qd-heading>📜 Daftar Quest</h2><p data-qd-intro></p></div><span class="qd-snapshot">📚 Catatan 17 November 2026</span></div>
+  <div class="qd-filters">
+    <label>🔍 Cari quest atau tempat<input type="search" data-qd-search placeholder="Nama quest, NPC, map…"></label>
+    <label data-qd-category-label>🧭 Jenis quest<select data-qd-category><option value="all">Semua jenis</option></select></label>
+    <label>⚔️ Job<select data-qd-job><option value="all">Semua job</option><option>Warrior</option><option>Rogue</option><option>Mage</option><option>Poet</option></select></label>
+  </div>
+  <div class="qd-layout">
+    <div class="qd-library"><div class="qd-list-heading"><span data-qd-count aria-live="polite"></span><span>Level rendah → tinggi</span></div>
+      <div class="qd-table-wrap"><table class="qd-table"><thead><tr><th>Quest & level</th><th>Tempat memulai</th><th><span class="qd-accessible">Pilihan</span></th></tr></thead><tbody data-qd-list></tbody></table></div>
+      <nav class="gd-pagination" aria-label="Halaman daftar quest"><button type="button" data-qd-prev>← Sebelumnya</button><span data-qd-page></span><button type="button" data-qd-next>Berikutnya →</button></nav>
+    </div>
+    <article class="qd-detail" data-qd-detail aria-label="Detail quest"><header><span class="qd-category" data-qd-tag></span><h2 data-qd-name></h2><div class="qd-badges"><span data-qd-level></span><span data-qd-class></span></div></header><div class="qd-detail-body"><h3>🗣️ Cara memulai</h3><p data-qd-start></p><h3>📍 NPC & lokasi</h3><div class="qd-locations" data-qd-locations></div><h3>📜 Syarat & catatan</h3><p data-qd-notes></p><a data-qd-link target="_blank" rel="noopener">🔗 Buka quest ini</a></div></article>
+  </div>
+  <p class="qd-footnote">📌 Koordinat menunjukkan posisi NPC di map yang tertulis. Beberapa NPC berada di dalam bangunan. Akses wilayah dan quest sebelumnya tetap dapat menjadi syarat tambahan.</p>
+</section>
+<style>
+#classic-guide-browser [hidden]{display:none!important}
+#classic-guide-browser .gd-sections{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 24px;padding-bottom:16px;border-bottom:1px solid #70552d}
+#classic-guide-browser .gd-sections a{display:block;text-decoration:none;font-size:13px;font-weight:600;color:#cdb78f;padding:10px 17px;background:#251d14;border:1px solid #73572b;border-radius:5px}
+#classic-guide-browser .gd-sections a:hover{border-color:#d5ac5e;background:#332718}
+#classic-guide-browser .gd-sections a[aria-current=page]{color:#ffe0a2;border-color:#d4ad5e;background:linear-gradient(120deg,#48351b,#302518);box-shadow:inset 0 -2px #d4ad5e}
+#classic-guide-browser .qd-intro{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:22px}
+#classic-guide-browser .qd-intro h2{font:600 29px 'Cormorant Garamond',serif;color:#efd09a;margin:5px 0}
+#classic-guide-browser .qd-intro p{font-size:13px;margin:6px 0;color:#b7a68a}
+#classic-guide-browser .qd-snapshot{font-size:10px;color:#af9c7d;white-space:nowrap}
+#classic-guide-browser .qd-filters{display:grid;grid-template-columns:minmax(180px,2fr) minmax(150px,1fr) minmax(115px,.7fr);gap:12px;margin-bottom:22px}
+#classic-guide-browser .qd-filters label{font-size:11px;color:#c4ae86;display:grid;gap:6px}
+#classic-guide-browser select{font:inherit;width:100%;min-width:0;background:#211b13;color:#ead6b0;border:1px solid #8b6b32;padding:12px 10px;border-radius:5px}
+#classic-guide-browser .qd-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(280px,1fr);gap:20px;align-items:start}
+#classic-guide-browser .qd-library{min-width:0}
+#classic-guide-browser .qd-list-heading{display:flex;justify-content:space-between;gap:12px;font-size:10px;color:#bfa578;margin-bottom:10px}
+#classic-guide-browser .qd-table-wrap{overflow-x:auto;border:1px solid #806132;border-radius:6px}
+#classic-guide-browser .qd-table{width:100%;border-collapse:collapse;text-align:left;font-size:12px}
+#classic-guide-browser .qd-table th{padding:12px 13px;background:#2e251a;color:#cbb58c;font-size:10px;letter-spacing:.5px;font-weight:500}
+#classic-guide-browser .qd-table td{padding:14px 13px;border-top:1px solid #574327;vertical-align:top;background:#201a13}
+#classic-guide-browser .qd-table tr[aria-selected=true] td{background:#352818}
+#classic-guide-browser .qd-table tr:hover td{background:#2c2217}
+#classic-guide-browser .qd-quest-name{color:#efca8f;display:block;font-weight:600;line-height:1.5;margin-bottom:6px;overflow-wrap:anywhere}
+#classic-guide-browser .qd-level{display:inline-block;color:#b4d4b9;font-size:10px;border:1px solid #4c6147;border-radius:3px;padding:1px 5px;margin-right:5px}
+#classic-guide-browser .qd-job{color:#b6c6e0;font-size:10px}
+#classic-guide-browser .qd-npc{color:#a9cbe1;display:block;font-weight:500}
+#classic-guide-browser .qd-map{color:#b7c5a0;display:block;font-size:11px;margin:3px 0}
+#classic-guide-browser .qd-coord{color:#c6b1d6;font-size:10px;font-variant-numeric:tabular-nums}
+#classic-guide-browser .qd-more{display:block;font-size:10px;color:#af9d7e;margin-top:5px}
+#classic-guide-browser .qd-table button{font-size:11px;padding:6px 8px;white-space:nowrap}
+#classic-guide-browser .qd-detail{position:sticky;top:20px;min-width:0;border:1px solid #b58d42;border-radius:6px;overflow:hidden;background:#211b14;scroll-margin-top:20px}
+#classic-guide-browser .qd-detail header{padding:21px;background:linear-gradient(120deg,#342817,#241d14);border-bottom:1px solid #7c5d2d}
+#classic-guide-browser .qd-category{color:#acc6bd;font-size:11px}
+#classic-guide-browser .qd-detail h2{font:600 29px/1.25 'Cormorant Garamond',serif;color:#f0d19a;margin:12px 0;overflow-wrap:anywhere}
+#classic-guide-browser .qd-badges{display:flex;gap:7px;flex-wrap:wrap;color:#c5d0b2;font-size:10px}
+#classic-guide-browser .qd-badges span{border:1px solid #6d5836;border-radius:4px;padding:3px 7px}
+#classic-guide-browser .qd-detail-body{padding:1px 21px 22px}
+#classic-guide-browser .qd-detail h3{font-size:12px;font-weight:600;color:#e0bc7c;margin:20px 0 9px}
+#classic-guide-browser .qd-detail p{color:#d1c2a8;font-size:12px;line-height:1.85;margin:0}
+#classic-guide-browser .qd-locations{display:grid;gap:7px}
+#classic-guide-browser .qd-location{background:#191710;border:1px solid #514229;border-radius:4px;padding:9px 11px}
+#classic-guide-browser .qd-detail a{display:inline-block;color:#abc7d3;margin-top:20px;font-size:11px;text-decoration:none}
+#classic-guide-browser .qd-detail a:hover{text-decoration:underline}
+#classic-guide-browser .qd-detail a.qd-map-link{display:block;color:#b7d7a3;font-size:12px;margin:5px 0;text-decoration:underline;text-underline-offset:3px}
+#classic-guide-browser .qd-area{display:block;color:#baa885;font-size:10px;margin:3px 0 5px}
+#classic-guide-browser .qd-footnote{font-size:11px;color:#ad9c7d;border-top:1px solid #584428;padding-top:18px;margin:24px 0 0}
+#classic-guide-browser .qd-accessible{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:1000px){#classic-guide-browser .qd-layout{grid-template-columns:1fr}#classic-guide-browser .qd-detail{position:static}#classic-guide-browser .qd-intro{align-items:flex-start;flex-direction:column;gap:5px}}
+@media(max-width:550px){#classic-guide-browser .qd-filters{grid-template-columns:1fr 1fr}#classic-guide-browser .qd-filters label:first-child{grid-column:1/-1}#classic-guide-browser .qd-table th,#classic-guide-browser .qd-table td{padding:11px 8px}#classic-guide-browser .qd-table th:last-child,#classic-guide-browser .qd-table td:last-child{padding-left:0}#classic-guide-browser .gd-sections a{font-size:11px;padding:9px 10px}}
+</style>
+<script type="application/json" id="qd-public-data">__QUEST_DATA__</script>
+<script>
+(() => {
+  const root = document.getElementById('classic-guide-browser');
+  const data = JSON.parse(document.getElementById('qd-public-data').textContent);
+  const find = selector => root.querySelector(selector);
+  const categories = new Map(data.categories.map(row => [row.key, row]));
+  const normalize = value => String(value).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const make = (tag, text, className) => {
+    const node = document.createElement(tag);
+    if (text !== undefined) node.textContent = text;
+    if (className) node.className = className;
+    return node;
+  };
+  let tab = 'buletin', page = 0, selected = null;
+  const perPage = 12;
+  function href(section, key) {
+    const url = new URL(window.NexiaWikiRoutes.href('guide'), location.href);
+    if (section !== 'buletin') url.searchParams.set('tab', section);
+    if (key) url.searchParams.set('quest', key);
+    return url.href;
+  }
+  function remember(key) {
+    history.pushState({...history.state, cwPage:'guide'}, '', href(tab, key));
+  }
+  function locationCard(place) {
+    const node = make('div', undefined, 'qd-location');
+    const link = make('a', '🗺️ ' + place.map + ' →', 'qd-map-link');
+    const url = new URL(window.NexiaWikiRoutes.href('maps'), location.href);
+    url.searchParams.set('city', place.mapKey);
+    url.searchParams.set('x', place.x);
+    url.searchParams.set('y', place.y);
+    url.searchParams.set('npc', place.npc);
+    link.href = url.href;
+    link.setAttribute('aria-label', 'Lihat peta ' + place.map + ', lokasi ' + place.npc);
+    node.append(make('span', '👤 ' + place.npc, 'qd-npc'), link);
+    if (place.area && place.area !== place.map) node.append(make('span', '🧭 Wilayah: ' + place.area, 'qd-area'));
+    node.append(make('span', '📍 (' + place.x + ', ' + place.y + ')', 'qd-coord'));
+    return node;
+  }
+  function select(quest, scroll = false) {
+    selected = quest.key;
+    const category = categories.get(quest.category);
+    find('[data-qd-tag]').textContent = category.icon + ' ' + category.name;
+    find('[data-qd-name]').textContent = quest.name;
+    find('[data-qd-level]').textContent = '🌟 ' + (quest.minLevel === null ? quest.level : 'Lv. ' + quest.level);
+    find('[data-qd-class]').textContent = '⚔️ ' + quest.job;
+    find('[data-qd-start]').textContent = quest.start;
+    find('[data-qd-notes]').textContent = quest.notes;
+    find('[data-qd-locations]').replaceChildren(...quest.locations.map(locationCard));
+    find('[data-qd-link]').href = href(tab, quest.key);
+    root.querySelectorAll('[data-qd-row]').forEach(row => row.setAttribute('aria-selected', String(row.dataset.qdRow === selected)));
+    if (scroll && matchMedia('(max-width:1000px)').matches) find('[data-qd-detail]').scrollIntoView({behavior:'smooth', block:'start'});
+  }
+  function filtered() {
+    const query = normalize(find('[data-qd-search]').value.trim());
+    const category = tab === 'harian' ? 'daily' : find('[data-qd-category]').value;
+    const job = find('[data-qd-job]').value;
+    return data.quests.filter(quest => (category === 'all' || quest.category === category) &&
+      (job === 'all' || quest.job === 'Semua job' || quest.job === job) &&
+      normalize([quest.name, quest.job, quest.start, ...quest.locations.flatMap(place => [place.npc, place.map])].join(' ')).includes(query))
+      .sort((a, b) => (a.minLevel ?? 999) - (b.minLevel ?? 999) || a.name.localeCompare(b.name, 'id'));
+  }
+  function render() {
+    const quests = filtered();
+    const pages = Math.max(1, Math.ceil(quests.length / perPage));
+    page = Math.min(page, pages - 1);
+    find('[data-qd-count]').textContent = quests.length + (tab === 'harian' ? ' kegiatan harian' : ' entri quest');
+    find('[data-qd-page]').textContent = (page + 1) + ' / ' + pages;
+    find('[data-qd-prev]').disabled = page === 0;
+    find('[data-qd-next]').disabled = page + 1 === pages;
+    const list = find('[data-qd-list]');
+    list.replaceChildren();
+    for (const quest of quests.slice(page * perPage, (page + 1) * perPage)) {
+      const row = make('tr');
+      row.dataset.qdRow = quest.key;
+      row.setAttribute('aria-selected', String(quest.key === selected));
+      const info = make('td');
+      info.append(make('span', quest.name, 'qd-quest-name'), make('span', quest.minLevel === null ? 'Level tidak dibatasi langsung' : 'Lv. ' + quest.minLevel, 'qd-level'), make('span', quest.job, 'qd-job'));
+      const location = make('td');
+      const first = quest.locations[0];
+      location.append(make('span', first.npc, 'qd-npc'), make('span', first.map, 'qd-map'), make('span', '(' + first.x + ', ' + first.y + ')', 'qd-coord'));
+      if (quest.locations.length > 1) location.append(make('span', '+' + (quest.locations.length - 1) + ' lokasi lainnya', 'qd-more'));
+      const action = make('td');
+      const button = make('button', 'Lihat →');
+      button.type = 'button';
+      button.setAttribute('aria-label', 'Lihat ' + quest.name);
+      button.addEventListener('click', () => {select(quest, true); remember(quest.key);});
+      action.append(button);
+      row.append(info, location, action);
+      list.append(row);
+    }
+    if (!quests.length) {
+      const row = make('tr'), cell = make('td', 'Belum ada quest yang cocok. Coba kata lain atau ubah filter.');
+      cell.colSpan = 3;
+      row.append(cell); list.append(row);
+    }
+    find('[data-qd-detail]').hidden = !quests.length;
+    if (quests.length && !quests.some(quest => quest.key === selected)) select(quests[0]);
+  }
+  function open(section, push = false) {
+    tab = ['quest', 'harian', 'hunting'].includes(section) ? section : 'buletin';
+    find('[data-gd-bulletin]').hidden = tab !== 'buletin';
+    find('.gd-search').hidden = tab !== 'buletin';
+    find('[data-gd-quests]').hidden = !['quest', 'harian'].includes(tab);
+    find('[data-gd-hunting]').hidden = tab !== 'hunting';
+    for (const link of root.querySelectorAll('[data-gd-section]')) {
+      if (link.dataset.gdSection === tab) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    }
+    if (['quest', 'harian'].includes(tab)) {
+      find('[data-qd-heading]').textContent = tab === 'harian' ? '🌅 Quest Harian' : '📜 Daftar Quest';
+      find('[data-qd-intro]').textContent = tab === 'harian' ? 'Kegiatan yang dapat dikerjakan kembali setiap hari. Pilih quest untuk melihat syarat dan tempat memulainya.' : 'Temukan petualangan berikutnya berdasarkan level, job, dan lokasi NPC pemulai.';
+      find('[data-qd-category-label]').hidden = tab === 'harian';
+      const key = new URLSearchParams(location.search).get('quest');
+      const quest = data.quests.find(row => row.key === key && (tab !== 'harian' || row.category === 'daily'));
+      if (quest && !push) {
+        find('[data-qd-search]').value = '';
+        find('[data-qd-job]').value = 'all';
+        find('[data-qd-category]').value = 'all';
+        selected = quest.key;
+        page = Math.floor(filtered().findIndex(row => row.key === quest.key) / perPage);
+        select(quest);
+      } else page = 0;
+      render();
+    }
+    if (push) remember();
+  }
+  for (const category of data.categories) {
+    const option = make('option', category.icon + ' ' + category.name);
+    option.value = category.key;
+    find('[data-qd-category]').append(option);
+  }
+  for (const link of root.querySelectorAll('[data-gd-section]')) {
+    link.href = href(link.dataset.gdSection);
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+      event.preventDefault(); open(link.dataset.gdSection, true);
+    });
+  }
+  for (const selector of ['[data-qd-search]', '[data-qd-category]', '[data-qd-job]']) {
+    const node = find(selector);
+    node.addEventListener(node.tagName === 'INPUT' ? 'input' : 'change', () => {page = 0; render();});
+  }
+  find('[data-qd-prev]').addEventListener('click', () => {page = Math.max(0, page - 1); render();});
+  find('[data-qd-next]').addEventListener('click', () => {page += 1; render();});
+  root.addEventListener('classic:guide-open', () => open(new URLSearchParams(location.search).get('tab')));
+  open(new URLSearchParams(location.search).get('tab'));
+})();
+</script>

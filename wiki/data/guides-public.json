@@ -1,0 +1,458 @@
+{
+  "source": "Panduan di buletin dalam game",
+  "snapshot": "17 November 2026",
+  "categories": [
+    {
+      "key": "quest",
+      "name": "Quest & Petualangan",
+      "icon": "🧭"
+    },
+    {
+      "key": "job",
+      "name": "Job & Skill",
+      "icon": "✨"
+    },
+    {
+      "key": "mistik",
+      "name": "Mistik & Monster",
+      "icon": "🐉"
+    },
+    {
+      "key": "equipment",
+      "name": "Kreasi & Perlengkapan",
+      "icon": "⚒️"
+    },
+    {
+      "key": "seasonal",
+      "name": "Event & Musiman",
+      "icon": "🏮"
+    },
+    {
+      "key": "world",
+      "name": "Dunia & Informasi",
+      "icon": "🗺️"
+    }
+  ],
+  "articles": [
+    {
+      "slug": "quest-8-raja-naga-final",
+      "title": "Quest 8 - Raja Naga (Final)",
+      "author": "ChokiChoky",
+      "category": "quest",
+      "body": "======================Quest======================\n\n#Kembali Ke Kamar Raja Naga, dan berbicara kepadanya, Beliau akan memberitahukan Pemberontakan Putra Mahkota, anda akan di suru menghentikan Pemberontakan Putra Mahkota, Pergilah Ke Goa Pangeran Cheongui ( Room 10 ) \n#kalahkan Pangeran Cheongui dan Anda akan mendapatkan Mutiara Naga\n# Lapor kembali ke pada Raja Naga dan Anda akan di suru Mengalahkan nya SEKALI LAGI untuk benar-benar mengehntikan pemberontakan Pangeran Cheongui,\n#Setelah Mengalahkan Kembali Ke Kamar Raja Naga dan melaporkan kembali\n#Selamat Anda SUDAH mengyelesaikan Seluruh Quest Istana Bawah Laut dan mendaptkan Reward : Helm Raja Naga"
+    },
+    {
+      "slug": "quest-7-raja-naga",
+      "title": "Quest 7 - Raja Naga",
+      "author": "ChokiChoky",
+      "category": "quest",
+      "body": "=====================Quest======================\n#Pergi Ke Kamar Raja Naga,berbicaralah kepada beliau, dan anda akan d isuru mencari dokumen dari Jenral Ubur2\n#Pergilah ke Goa Jendral Ubur2 (0011,032), Kalahkan Jendral Ubur2,\nanda akan mendapatkan dokumen, lalu Lapor kembali kepada Raja Naga, Raja naga akan memberitahukan bahwa dokumen tidak lengkap\n#kembali ke goa ubur2 dan kalahan momon2 di sana sampai mendapatkan Dokumen Strategi, bila sudah kemabli kepada Raja Naga dan laporkan\n# Anda akan di berikan sebuah reward Cincin Raja Naga\n\n=================Item=====================\nCincin Raja Naga\nDurabilty 50.000/50.000\nAC : -09 Hit : 0 Dam : 0\nVita : 600\nMana : 600\nMight : 1\nWill : 5\nGrace : 1\nWisdom : 10\n\nPeasant lv 90\nBounding Item"
+    },
+    {
+      "slug": "quest-6-raja-naga",
+      "title": "Quest 6 - Raja Naga",
+      "author": "ChokiChoky",
+      "category": "quest",
+      "body": "======================Quest======================\n#Pergilah Ke Kamar Raja Naga, lalu anda akan di suru memburu Jendra Hiu, pergilah ke Goa Jendral Hiu (0030,0141)\n#Sebelum Membunuh Jendral Hiu, kamu harus membunuh Perwira Hiu terlebih dahulu di room 9\n#kembali melapor ke Raja Naga dan anda akan di suru membunuh Jenral Hiu yang asli di room 10\n#setelah berhasil mengalahkannya lapor kembali ke Raja Naga\n\nReward :\n\nPermanent\nVita =500\nMana = 250"
+    },
+    {
+      "slug": "quest-5-raja-naga",
+      "title": "Quest 5 - Raja Naga",
+      "author": "ChokiChoky",
+      "category": "quest",
+      "body": "=======================Quest====================\n\n# Pegilah ke Kamar Raja Naga, lalu bicaralah kepada beliau, maka anda akan di suru menangkap Jendral Putri Duyung, Ineo ,\n\n#Pergilah ke Goa Jendral Putri Duyung (room 10), kalahkan Dia dan nanti akan ada pop up pertanyaan dari Ineo, maka pilihlah, \"Tangkap dia dan bawa ke Raja Naga\", lalu Ineo akan memberitahukan bahwa dia tidak bisa mengikuti kita ke Raja Naga, karena ibu nya sedang sakit, maka pilihlah percaya Ineo, Kamu akan di berikan Dokumen Internal.\n\n# Sayang nya Raja tidak bisa membaca dokumen tersebut karena menggunakan bahasa Inggris, lalu anda akan di suru ke pelabuhan pyungyang( Pantai Barat Jepang ) lalu bicaralah ke NPC penjaga kapal,mintalah dia menerjemahkan dokumen tersebut, maka anda akan di berikan DOkumen Internal Terjemahan, berikan Dokumen tersebut kepada Raja Naga\n\n# Anda Akan di Berikan Reward \" Tongkat Jendral Putri Duyung \"\n\n\n===================Item=====================\n\n\nTongkat Jendral Putri Duyung\n\nVita : 400\nMana : 400\nMight : 5\nWill : 5\nGrace : 5\nMight Reg : 40\n\nBounding Item"
+    },
+    {
+      "slug": "quest-4-raja-naga",
+      "title": "Quest 4 - Raja Naga",
+      "author": "ChokiChoky",
+      "category": "quest",
+      "body": "=======================Quest=====================\n\n#Pegilah temui Raja Naga Laut di Kamar Raja Naga (0076,0061) biacaralah dengan beliau.\n#Anda akan di suru memburu Jendral Kuda Laut di Goa Jendral Kuda Laut (room 10) (0123,0046)\n#setelah membunuh Jendral Kuda Laut anda akan di suru menghabisi smua monster pengikut Jendral, habisi mereka smua sampai tak bersisa, (NB: gk di kasih tau jumlah momon kecil yg harus dikalahkan, karna tiap char random jumlah yg harus di bunuh, jadi kill trus sampe Raja Naga nya bilang selesai)\n#setelah itu anda akan mendapatkan reward berupa cincin mutiara\n\n================= Item=========================\n\nCincin Mutiara\nDurability 300.000/300.000\nAC- 7 Dam 0 Hit 0\nVita:  250\nMana : 200\nMight :  2\nWill  :1\nGrace : 1\n\nPeasant lv 70\nBound Item"
+    },
+    {
+      "slug": "quest-3-raja-naga",
+      "title": "Quest 3 - Raja Naga",
+      "author": "ChokiChoky",
+      "category": "quest",
+      "body": "======================Quest======================\n\n# pergilah bertemu Raja Naga Laut di Kamar Raja Naga, Bicaralah dan Anda akan di suru mengalahkan Jendral Muneo ( Goa Jendral Gurita )\n(0113,0130)\n\n# Kalahkan Jendral Muneo ( room 10 )\n#kembali Lapor Kepada Raja Naga , Bicaralah dan anda akan mendapatkan reward\n#Anda akan di berikan reward  Tombak Muneo\n\n============== Item ======================\nTombak Muneo\nDurabiliy : 350.000/350.000\nDamage : S : 100m120\n                 L : 100m 120\nAC : 0  Hit : 0 Dam : 2\nMight : 5\nWill : 5 \nGrace : 5\nMight req : 40\n\nPeasant lv 60\nBounding weapon"
+    },
+    {
+      "slug": "quest-2-raja-naga",
+      "title": "Quest 2 - Raja Naga",
+      "author": "ChokiChoky",
+      "category": "quest",
+      "body": "==================Quest====================\n\n# Pergilah Ke Kamar Raja naga (0077,0061) Bicaralah kepada Beliau,\nlalu anda akan di suru mencari Jendral Kepiting ( goa kepiting room 10) (0030,0001)\n\n# setelah Anda mengalakan Jendral Kepiting akan ada pop up dan pilihlah \"Ikutlah denganku menghadap Baginda\"\n\n# setelahnya kembali ke Kamar Raja Naga , setelah selesai beribacara maka anda akan di berikan reward Hidangan Laut"
+    },
+    {
+      "slug": "quest-1-raja-naga",
+      "title": "Quest 1 - Raja Naga",
+      "author": "ChokiChoky",
+      "category": "quest",
+      "body": "====================Quest=======================\n\n# Pergilah ke Kamar Raja Naga (0076,0061) Bicaralah dengan Raja Naga, Maka Anda akan di suru membunuh Jenral Bokhong di Gua Jendra Ikan Buntal ( room 2 kalo gk salah warna merah/coklat)\n\n# Bokhong drop Surat Rahasia Putra Mahkota \n\n# kembali lagi kepada Raja Naga Laut , lapor kepada beliau , lalu anda akan di berikan reward +1 Stat  PILIH : Kekuatan ( Otot ), Kelincahan (Pesona/Grace) , Kecerdasan (will/otak)"
+    },
+    {
+      "slug": "membuat-ramuan-istana-naga-cincin-putr-iduyung",
+      "title": "Membuat ramuan istana naga/cincin putr iduyung",
+      "author": "ChokiChoky",
+      "category": "equipment",
+      "body": "===================Quest=======================\n\n# Cincin Putri Duyung\n    Langkah awal, pergilah ke Jepang, gunakan tiket kapal , bebas mau brp aja haha, lalu, pergilah ke Pantai Timur Jepang. koodinat (0037,0194) Pintu masuk Istana Naga , lalu pergi ke Kamar Raja Naga ( 0067,0061) lalu bicara kepada NPC Wanita Zazen ( kiri atas ) , maka anda akan di suru mengumpulkan beberapa item untuk membuat ramuan\n\n1. Capit Kepiting ( Goa Jendra Kepiting koordinat 0030,0001)\n2. Cangkang Kepiting ( Goa Jendral Kepiting)\n3. Kaki Gurita ( Goa Jendral Gurita koordinat 0113,0130)\n4. Ekor Kuda Laut ( Goa Jendral Kuda Laut koordinat 0123,0046)\n\n# Setelah mengumpulkan Item yang di perintahkan, kembalilah kepada NPC Wanita Zazen untuk melaporkan nya, Maka Anda akan di berikan hadiah Cincin Putri Duyung \n\n#NB : Anda bisa membuat ramuan istana naga sekali lagi dalam kurun waktu 3 hari, kembalilah apa bila ingin membuat lagi (kyknya bisa dpt 1 lg cicin putri duyung)\n\n======================Stats Item====================\n\n\n# Cincin Putri Duyung\nDurability 100.000/100.000\nAC : -7   Hit : 3   Dam : 3\nVita : 200\nMana : 250\nMight : 1\nWill : 1\nGrace : 1\nHealing : 10\nLevel 36 \nBounding Item"
+    },
+    {
+      "slug": "syarat-grade-1-revisi",
+      "title": "Syarat Grade 1 Revisi",
+      "author": "skai",
+      "category": "job",
+      "body": "Bahan2 Grade 1\n1 Biji Emas Maze\n1 Bunga Natal\n1 Hati Mistik\n1 Kunci Kehidupan ( 8 macam kunci element)\n5 Esen Zibong\n10 Kompas Kayu\n1 Baju Raja\n\nSyarat2 Grade 1\nPetualangan Kecil 25\nSudah Menikah\nSudah Mencapai Kesaktian Tinggi\nMencapai Keahlian Jago\nKarma Yang cukup Kuarsa/Topaz\nBawa Exp 2m waktu ambil Quest Grade 1\n\nBaju Grade 1 = 50jt exp / 500jt exp Lupa\nSkill Grade 1 = 25k coin/ 250k coins Lupa\n\nThanks ,,,"
+    },
+    {
+      "slug": "mistik-cave",
+      "title": "Mistik Cave",
+      "author": "Cher",
+      "category": "mistik",
+      "body": "Rabbit - Lv 25\nMonkey - Lv 32\nDog - Lv 39\nRooster - Lv 46\nRat - Lv 53\nHorse - Lv 60\nOx - Lv 66/67\nPig - Lv 73\nSnake - Lv 81\nSheep - Lv 88\nTiger - LV 95"
+    },
+    {
+      "slug": "q-kwansae",
+      "title": "Q Kwansae",
+      "author": "Cher",
+      "category": "equipment",
+      "body": "Quest Kapak Kwan Sae\n\n1. Karakter telah mencapai level 75\n\n2. Klik NPC di perkemahan kaming di kiri atas\n\n3. NPC akan meminta barang-barang sebagai berikut: 2 pasang Kunci Baja (carilah di goa besi),\nPedang Salju, Pedang Es (lihat quest Pedang Es), Pedang Kayu Berapi (lihat quest Pedang Kayu Berapi)\ndan sepasang Pedang Besi.\n\n4. Setelah barang-barang tersebut diambilnya, maka Anda akan diperintahkan untuk menaruh 4buah amber di 4 titik yang berlainan di sebuah rumah kosong di Nagnang.dengan koordinat 0119 , 0135 \nUntuk menaruh 4batu amber ini harus berurutan.\n\n5. Pertama jatuhkan batu amber merah di 27, 101. Kedua jatuhkan\nbatu amber putih di 24, 104. Ketiga jatuhkan batu amber kuning di 30, 103. Keempat\njatuhkan batu amber kusam di 26, 103. Kalo kita perhatikan bahwa keempat titik tersebut\ndi tiap sudut yang berbeda dan di 4 kotak yang berbeda.\n\n6. Setelah itu Anda akan diperintahkan untuk bertemu dengan NPC di hutan belantara\n\n7. NPC tersebut berada di goa tempat Anda menemukan Kunci Baja\n\n8. Katakan \"Kwan Sae\", maka NPC akan meminta 7 buah es murni\n\n9. Untuk mendapatkan es murni, bawalah es kepada NPC di Dong Buya dengan koordinat berkisar\n103,88. FYI, saya pernah membuat 1 es murni dengan menghabiskan 53 es.\n\n10. Setelah Anda membawa 7 buah es murni tersebut kepada NPC Goa Besi, Anda akan mendapatkan\nlegenda \"Pemberkatan Kwan-Sae\" dan sebuah Kapak Kwan-Sae."
+    },
+    {
+      "slug": "petcil-mistik",
+      "title": "petcil mistik",
+      "author": "Annunciata",
+      "category": "mistik",
+      "body": "ke Jadespear buya 56 122 atau Pelatih Hut kugnae 88 147\nketik cari dan ketik selesai\n\nBos Petualangan Kecil\n\nMistik\n\n1. Gerhana, Kelinci Mistik\n2. Kingkong, Monyet Mistik\n3. Ankra, Anjing Mistik\n4. Zek, Ayam Mistik\n5. Rattusk, Tikus Mistik\n6. Garok, Kuda Mistik\n7. Todra, Lembu Mistik\n8. Rongg, Babi Mistik\n9. Suta, Ular Mistik\n10. Raga, Domba Mistik\n11. Jagra, Harimau Mistik\n\nMistik PK\n\n1. Kelinci Pelindung , Kelinci Mistik PK\n2. Monkra , Monyet Mistik PK\n3. Canrok, Anjing Mistik PK\n4. Grand Peco, Ayam Mistik PK\n5. Chitterlord, Tikus Mistik PK\n6. Lodra, Kuda Mistik PK\n7. Gadra, Lembu Mistik PK\n8. Boroz, Babi Mistik PK\n9. Medusa, Ular Mistik PK\n10. Laru, Domba Mistik PK\n11. Rakta, Harimau Mistik PK"
+    },
+    {
+      "slug": "quest-rally-5",
+      "title": "Quest Rally 5",
+      "author": "ChokiChoky",
+      "category": "quest",
+      "body": "Petunjuk 5 :\n\nPegi ke Mueseu Pantai Dae (berada di pojok kanan atas map) lalu beli taring naga darinya dengan memilih Petunjuk 5.\n\nLalu Anda akan di suru pergi ke Hutan Belantara koordinat (0207,0134) Di kediaman Soo dan katakan \"Transformasi\".\n\nLalu Anda akan di suru pergi untuk menemui Namu di Hutan Belantara koodinat (0216,0138) dan katakan \" Ular \" , di suruh membunuh 30 Ular Piton di Goa Ular Buya Room 4-5 dan membawa 14 Daging Ular Segar , kembali melapor dan akan di berikan 10 Essen Api, lalu Anda akan di suru ke Kediaman Bul koordinat ( 0214,0145 ) dan katakan Berapi , Belilah Logam Karat seharga 1keping/ 10k Coin daripadanya, Belilah beberapa untuk di kerasikan 1 Essen Api + 1 Logam Karat = Logam Berapi.\nNB: beli logam karat selalu dengan mengatkan \"Berapi\", Bisa Gagal.\n\nLalu pergilah ke Kediaman Kumsok koordinat ( 0201,0139 ) , lalu katakan \"Penjudi\" maka anda akan di suru mengalahkan penjudi di Lembah Sanhe koodinat ( 0003,0048) Klik lah dan mulailah berjudi, 1 putaran seharga 1k coin , ( hati-hati bisa kalah banyak , kalo menang dapet 50k coin ).\n\nSetelah menang Anda akan di suru pergi ke Kediaman Tang koodinat  ( 0204,0145 ), Katakan \" Petunjuk \" , Maka akan di minta 5 Batu Opal ( Cari di Goa Hijau, Drop dari Tengkorak Hijau )\n\nKembali Melapor Selamat dan Anda akan di berikan Titik Ilbon , 350k Coin, 250jt exp dan sejumlah karma.\n\nKreasikan Titik Ilbon + Pisau Ilbon Bulan + 2 Mika = Pisau Ilbon Matahari.\n\nIstirahat 24jam (Karna Quest Rally 6 blm di Implementasikan maka tunggu Update Selanjut nya dari GM Nexia)\n\nSekian dan Trima Kasih"
+    },
+    {
+      "slug": "quest-rally-4",
+      "title": "Quest Rally 4",
+      "author": "ChokiChoky",
+      "category": "quest",
+      "body": "Petunjuk 4 : Setelah menunggu 24 jam maka kamu harus pergi ke perkemahan Nagnang, pergilah ke Toko Daging di selatan Nagnang koodinat (0034,0129) Katakan \"Misteri\", maka anda akan di suru pergi menemui NPC  selanjutnya dalam waktu 1 jam\n\nPegilah ke Perpustakaan Kugnae di Dekat Istana Kugnae (untuk memasukinya anda harus membawa item \" Legenda \" (Bisa di beli di NPC perpustakaan Buya) dan 13 Barang Tua ( bisa di dapat dari hasil gagal kreasi Jeruk Batu + Obsidian) beli di toko perhiasaan S Buya lalu klik NPC di tengah perpustakaan Kugnae, setelahnya kembali melapor ke Toko Daging Nagnang dan katakan \"Gudang\"\n\nLalu pergilah ke penenun wanita di Nagnang (toko baju wanita Nagnang) (0019,0119) katakan \"Akar\", akan di suru untuk membawakan 1 Ranting Pohon Perak dan 20 Akar Gingseng, item terebut di dapat dari hasil menebang pohon.Cara mendapatkan item tersebut adalah pergi ke hutan belantara lalu mrmbeli kapak kayu di rumah Tukang Kayu Splinter dan pergi ke celah Hutan Kayu ( ada di sebelah barat Kuil JuJak) NB: beli lbh banyak kapak kayu sblm nebang, karna kapak kayu nya lemah banget bwt nebang dan smua item tsb ad chance drop gk selalu berhasil. Setelah semua sudah di dapat kembali lagi ke NPC toko baju Nagnang dan katakan \"Akar\" lagi.\n\nAnda akan di suru pergi ke penenun pria di bawah toko nya lalu katakan \"Titik Petunjuk\" (Pastikan Quest di perbaharui), maka akan di suru pergi ke Jepang, temukan satu koordinat terdiri dari 6 digit angka. Yang satu ruasnya adalah kombinasi 1,5 & 6 , Koordinat ini terdapat di Istana Biru di timur Kota Jepang (x1x9,xxx4) , lalu akan muncul pop up di jendela anda, setelahnya kembali ke Nagnang\n\n Pegi ke Pandai Besi Nagnang dengan menaiki kuda dan membawa uang 10k coin, lalu katakan \"Tenaga\".\n\n Anda akan di suru menemukan seorg pencerita di utara Nagnang, di koordinat (0026,0026) lalu katakan \" Petunjuk\" , maka anda akan di suru membunuh 100 tupai dan 100 kelinci dalam waktu 1 jam,setelahnya lapor kembali kepada NPC tsb, maka anda akan di berikan Petunjuk 5 , Titik Ilbon, sejumlah uang, karma dan exp.\n\nKreasikan pisau ilbon bintang : Titik Ilbon + Pisau Ilbon Bintang + 2 mika = Pisau Ilbon Bulan\n\n\n Tunggu lagi 24 jam untuk melanjutkan Quest Rally 5"
+    },
+    {
+      "slug": "quest-rally-3",
+      "title": "Quest Rally 3",
+      "author": "ChokiChoky",
+      "category": "quest",
+      "body": "Petunjuk 3 :\n\nSetelah menunggu 24 jam, bacalah petunjuk 3\nAnda akan di suru mewarnai baju dengan warna Sute\nlalu pergi ke perkumpulan mage di buya/kugnae lalku katakan \"Sute\"\n\nsetelah itu pergi ke arena di pyungyang kordinat (0112,006) lalu katakan \"sute\" maka akan ad penjelasan dr NPC, setelah baca, katakan \"Sute\" lagi ke NPC nya, maka anda akan di suru untuk membunuh 3 hantu sihir dan 3 hantu Biru di goa Hantu Buya (atas kuil mage) \nNB : dr awal masuk sampe pintu akhkir gk bole bunuh mahkluk lain, kalo gk d suru lapor balik ke arena pyungnyang untuk minta quest bunuh lagi\n\nsegera lapor balik ke NPC arena pyungyang dgn katakan \"Sute\"\nlalu anda di suru mencari seseorang NPC di penjara pyungyang koordinat (0010,0049) Sebelum masuk anda harus di buff ASV (Armor,Santuary,Valor) minta player lain klo job bkn mage & poet , setelah itu masuk dan katakan \"Kekuatan Tubuh\" maka anda akan di suru pergi ke pandai besi Lembah Sanhe Lalu katakan Besi kepada NPC pandai besi, maka Anda akan di suru membunuh bebrapa mahluk di Goa Besi Hutan Belantara serta membawa 2 buah kunci baja (di berikan waktu 1 jam untuk menyelesaikan tugasnya)\n\nsetelahnya anda akan di suru untuk pergi ke pacuan kuda Dongbuya kordinat (0133,0023) NPC nya ad di pojok kiri atas, lalu katakan Petunjuk lalu anda akan di suru bertemu dengan NPC di Perkemahan Kaming \nNB: bawa naskah Kuning di dlm room pacuan kuda , karna gk bs pake skill, kmrn bug gk bs keluar lewat portal \n\nPergi ke perkemahan kaming lalu pergi kepada NPC quest Siluman Es dengan membawa seorang WARRIOR yang memakai pedang Do , lalu Katakan Rally, maka anda akan di berikan Petunjuk 4 dan Titik Ilbon\n\nKreasikan Titik Ilbon + Pisau Ilbon Kabut + 2 Mika = Pisau Ilbon Bintang\n\nlalu tunggu 24 jam real time untuk melanjutkan Quest Rally ke 4"
+    },
+    {
+      "slug": "quest-rally-2",
+      "title": "Quest Rally 2",
+      "author": "ChokiChoky",
+      "category": "quest",
+      "body": "Petunjuk 2 :\n\nsetelah menunggu 24jam realtime .Bawa 10 daging kelinci segar kepada NPC tambang di Huntan Belantara (kordinat 215,35) kalo gk slh. katakan \"Lanjut\" maka anda akan di berikan Petunjuk 2 (bacalah)\n\nlalu bawa 50 mawar  (cari di semak2 bulak balik aja) dan cincin nikah  kepada NPC Museum Buya lalu katakan \"cinta\" maka 50 mawar dan cincin nikah akan di ambil \n\nlalu anda akan di suru mencari teman kelinci nya di Pantai Dae (kelinci warna hitam di jembatan kanan tengah) maka anda akan di suru mencari petunjuk di bukit 2\n\nlalu di bukit 2 jalan ke kordinat 0021,0027 maka akan ada pop up pertanyaan random ( kalau salah di suru tunggu selama 1 jam realtime)\npertanyaan yg muncul diantaranya :\n1. lv berapa untuk masuk ke goa mitik babi non PK (lv 72)\n2.berapa lama kita bisa menikah setelah bertunangan ( blm tau jawabanya pake hari apa pake menit )\nsisa pertanyaannya yg lain gk tau\n\nlalu anda akan di suru pergi ke celah guol di pantai dae (jalan arah harimau cua rua ) di situ ada NPC dkt Batu besar, klik NPC nya\nanda akan di minta untuk membunuh 4 Hantu Hijau ( Goa Hantu Hitam Buya ) dan membawa 2 Mandau besi, setelah itu kembali ke NPC nya dan akan di berikan Titik Ilbon dan petunjuk 3\n\nKreasikan Pisau Ilbon + Titik Ilbon +2 mika maka jadi Pisau Ilbon Kabut\n\ntunggu lah 24 jam realtime untuk Quest Rally 3"
+    },
+    {
+      "slug": "quest-rally-1",
+      "title": "Quest Rally 1",
+      "author": "ChokiChoky",
+      "category": "quest",
+      "body": "Petunjuk 1 :\nPegi ke Pantai Dae cari NPC Kakek Roki (hati2 kena HF harus deket pas mau ngomong ) maka di suru membawa 30 daging ular segar dan coin 5000  (cari di room 4-8 goa ular Buya ) kembalilah dan berikan daging ular segar,\nmaka anda akan di suru ke Desa Sesi (bayar 100k ke sana )\n\nDi Desa Sesi ,pegi ke Rumah Tahun Baru (0016,0030) Anda akan di berikan Petunjuk 1 , Bacalah petunjuk 1 tersebut\n\nLalu di suru ke Huntan Belantara, kerumah Tukang Kayu Splinter ( di atas Kuil JuJak sebalah kanan ada rumah ) ,bicara kepada Splinter ,maka Anda akan di suru membunuh 2 Serigala Petir dan 2 Serigala Putih ( Goa Rubah Buya ), Bawalah 2 Batu Kecubung dan 2 batu baiduri berikan kepada Splinter setelah membunuh sergiala tersebut\n\nlalu, Anda akan di suru ke Kedai Haeng yang berada di Desa Kutub, Lalu Katakan \"Emas\" ( Bawa 10 Biji Emas ) maka Biji Emas akan di ambil lalu di berikan waktu 1 jam realtime untuk mencari Petunjuk di Bukti (Mitik kanan ,Celah Bukit 1-5 , Huntan Bukit , lalu ke Bukit, cari Bukit 2 ( dari bukit 1 : kanan 4x atas 1 x sampai ketemu bukit 2) Lalu nanti ada Lingkaran sihir , injek nanti keluar Pop Up (0018,0015)\n\nSetelah itu, Pergi ke Orge yang berada di Hamyong Namdo ( goa sblm masuk room bandit ) katakan \" Petunjuk\" maka petunjuk 1 anda akan di ambil\n\nseleah itu pergi ke Nagnang kordinat (0117,0072) drop amber di sana, maka pisau ilbon akan di berikan,\n\nIstirahat 24jam setelah itu,\n\nNPC selanjut nya ada di Huntan Belantara tempat tambang ketik \" Lanjut \" maka syarat selanjutnya akan di berikan. Sabar kerjain nya per hari wkwkw"
+    },
+    {
+      "slug": "q-bangyin-revisi",
+      "title": "Q Bangyin REVISI",
+      "author": "Kopi",
+      "category": "quest",
+      "body": "Credit : Kxygol... Thank You udh bantu\n\nSTART :\n\nPergilah bertemu NPC Toko Baju Tipis di Perkemahan Kaming\nKoordinat: X 13 Y 21.\n\n1. Katakan 'enigma'\n\n2. Lalu bawa 9 daging\n- Daging Kelinci = 13\n- Tikus = 13\n- Serigala = 13\n- Ayam = 13\n- Kuda = 13\n- Sapi = 13\n- Babi = 13\n- Ular = 13\n- Harimau = 13\n\n3. Kreasi 7 daging jadi Enigma Dish (BISA GAGAL SIAPKAN SET LEBIH DARI SATU)\n- Tikus = 12\n- Serigala = 12\n- Kuda = 12\n- Sapi = 12\n- Babi = 12\n- Ular = 12\n- Harimau = 12\n\n4. Cari Tuan Du di Gunung Du - kutub utara\n- keluar rumah, kiri atas.\n- next room terus sampai Celah Utara\n- harus sudah bawa 4 macam bulu dan kulit\n1. Bulu Rubah = 2\n2. Bulu Beruang = 2\n3. Kulit Harimau = 2\n4. Kulit Harimau Merah = 2\n\n5. Berikan enigma dish ke Tuan Du\n\n6. Setelah itu diminta untuk ke Bukit Du\n- masuk ke Goa yg dibawah kanan NPC Tuan Du.\n\n7. Di Bukit Du, ada NPC dan berikan Semangka\n\n8. Koordinat di Bukit Du (Ikuti Koordinat dibawah):\n-0009, 0004 \n-0005, 0008 \n-0014, 0013 \n-0009, 0019\n\n9. Warp ke Ruang Du\n- Klik Box kanan atas\nKalau mau keluar ikuti koordinat dibawah untuk kembali ke Bukit Du:\n-0009, 0006\n-0006, 0013\n-0013, 0013\n\n10. Di Bukit Du lagi\n- di NPC ketik Bangyin\n- dan di minta siapin coin 5760 (HARUS PAS 5760 DI KARAKTER, TIDAK BOLEH LEBIH)\n\n11. Lalu ikuti koordinat di nomor 8 untuk masuk ke Ruang Du lagi\n- klik Box kiri Bawah di ruang du\n\n12. Lalu diminta ke Desa Kutub - Kutub Utara:\n- Cara ke Desa Kutub = 2 room sebelum Gunung Du di nomor 3 ada jembatan naik keatas. (jembatan ini menuju desa kutub, masuk room 1 - 6, di room 6 naik terus keatas NR langsung room 10, room 10 naik atas NR ke Desa Kutub)\n\n13. Di Desa Kutub koordinat 004 006 untuk masuk ke Kutub Utara\n- di Kutub Utara ke koordinat 004 013.\n\n14. Lalu di minta ke Kugnae\n- Gate U Kugnae ke keanan, koordinat 0136 0014 masuk ke tempat NPC Maru dan klik NPC Maru.\n\n15. Bawa Kulit hewan\n- Bulu Beruang = 2\n- Bulu Rubah = 2\n- Kulit Harimau = 2\n- Kulit Harimau Merah = 2\n\nDrop Kulit Hewan HARUS SESUAI PERATURAN DIBAWAH, DROP SEMUA PAKAI SHIFT + D, TIDAK BOLEH DROP SATU HARUS SMUA 2pcs DAN HARUS DITENGAH KOTAK\n\n-Ruang Pertama - Kanan Bawah - Bulu Beruang\n-Ruang Kedua - Kiri Atas - Bulu Rubah\n-Ruang Ketiga - Kanan Atas - Kulit Harimau\n-Ruang ke Empat - Kiri Atas - Kulit Harimau Merah\n\n16. Dan diSummon ke Kaming ke NPC Baju, katakan \"Bangyin\" dan dapat barang\n- 10 'Kayu Ginko'\n- 4 'Kepingan Kayu'\n- Kertas Bangyin\n\n17. Setelah itu ke Lembah Sanhae koordinat 033 007 bawa\n- 10 'Kayu Ginko'\n- 4 'Kepingan Kayu'\n- Kertas Bangyin\n\n18. Buka Surat Bangyin, trus ke 'koordinat' dibawah sampai popup\n- nagnang = '0103 0083'\n- Kugnae =  '0031 0100'\n- Hutan Belantara = '0054 0082'\n- Desa Kutub = 0009 0060 (nomor 12)\n\n19. Setelah itu masuk kuburan bangyin (disummon otomatis)\n- drop surat bangyin ditengah dan katakan enigma.\n\n20. Lalu pergi mistik timur\n- Bukit Mistik c_LWUQQLZinat 0022 0037 dan katakan 'enigma'\nkreasi\n- KeR^KV^QZQigma (dapat dari kuburan bangyin)\n- Topas 2\n- Mica 2\nBISA GAGAL\n\n21. Setelah itu jadi Naskah Enigma, balik lagi ke Kakek di Bukit Mistik, Lalu Katakan \"Rubah/Beruang/Harimau/Harimau Merah sampe diambil Naskahnya.\n\n22. Setelah itu bunuh diri jadi Roh, temuin Nenek Deluge (quest bunuh rubah ekor sembilan)\n\n23. Terkahir ke Rumah yang mau ke peta di kugnae, ada kakek dan bawa\n- belati rentet\n- klik npc kakek, nanti disummon ke ruangan bangyin\n- drop belati renter pas ditengah karpet\n- otomatis ke summon ke mitic\n\nSELESAI"
+    },
+    {
+      "slug": "mistik-pk",
+      "title": "Mistik PK",
+      "author": "Cher",
+      "category": "mistik",
+      "body": "Mistic PK\n- Kelinci = Level 56\n- Monkey = Level 63\n- Dog/Anjing = Level 70\n- Rooster/Ayam = Level 77\n- Rat/Tikus = Level 84\n- Horse/Kuda = Level 92\n- Ox/Sapi = HP 30k / MP 15k\n- Pig/Babi = HP 60k / MP 30K\n- Snake/Ular = HP 90k / MP 45K\n- Sheep/Domba = Min HP 120K / Mp 60K\n- Tiger/Macan = HP 150K / MP 75K"
+    },
+    {
+      "slug": "pedang-iga-ninja-tara-cloths",
+      "title": "Pedang Iga Ninja & Tara cloths",
+      "author": "ChokiChoky",
+      "category": "equipment",
+      "body": "Hutan Jepang\n\nYa : Pisau Daging\nButo ijo :\nBoar :\nRakun : Bulu Rakun\nRubah Perak : Bulu Rubah Perak\nMonyet Jepang : Bulu Monyet\n\nTara Cowo : Bulu Monyet + Bulu Rubah Perak + Pisau Daging\nTara Cewek : Bulu Monyet + Bulu Rubah Perak + Bulu Rakun + Pisau Daging\n\nJepang\n\nIga Ninja Ma : Racun Iga Ninja (0019,0148)\nIga Ninja Su : Piaw Ninja (0014,0178)\nIga Ninja Young : Besi Naga Hitam (0043,0009)\nIga Ninja Byung : Sepotong Pedang (0164,0111)\nIga Ninja Hwa : Simbol Iga Ninja ( 0087,0158)\n\nPedang Iga Ninja : Racun Iga Ninja + Piaw Ninja + Besi Naga Hitam + Sepotong Pedang + Simbol Iga Ninja\n\nNB : Pedang Iga Ninja tidak dapat di perbaiki\nHati-Hati Kreasi ada kemungkian GAGAL, siapkan beberapa set"
+    },
+    {
+      "slug": "pedang-kayu-berapi",
+      "title": "pedang kayu berapi",
+      "author": "ChokiChoky",
+      "category": "equipment",
+      "body": "1. Bicaralah dengan NPC Pandai Besi di Dong Buya\n2. Carilah \"Kendi Air Suci\" drop dari Wartog di Goa Ular\n3. Pergi ke Pyongyang, Berikan Kendi Air Suci kepada Pohon Petir (0008 , 00260)\n4.Tukarkan Kendi Air Suci dengan Kayu Petir kepada Pohon Petir\n5.Kembali dan bicara kepada NPC Pandai Besi di Dong Buya\n6. Dan Selamat anda berhasil membuat Pedang Kayu Berapi ( Di gunakan untuk quest Kapak Kwan-Sae"
+    },
+    {
+      "slug": "bangyin",
+      "title": "BANGYIN",
+      "author": "Cher",
+      "category": "quest",
+      "body": "Syarat Level : 60\n\nPergilah bertemu NPC Toko Baju Tipis di Perkemahan Kaming\nKoordinat: X 13 Y 21.\n\n1. Katakan 'enigma'\n2. Lalu bawa 9 potongan daging, masing-masing 12pcs.\n- Daging Kelinci, Tikus, Serigala, Ayam, Kuda, Sapi, Babi, Ular, Harimau.\n3. Cari Tuan Du di Celah Utara, Artic Land.\n4. Campur1kan 7 daging masing-masing 12pcs: Tikus, Ular, Babi, Sapi, Harimau, Kuda, Serigala --> Kreasi ke \"enigma dish\".\n5. Lalu pergi ke Gunung Du, dan berikan enigma dish.\n6. Setelah itu diminta untuk ke Bukit Du, masuk ke Goa yg deket NPC setelah kasih enigma dish.\n7. Di Bukit Du, ada NPC dan berikan Semangka\n8. Koordinat di Bukit Du (Follow Coordinatenya):\n-0009, 0004 \n-0005, 0008 \n-0014, 0013 \n-0009, 0019\n9. Warp ke Ruang Du Klik Box kanan atas., Kalau mau keluar ikutin coor dibawah buat balik ke Bukit Du:\n-0009, 0006\n-0006, 0013\n-0013, 0013\n10. Balik ke Bukit Du, ke NPC ketik Bangyin, dan di minta siapin coin 5760.\n11. Setelah itu follow poin 8 buat masuk ke Ruang Du untuk klik Box kiri Bawah.\n12. Lalu diminta ke Desa Kutub - Kutub Utara:\n-Cara ke Desa Kutub --> Cave t4 Santa, sebelum ke t4 santa naik keatas, ikutin jalan aja sampai desa kutub, NR ke Kiri Atas dan sampe ke kutub utara.\n13. Di kutub utara, ke coor 0003, 0013.\n14. Lalu di minta ke Kugnae coor 0136, 0014 dan klik NPC Maru.\n15. Bawa Kulit hewan:\n-Ruang Pertama - Kanan Bawah - Bulu Beruang\n-Ruang Kedua - Kiri Atas - Bulu Rubah\n-Ruang Ketiga - Kanan Atas - Kulit Harimau\n-Ruang ke Empat - Kiri Atas - Kulit Harimau Merah\n16. Dan diSummon ke Kaming ke NPC Baju, katakan \"Bangyin\"\n17. Setelah itu ke Lembah Sanhae bawa: 10 Kayu Ginko, 4 Kepingan Kayu, dan Kertas Bangyin.\n18. Buka Surat Bangyin:\n-NN 0103, 0083\n-KUG 0031, 0100\n-HB 0054, 0082\n-D. Kutub 0009, 0060\n19. Setelah itu masuk kuburan, drop surat bangyin dan katakan enigma.\n20. Lalu pergi ke Mistik Timur - dan ke Kanan (Bukit Mistik), cari koordinat 0022, 0037 dan katakan Enigma, lalu di minta kreasi:\n-Kematian Enigma\n-Topas 2\n-Mica 2\n21. Setelah itu jadi Naskah Enigma, balik lagi ke Kakek di Bukit Mistik, Lalu Katakan \"Rubah/Beruang/Harimau/Harimau Merah sampe diambil Naskahnya.\n22. Setelah itu, jadi Roh, temuin Nenek Deluge.\n23. Terkahir ke Rumah t4 warp di kugnae, ada kakek dan bw belati rentet.\nDone!"
+    },
+    {
+      "slug": "q-piryu",
+      "title": "Q Piryu",
+      "author": "FaDZ",
+      "category": "quest",
+      "body": "==================================\nLokasi NPC Q Piryu\n==================================\n\nLokasi Den : \nPerkemahan Kaming : Rumah Den (044  008)\n\nLokasi Noland : \nCelah Bukit 2 : masuk dari mistik1 Gate T ke kanan Bukit Mistik, Terus kekanan mentok masuk ke Celah Bukit 1, Cari jalan ke cleah bukit 2 dan loksi NPC (020  020)\n\nLokasi Noba : \nNagnang (061  136)\n\nLokasi Kuroa :\nDesa Es Di kedai Haeng (028  018)\n\nLokasi Muler :\nKugnae (155  190)"
+    },
+    {
+      "slug": "sarat-masuk-mitik1-pk",
+      "title": "Sarat Masuk Mitik1 PK",
+      "author": "FaDZ",
+      "category": "mistik",
+      "body": "Kelinci PK = Lv56\nMonyet PK = Lv63\nAnjing PK = Lv70\nAyam PK = Lv77\nTikus PK = Lv84\nKuda PK = Lv92\nLembu PK = Min  HP30K/MP15K (Salah Satu)\nBabi PK =Min  HP60K/MP 30K (Salah Satu)\nUlar PK =Min  HP90k/MP45K (Salah Satu)\nDomba PK = HP120K/MP60K (Salah Satu)\nHarimau PK = HP150K/MP75K (Salah Satu)\nNaga PK = Min G1"
+    },
+    {
+      "slug": "belajar-sol",
+      "title": "Belajar SOL",
+      "author": "Cher",
+      "category": "job",
+      "body": "============================ \n\nQuest Stream Of Life\nSpell Penyebuhan Lanjutan Poet \nVita : + 7500 ( +5% maxHealth Target )\nCost : 750\n\nPergi ke Rumah Poet di Nagnang\nKoordinat : X 121 Y 108\nBicara dengan NPC untuk memulai.\n\nButuh:\nkarma yang tinggi\nkekuatan bayangan - mp 50k\n\nBarang yang dibutuhkan :\nWol 25\nCahaya tua Faerie (drop item dari Iblis Nagnang)\nSenjata Pesona Sihir (Forever Tree / Drop dari boss mythic)\n7 buah kado (tukar kunci harta karun 1-4 di arena Dong Buya)\nBiji emas Maze (tukar pipa tembakau di buya maze last room)\nHati Mystic (lesser bersekutu)\n\nPengorbanan :\n100 juta pengalaman\nSejumlah karma\n2 ilmu penyembuhan (Water of Life & Angel's Light)\n============================"
+    },
+    {
+      "slug": "set-amber-kaming",
+      "title": "set amber kaming",
+      "author": "Cher",
+      "category": "equipment",
+      "body": "1. Sediakan 18 buah amber yang berbeda yaitu: \n a. Amber Sihir Kuning \n b. Batu Amber Kuning \n c. Serbuk Amber Kuning \n d. Amber Kusam Kuning \n e. Amber Raja Sihir Kuning \n f. Amber Raja Sihir Putih \n g. Batu Amber Putih \n h. Amber Kusam Putih \n i. Amber Sihir Putih \n j. Batu Amber \n k. Batu Amber Kusam \n l. Batu Amber Sihir \n m. Batu Amber Raja Sihir \n n. Batu Amber Gelap \n o. Amber Kusam Gelap \n p. Amber Sihir Gelap \n q. Amber Raja Sihir Gelap \n r. Batu Amber Merah\n \n2. Setelah itu sediakan juga Tameng Petir dan Tameng Air\n \n3. Berikan semua benda tersebut ke NPC di daerah Kaming dengan koordinat 35, 42.\n \n4. Maka NPC tersebut akan memberikan Pipa tembakau"
+    },
+    {
+      "slug": "ready-bahan-lasser",
+      "title": "Ready Bahan lasser",
+      "author": "HanRaeAe",
+      "category": "quest",
+      "body": "kelinci --> 4 Hyunmoo Key & 4 Lucky Coin\n\nAnjing : kera --> 4 Chungryong Key & 4 Bracelet Whisper \n\nTikus : kuda --> 4 Jujak Key & 4 Pearl Talisman\n\nKuda : tikus --> 4 Baekho Key & 4 Gods Food\n\n\nLembu : domba --> 4 Jujak Key & 4 Silver Coin Talisman"
+    },
+    {
+      "slug": "kordinat-supath",
+      "title": "Kordinat Supath",
+      "author": "Sanz",
+      "category": "job",
+      "body": "=================================\nKuil ChungRyong \nKoordinat X 211 Y 97\n\nKuil Baekho\nKoordinat X 15 Y 128\n\nKuil JuJak\nKoordinat X 117 Y 209\n\nKuil HyunMoo\nKoordinat X 150 Y 09\n================================="
+    },
+    {
+      "slug": "kreasi-tameng-burgundy",
+      "title": "Kreasi Tameng Burgundy",
+      "author": "Mikami",
+      "category": "equipment",
+      "body": "Kreasi Tameng Burgundy Warrior 55\n\n- 1 Tameng Kayu\n- 1 Topi Perang\n- 1 Mandau Besi\n- 1 Pedang Besi\n- 1 Tombak Kekuatan\n- 1 Irama Laut\n- 1 Batu Akik\n\nBisa GAGAL!\n\nKhusus Warrior Level 55 & Sudah Mempelajari Bahasa Anjing\n\nBatu akik bisa di dapat dari quest Anjing di Rumah Rahasia 'Hutan Belantara'\nKoordinat X 57 Y 8\n\nIrama laut bisa di dapat dari NPC Toko Lon di Lembah Sanhae."
+    },
+    {
+      "slug": "quest-ramadhan-takjil",
+      "title": "quest ramadhan takjil",
+      "author": "momo",
+      "category": "seasonal",
+      "body": "untuk membeli takjil , pergi ke dong buya sebelah barat buya jalan ke kiri..\n\ntakjil bisa dibeli di dong buya kordinat x75 y 137\n\nbakpao, gorengan, opor ayam, telor ceplok dan lain2"
+    },
+    {
+      "slug": "quest-lesser-alliance",
+      "title": "Quest Lesser Alliance",
+      "author": "oSaka",
+      "category": "quest",
+      "body": "Quest Aliansi Mistik\nPergi ke Room Akhir Pada Map Mistik PK akan \nmemasuki ruangan Aliansi\n\nKelinci > Ayam\nKera > Anjing\nTikus > Kuda\nUlar > Babi\nLembu > Domba\n\nSaat bertemu NPC katakan lawan dari masing-masing aliansi\n\nKelinci : ayam --> 4 Jujak Key & 4 Tao Stone\nAyam : kelinci --> 4 Hyunmoo Key & 4 Lucky Coin\n\nKera: anjing --> 4 Chungryong Key & 4 Fragile Rose\nAnjing : kera --> 4 Chungryong Key & 4 Bracelet Whisper \n\nTikus : kuda --> 4 Jujak Key & 4 Pearl Talisman\nKuda : tikus --> 4 Baekho Key & 4 Gods Food\n\nUlar : babi --> 4 Chungryong Key & 4 Magical Dust\nBabi : ular --> 4 Hyunmoo Key & 4 Poet Pen\n\nDomba : lembu --> 4 Baekho Key & 4 Poet Pen\nLembu : domba --> 4 Jujak Key & 4 Silver Coin Talisman\n\nReward: \nLegend:\nKarma lebih besar dari quest lainnya\nItem :\nMistik Hati\n============================"
+    },
+    {
+      "slug": "petualangan-kecil",
+      "title": "Petualangan Kecil",
+      "author": "bondoL",
+      "category": "quest",
+      "body": "ke Jadespear buya 56 122 atau Pelatih Hut kugnae 88 147\nketik cari dan ketik selesai\n\nBos Petualangan Kecil\n\nMistik\n\n1. Gerhana, Kelinci Mistik\n2. Kingkong, Monyet Mistik\n3. Ankra, Anjing Mistik\n4. Zek, Ayam Mistik\n5. Rattusk, Tikus Mistik\n6. Garok, Kuda Mistik\n7. Todra, Lembu Mistik\n8. Rongg, Babi Mistik\n9. Suta, Ular Mistik\n10. Raga, Domba Mistik\n11. Jagra, Harimau Mistik\n\nMistik PK\n\n1. Kelinci Pelindung , Kelinci Mistik PK\n2. Monkra , Monyet Mistik PK\n3. Canrok, Anjing Mistik PK\n4. Grand Peco, Ayam Mistik PK\n5. Chitterlord, Tikus Mistik PK\n6. Lodra, Kuda Mistik PK\n7. Gadra, Lembu Mistik PK\n8. Boroz, Babi Mistik PK\n9. Medusa, Ular Mistik PK\n10. Laru, Domba Mistik PK\n11. Rakta, Harimau Mistik PK"
+    },
+    {
+      "slug": "pedang-es",
+      "title": "Pedang es",
+      "author": "uyakuya",
+      "category": "equipment",
+      "body": "Quest Pedang Es ( Level 60 )\n\n\nPergi ke Desa Kutub \nKoordinat : X 44 Y 17\n\nBicara dengan Hwang NPC akan menjelaskan questnya\n\n==================================\n\nPenukaran Es ada di atas Rumah Hwangndang\n\n10 Serbuk Es = 1 Es\n10 Es = Es murni\ndan sejumlah koin\n\nPeluang Berhasil Serbuk Es - > Es = 70%\nPeluang Berhasil Es - > Es Murni = 10%\n==================================\nPembuatan 'Es' Tidak akan mengorbankan karma jika berhasil\nPembuatan 'Es Murni' akan mengorbankan karma jika berhasil\n\nPenjelasan & Contoh :\nJika kamu memiliki nilai karma 1 jika berhasil akan mengambil 0.0001 karma mu.\nKarma di sini sifat nya rahasia ( jadi ini hanya Gambaran )\n\nIni tidak akan membuat karmamu menjadi (-) karna daily yang di \nkerjakan akan menutupinya. \n\n=================================="
+    },
+    {
+      "slug": "sarung-tangan-kajang",
+      "title": "sarung tangan kajang",
+      "author": "zidane",
+      "category": "equipment",
+      "body": "barang yang dibutuhkan :\n1 set kunci harta karun\nsepasang kunci baja\nsepasang lembing kegelapan\n10 kompas tembaga\n\nstat  : \nac -4\nhit 2\ndam 2\nhp 25o"
+    },
+    {
+      "slug": "revisi-16-kapak-kwan-sae",
+      "title": "Revisi 16 Kapak Kwan sae",
+      "author": "Cti",
+      "category": "equipment",
+      "body": "Quest Kapak Kwan Sae\n\n1. Karakter telah mencapai level 75\n\n2. Klik NPC di perkemahan kaming di kiri atas\n\n3. NPC akan meminta barang-barang sebagai berikut: 2 pasang Kunci Baja (carilah di goa besi),\nPedang Salju, Pedang Es (lihat quest Pedang Es), Pedang Kayu Berapi (lihat quest Pedang Kayu Berapi)\ndan sepasang Pedang Baja.\n\n4. Setelah barang-barang tersebut diambilnya, maka Anda akan diperintahkan untuk menaruh 4\nbuah amber di 4 titik yang berlainan di sebuah rumah kosong di Nagnang. Untuk menaruh 4\nbatu amber ini harus berurutan.\n\n5. Pertama jatuhkan batu amber merah di 04, 04. Kedua jatuhkan\nbatu amber kuning di 04, 32. Ketiga jatuhkan batu amber putih di 31, 04. Keempat\njatuhkan batu amber gelap di 31, 33. Kalo kita perhatikan bahwa keempat titik tersebut\ndi tiap sudut yang berbeda dan di 4 kotak yang berbeda.\n\n6. Setelah itu Anda akan diperintahkan untuk bertemu dengan NPC di hutan belantara\n\n7. NPC tersebut berada di goa tempat Anda menemukan Kunci Baja\n\n8. Katakan \"Kwan Sae\", maka NPC akan meminta 7 buah es murni\n\n9. Untuk mendapatkan es murni di desa artic 10 es untuk 1 es murni bisa gagal, peluang berhasil 10%\n\n10. Setelah Anda membawa 7 buah es murni tersebut kepada NPC Goa Besi, Anda akan mendapatkan\nlegenda \"Pemberkatan Kwan-Sae\" dan sebuah Kapak Kwan-Sae."
+    },
+    {
+      "slug": "bos-mythic-mythic-pk",
+      "title": "Bos Mythic & Mythic PK",
+      "author": "oSaka",
+      "category": "mistik",
+      "body": "Buat yg malas buka Wiki F1 aja :::)))\n\n1. Non PK\nKelinci = Gerhana (Kunci Bumi)\nMonyet = Kingkong (Kunci Kolam)\nAnjing = Ankra \nAyam = Zek (Kunci Petir)\nTikus = Rattusk (Kunci Surga)\nKuda = Garok\nLembu = Todra (Kunci Awan)\nBabi = Rongg (Kunci Api)\nUlar = Suta (Kunci Air)\nDomba = Raga \nHarimau = Jagra (Kunci Gunung)\n\n2. PK\nKelinci = Roh Kelinci (Air Suci), Wali Kelinci (Buku Pujangga)\nMonyet = Monkra\nAnjing = Canrok\nAyam = Grand Peco\nTikus = Chitterlord\nKuda = Lodra (Tameng Air)\nLembu = Gadra\nBabi = Boroz\nUlar = Medusa\nDomba = Laru\nHarimau = Rakta (Golok duri, Pisau Darah, Senjata Gelombang & Pesona)"
+    },
+    {
+      "slug": "belajar-fist-of-god-tapak-dewa",
+      "title": "BELAJAR FIST OF GOD/TAPAK DEWA",
+      "author": "SiTopui",
+      "category": "job",
+      "body": "Sebelum Kenpc anjing, harus sudah belajar quest bahasa anjing.\n\n\n1.Pergi ke npc anjing mutt (57 , 145) di atas losmen besar kugnae.\n2.katakan \"Rahasia\", nanti akan diminta amber kuning.\n3.Berikan amber kuning dan nanti disuruh bunuh hantu hijau 3x di goa Hantu Hitam buya .\n4.Setelah bunuh hantu hijau 3x, balik ke npc anjing di atas losmen kugnae.\n\nselesai...\n\nSelamat anda sudah belajar Fist of God. \n\nThanks"
+    },
+    {
+      "slug": "waktu-totem",
+      "title": "Waktu Totem",
+      "author": "ChungRyong",
+      "category": "world",
+      "body": "Waktu totem\n\nChung Ryong  04-09\nJu Jak              10-15\nBaekho            16-21\nHyun Moo        22-03\n\nJam bisa diliat dengan klik kanan gambar di pojok kiri bawah diatas kolom chat.\n\n\n\n                                                                                                ChungRyong."
+    },
+    {
+      "slug": "quest-menyelamatkan-cahaya-matahari-mage",
+      "title": "Quest menyelamatkan cahaya Matahari Mage",
+      "author": "yoby",
+      "category": "job",
+      "body": "syarat sudah quest bintang dan bulan\n\ndimulai dengan katakan matahari ke ketua kuil mage\n\ndisuruh bunuh 40 ular bunga dan 40 ular api\nINGAT JANGAN BUNUH ULAR PERAMAL DI ROOM 6!!!\nular bunga ada di mitik ular bukan yang PK room 1-3 \nular api ada di mitik ular bukan yang PK room 3-6\n\nsetelah bunuh disuruh bawa\n1 Titik Bintang, 1 Bubuk Bintang, 1 Tongkat Bintang\n\nlalu disuruh bunuh 3 momon\n1 ULAR PERAMAL (kalo diawal kebunuh selamat nunggu 30mnt-1jam)\n1 KUDA PENJAGA (mitik kuda room 8 sblm last room)\n1 AYAM JAGO KUTUB (mitik ayam room 6)\n\nsesudah bunuh disuruh bawa\n20 amber putih\n4 cincin suci\n4 tongkat bintang\n2 kekerasan hati\n\nlalu akan disuruh bunuh lagi 2 leviatan (goa hijau hutan belantara)\nagak lama ini spawnnya kira2 30 mnt - 1 jam\n\ndan...... belum selesai juga,\ndisuruh bunuh 200 tikus (goa tikus buya room 1 cuman 8 skali spawn)\ndan membawa 25 wool dan 1 baju bulan\n\nakhirnya selesai,\ndapat legend kamu telah menyelamatkan cahaya Matahari"
+    },
+    {
+      "slug": "quest-memahami-cahaya-bulan-mage",
+      "title": "Quest memahami cahaya Bulan Mage",
+      "author": "yoby",
+      "category": "job",
+      "body": "syarat sudah menyelesaikan quest bintang mage\n\nkatakan bulan ke ketua kuil mage\n\ndisuruh bunuh 2 belalang batu di hutan belantara\ndan bunuh Sute Li\n\n\nhabis itu disuruh bawa item berikut :\n\n2 cincin suci\n2 tongkat bintang\n1 kunci sute\n1 kunci totem  jujak\n1 kunci totem baekho\n1 kunci totem chung ryong\n1 kunci totem hyun moo\n1 baju bintang (dari quest bintang)\n\nselesai, dapat legend kamu telah memahami cahaya Bulan"
+    },
+    {
+      "slug": "quest-menyelamatkan-bintang-mage",
+      "title": "Quest Menyelamatkan Bintang Mage",
+      "author": "yoby",
+      "category": "job",
+      "body": "dimulai dengan mengatakan Bintang ke ketua kuil Mage\n\ndisuruh bunuh 2 tengkorak terkutuk dan 2 tengkorak penyihir\n2-2nya ada di goa tengkorak hitam kugnae room 4 dan room 8\n\nabis itu disuruh bawa 2 cincin suci dan 2 tongkat bintang\n\n\nselesai\n\ndapat legend Telah menyelamatkan Bintang!"
+    },
+    {
+      "slug": "blessed-by-the-star",
+      "title": "Blessed by the star",
+      "author": "SiTopui",
+      "category": "job",
+      "body": "bawa amber putih\n\ndrop ke mytic 1 koordinate (30, 25)\n\nSlesai deh anda telah diberkati oleh bintang."
+    },
+    {
+      "slug": "quest-bintang-poet",
+      "title": "Quest Bintang Poet",
+      "author": "Frieren",
+      "category": "job",
+      "body": "Quest Menyelamatkan Bintang bagi job Poet:\n\nDatang ke Kuil Poet\n- Lvl minimal 66\n- Katakan: bintang\n\nStatus Sudah Menyelesaikan Quest Diberkati Bintang\n- Drop Amber Putih di Mistik Nexia (29, 25)\n \nKumpulkan Item \n- 2 Selendang Sen\n- 1 Tombak Titan\n\n\nSetelah semua langkah di atas selesai, quest Menyelamatkan Bintang (Poet) akan otomatis dapat diselesaikan dan mendapatkan Toga Bintang (Star Gown/ Star Robe)."
+    },
+    {
+      "slug": "quest-bulan-poet",
+      "title": "Quest Bulan Poet",
+      "author": "Frieren",
+      "category": "job",
+      "body": "Quest Memahami Bulan bagi job Poet:\n\nDatang ke Kuil Poet\n- Katakan: bulan\n\nStatus Menikah dengan Player Lain\n- Beli Cincin Tunangan (100 K)\n- Tunangan dan tunggu 3 hari\n- Beli Cincin Kawin (250k)\n- Beli Wedding Dress (50k/100k)\n \nKumpulkan Item\n- 50 Mawar \n- 20 Serbuk Es\n\nKumpulkan Item (Terakhir)\n- Toga Bintang (Star Gown/ Star Robe)\n\nSetelah semua langkah di atas selesai, quest Memahami Bulan (Poet) akan otomatis dapat diselesaikan dan mendapatkan Toga Bulan (Moon Gown/ Moon Robe)."
+    },
+    {
+      "slug": "quest-matahari-poet",
+      "title": "Quest matahari  Poet",
+      "author": "Frieren",
+      "category": "job",
+      "body": "Quest Menyelamatkan Matahari bagi job Poet:\n\nDatangi Kuil Poet\n- Katakan: Matahari\n\nKalahkan Monster\n- Pergilah ke Goa Kalajengking Buya dan bunuh Kalajengking Besar.\n\nKumpulkan Item\n- 3 Selendang Sen \n- 10 Amber Putih\n- 1 Air Suci\n\nSembah Totem\nDatangi kuil totem (sesuai totem karakter), lalu lakukan sembah totem. \n\nKumpulkan Item (Terakhir)\n- 20 Amber Merah\n- Toga Bulan (Moon Gown/ Moon Robe)\n\nSetelah semua langkah di atas selesai, quest Menyelamatkan Matahari (Poet) akan otomatis dapat diselesaikan dan mendapatkan Toga Matahari (Sun Gown/ Sun Gown)."
+    },
+    {
+      "slug": "mistik-1-cave",
+      "title": "Mistik 1 Cave",
+      "author": "KETUA",
+      "category": "mistik",
+      "body": "Rabbit - Lv 25\nMonkey - Lv 32\nDog - Lv 39\nRooster - Lv 46\nRat - Lv 53\nHorse - Lv 60\nOx - Lv 66/67\nPig - Lv 73\nSnake - Lv 81\nSheep - Lv 88\nTiger - LV 95"
+    },
+    {
+      "slug": "quest-matahari-warrior",
+      "title": "Quest Matahari Warrior",
+      "author": "SnuX",
+      "category": "job",
+      "body": "Quest Matahari Warrior\n\nTeriak \"Matahari\" didalam kuil Warrior lalu akan diminta membunuh:\n200 - Kelinci (goa kelinci Kugnae/Buya)\n203 - Tupai (goa kelinci Kugnae/Buya)\n10 - Egogo (HH Kugnae/Buya)\n1 - Kingkong (last boss mitik monyet)\n1 - Monyet Pengawal (mitik monyet)\n\nKemudian akan disuruh membawa item:\n20 buah Amber Putih [drop dr anjing putih mitik anjing]\n5 buah Es [drop dr Pembunuh Santa, Santa Jahat]\n4 buah Elektra [drop dr kuburan]\n2 buah Pemukul Goblin [drop dr Leviathan goa hijau, Raja Raksasa goa raksasa Kugnae]\n20 buah Biji Emas [rare drop dr tupai]\n25.000 Koin [ngepet! jualin apa aja yg bisa dijual]\n1 buah Zirah/Kostum Bulan [reward dr quest Bulan]\n\nSnuX\n~ Not the best but he exists ~"
+    },
+    {
+      "slug": "quest-bulan-warrior",
+      "title": "Quest Bulan Warrior",
+      "author": "SnuX",
+      "category": "job",
+      "body": "Quest Bulan Warrior\n\nTeriak \"Bulan\" didalam kuil Warrior lalu akan diminta membunuh:\n\n1 - Rongg (last boss mitik babi)\n1 - Anjing Petarung (mitik anjing)\n20 - Tengkorak Hitam (goa tengkorak hitam kugnae)\n\nKemudian akan disuruh membawa item:\n3 buah Sarung Tangan Titanium [drop dr kuburan]\n3 buah Elektra [drop dr HH, kuburan]\n1 buah Zirah/Kostum Bintang [reward dr quest Bintang]\n\nSnuX\n~ Not the best but he exists ~"
+    },
+    {
+      "slug": "quest-bintang-warrior",
+      "title": "Quest Bintang Warrior",
+      "author": "SnuX",
+      "category": "job",
+      "body": "Quest Bintang Warrior\n\nTeriak \"Bintang\" didalam kuil Warrior lalu akan diminta membunuh:\n18 - Gorilla Tua (mitik monyet)\n18 - Gorilla Goa (mitik monyet)\n\nKemudian akan disuruh membawa item:\n2 buah Sarung Tangan Titanium [drop dr  kuburan]\n2 buah Elektra [drop dr HH, kuburan] \n\n\n\nSnuX\n~ Not the best but he exists ~"
+    },
+    {
+      "slug": "quest-desa-sesi-tahun-baru",
+      "title": "Quest Desa Sesi Tahun Baru",
+      "author": "oSaka",
+      "category": "seasonal",
+      "body": "1. Quest dimulai dari selatan mistik I [NPC penyedia jasa ke padang]\n2. Klik NPC pilih Desa Sesi dan berikan 100.000 koin nexia\n3. Pergi ke Rumah tahun baru [16,30]\n4. Disuruh bersihkan kuburan ke koordinat [44,98]\n5. Di kuburan Bunuh sebanyak 104 Rumput Liar\n(Rumput Liar spawn di Gundukan Tanah)\n6. Selesai membunuh kembali ke Rumah tahun baru [16,30],\n7. Pilih menu \"Ingin memakan Sup Kue Nasi\", maka akan diberikan \"Sup Kue Nasi\"\n8. Antarkan Sup kue nasi tersebut ke \"Tempat Sembahyang Yi....\" [55,43].\n\nReward:\nBaju Tahun Baru\nLegend\nKarma"
+    },
+    {
+      "slug": "quest-sute",
+      "title": "Quest Sute",
+      "author": "Kbisat",
+      "category": "quest",
+      "body": "1 Pergi ke kuil mage bawa 200 gold, naek sampe ketemu NPC. Ketik \"Sute\"\n2 ke gate north buya, masuk ke cave (103,023) \n3 bunuh Sute dan ambil key of Sute\n4 balik ke kuil mage, ketik Sute ke NPC"
+    },
+    {
+      "slug": "quest-chu-rua-updated",
+      "title": "Quest Chu Rua - Updated",
+      "author": "Kbisat",
+      "category": "quest",
+      "body": "Quest mulai dari Pantai Dae (Kugnae, Gate Utara)\n\n1 Temui Kura-Kura Chu Rua (054;036)\n2 Temui Kelinci (036;024), katakan \"Halo\" setelah dibalas oleh Kelinci.\n3 Ngomong lagi ama kelinci, ketik \"Ginseng\"\n4 Temui Batu Keramat (057;007) katakan \"Hello\".\n5 Ngomong lagi ama batu, ketik \"Ginseng\"\n6 Temui Macan (053,001), jalan terus sampai ke akhir bukit dae lalu katakan \"Kelinci\" \n7 kemudian ada pilihan kelinci kabur kemana, saya pilih ke hutan.\n8 kemudian Macan akan memberitahu dimana lokasi Ginseng Pegunungan tersebut.\n9 Jalan kearah semak2 (006;006), kelilingi area tersebut dan Anda akan mendapatkan Ginseng Pegunungan (akan muncul notif di kotak kanan kuning jika Anda menemukan Ginseng Pegunungan itu)\n10 Temui Chu Rua kembali maka anda akan mendapatkan hadiah berupa 1 Cincin Lautan, sejumlah karma kecil, dan Legenda Menolong Chu Rua."
+    },
+    {
+      "slug": "siluman-es",
+      "title": "Siluman Es",
+      "author": "NgeBAy",
+      "category": "quest",
+      "body": "Quest Siluman Es\n\n1. Perkemahan Kaming (012,046)\nBicara ke NPC - bilang siluman es\n2. Buya Selatan (028,143) \nBeli Arak Tua\n3. Pergi ke Kugnae -> Gate Utara atas -> Dae Shore -> Jalan kiri bawah, masuk celah tebing ->  Ice and Lava\n4. Klik NPC di Ice and Lava -> ambil misi bunuh Siluman Es\nWAJIB pakai Adventurer Shoes\n5. Pancing Siluman Es ke lava pakai emot ngejek :i \n(Siluman Es hanya mati oleh lava, jangan kena pukul)\n6. Ambil Hati Es ? balik ke NPC yang di Kaming bilang siluman es"
+    },
+    {
+      "slug": "quest-bangyin",
+      "title": "Quest BangYin",
+      "author": "oSaka",
+      "category": "quest",
+      "body": "Syarat Level : 60\n\nPergilah bertemu NPC Toko Baju Tipis di Perkemahan Kaming\nKoordinat: X 13 Y 21.\n\n1. Katakan 'enigma'\n2. Lalu bawa 9 potongan daging, masing-masing 12pcs.\n- Daging Kelinci, Tikus, Serigala, Ayam, Kuda, Sapi, Babi, Ular, Harimau.\n3. Cari Tuan Du di Celah Utara, Artic Land.\n4. Campur1kan 7 daging masing-masing 12pcs: Tikus, Ular, Babi, Sapi, Harimau, Kuda, Serigala --> Kreasi ke \"enigma dish\".\n5. Lalu pergi ke Gunung Du, dan berikan enigma dish.\n6. Setelah itu diminta untuk ke Bukit Du, masuk ke Goa yg deket NPC setelah kasih enigma dish.\n7. Di Bukit Du, ada NPC dan berikan Semangka\n8. Koordinat di Bukit Du (Follow Coordinatenya):\n-0009, 0004 \n-0005, 0008 \n-0014, 0013 \n-0009, 0019\n9. Warp ke Ruang Du Klik Box kanan atas., Kalau mau keluar ikutin coor dibawah buat balik ke Bukit Du:\n-0009, 0006\n-0006, 0013\n-0013, 0013\n10. Balik ke Bukit Du, ke NPC ketik Bangyin, dan di minta siapin coin 5760.\n11. Setelah itu follow poin 8 buat masuk ke Ruang Du untuk klik Box kiri Bawah.\n12. Lalu diminta ke Desa Kutub - Kutub Utara:\n-Cara ke Desa Kutub --> Cave t4 Santa, sebelum ke t4 santa naik keatas, ikutin jalan aja sampai desa kutub, NR ke Kiri Atas dan sampe ke kutub utara.\n13. Di kutub utara, ke coor 0003, 0013.\n14. Lalu di minta ke Kugnae coor 0136, 0014 dan klik NPC Maru.\n15. Bawa Kulit hewan:\n-Ruang Pertama - Kanan Bawah - Bulu Beruang\n-Ruang Kedua - Kiri Atas - Bulu Rubah\n-Ruang Ketiga - Kanan Atas - Kulit Harimau\n-Ruang ke Empat - Kiri Atas - Kulit Harimau Merah\n16. Dan diSummon ke Kaming ke NPC Baju, katakan \"Bangyin\"\n17. Setelah itu ke Lembah Sanhae bawa: 10 Kayu Ginko, 4 Kepingan Kayu, dan Kertas Bangyin.\n18. Buka Surat Bangyin:\n-NN 0103, 0083\n-KUG 0031, 0100\n-HB 0054, 0082\n-D. Kutub 0009, 0060\n19. Setelah itu masuk kuburan, drop surat bangyin dan katakan enigma.\n20. Lalu pergi ke Mistik Timur - dan ke Kanan (Bukit Mistik), cari koordinat 0022, 0037 dan katakan Enigma, lalu di minta kreasi:\n-Kematian Enigma\n-Topas 2\n-Mica 2\n21. Setelah itu jadi Naskah Enigma, balik lagi ke Kakek di Bukit Mistik, Lalu Katakan \"Rubah/Beruang/Harimau/Harimau Merah sampe diambil Naskahnya.\n22. Setelah itu, jadi Roh, temuin Nenek Deluge.\n23. Terkahir ke Rumah t4 warp di kugnae, ada kakek dan bw belati rentet.\nDone!"
+    },
+    {
+      "slug": "level-monster-goa",
+      "title": "Level Monster Goa",
+      "author": "Nexia",
+      "category": "mistik",
+      "body": "List Goa Buya - Kugnae\n\nGoa Tikus:\nLevel Monster : 5\n\nGoa Ular: \nLevel Monster : 10\n\nGoa Beruang:\nLevel Monster : 20\n\nGoa Rubah:\nLevel Monster : 25\n\nGoa Harimau Merah \nLevel Monster : 40\n\nGoa Kalajengking:\nLevel Monster: 55\n\nGoa Hantu:\nLevel Monster: 60\n\nGoa Hantu Hitam:\nLevel Monster: 75\n\nRumah Hantu:\nLevel Monster: 90\n\nGoa Tengkorak:\nLevel Monster: 60\n\nGoa Tengkorak Hitam:\nLevel Monster: 70\n\nGoa Goblin:\nLevel Monster: 80\n\nGoa Laba-Laba:\nLevel Monster: 50"
+    },
+    {
+      "slug": "quest-deludge",
+      "title": "Quest Deludge",
+      "author": "PurPure",
+      "category": "quest",
+      "body": "1. Pergilah ke Deludge House di Buya koordinat 118;134 (gate Selatan Buya lalu ke kanan)\n2. Klik NPC Deludge dan dia akan bercerita tentang anaknya yang mati dibunuh oleh Rubah Ekor Sembilan. Dia akan memintamu untuk membalaskan dendam anaknya.\n3. Pergilah ke Fox Cave (di bawahnya Deludge House), masuk sampai ke room 3 dan bunuh Rubah Ekor Sembilan (akan ada Update di box kanan jika kamu sudah menyelesaikan misi ini)\n\nSetelah membunuh Rubah Ekor Sembilan, kembali melapor ke Deludge House dan kamu akan diberi sejumlah karma kecil, Do Sword, dan Legenda Membalaskan Dendam Deluge\n\nKeterangan: Rubah Ekor Sembilan hanya terdapat di Room 3, 6, dan 9 saja."
+    },
+    {
+      "slug": "quest-bahasa-anjing",
+      "title": "Quest Bahasa Anjing",
+      "author": "PurPure",
+      "category": "quest",
+      "body": "Quest Bahasa Anjing\n\nPergi ke anjing mage (mutt) di atas losmen Kugnae (56,146) Ngomong 'Halo' Sampe dia jawab'Bark!'\n\nPergi ke anjing rogue (jindo) di selatan buya (136,135) Ngomong'Bark' Sampe dia jawab 'Woof!' .\n\nPergi ke anjing Warrior di Barat Kugnae (13,152) Ngomong 'Woof' Sampe dia jawab'Grrowl!'.\n\nPergi ke anjing poet Utara Buya (23,10) Ngomong 'Grrowl!'.Ngomong terus sampe Mendapatkan Quest."
+    },
+    {
+      "slug": "quest-membantu-chu-rua",
+      "title": "Quest Membantu Chu rua",
+      "author": "PurPure",
+      "category": "quest",
+      "body": "1. Temui Kura-Kura Chu Rua (054;036)\n2. Temui Kelinci (036;024), katakan \"Halo\" setelah dibalas oleh Kelinci.\n3. Temui Batu Keramat (057;007) katakan \"Hello\".\n4. Temui Macan (053,001), jalan terus sampai ke akhir bukit dae lalu katakan \"Ginseng\" kemudian Macan akan memberitahu dimana lokasi Ginseng Pegunungan tersebut.\n5. Jalan kearah semak2 (006;006), kelilingi area tersebut dan Anda akan mendapatkan Ginseng Pegunungan (akan muncul notif di kotak kanan kuning jika Anda menemukan Ginseng Pegunungan itu)\n6. Temui Chu Rua kembali maka anda akan mendapatkan hadiah berupa 1 Cincin Lautan, sejumlah karma kecil, dan Legenda Menolong Chu Rua."
+    },
+    {
+      "slug": "quest-siluman-es",
+      "title": "Quest Siluman Es",
+      "author": "PurPure",
+      "category": "quest",
+      "body": "Quest Siluman Es\n\n1. Perkemahan Kaming (012,046)\nBicara ke NPC - bilang siluman es\n2. Buya Selatan (028,143) \nBeli Arak Tua\n3. Pergi ke Kugnae Timur -> kanan -> Dae Shore -> Jalan kiri bawah, masuk celah tebing ->  Ice and Lava\n4. Klik NPC di Ice and Lava -> ambil misi bunuh Siluman Es\nWAJIB pakai Adventurer Shoes\n5. Pancing Siluman Es ke lava pakai emot ngejek :i \n(Siluman Es hanya mati oleh lava, jangan kena pukul)\n6. Ambil Hati Es ? balik ke NPC yang di Kaming\n\n\nReward: Legenda Berhasil Mengalahkan Siluman Es + Pedang Salju"
+    }
+  ]
+}

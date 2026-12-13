@@ -1,0 +1,730 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <script>(() => {
+  const routes = {
+    explore: '',
+    maps: 'map',
+    skills: 'skills',
+    items: 'item',
+    mobs: 'monster',
+    recipes: 'kreasi',
+    guide: 'guide'
+  };
+  const files = {
+    explore: 'index.html',
+    maps: 'maps.html',
+    skills: 'skills.html',
+    items: 'index.html?view=items',
+    mobs: 'monsters.html',
+    recipes: 'database.html',
+    guide: 'guide.html'
+  };
+  const legacy = {
+    'index.html': 'explore',
+    'maps.html': 'maps',
+    'skills.html': 'skills',
+    'monsters.html': 'mobs',
+    'database.html': 'recipes',
+    'guide.html': 'guide'
+  };
+  const web = location.protocol === 'https:' || location.protocol === 'http:';
+  const hasPage = page => Object.prototype.hasOwnProperty.call(routes, page);
+  const match = location.pathname.match(/^(.*\/wiki)(?:\/|$)/);
+  const basePath = match ? match[1] + '/' : new URL('.', location.href).pathname;
+
+  // Relative assets always belong to wiki/, including URLs with a trailing slash.
+  if (web && match) {
+    const base = document.createElement('base');
+    base.href = basePath;
+    document.head.prepend(base);
+  }
+
+  function read() {
+    const requested = new URLSearchParams(location.search).get('view');
+    let slug = location.pathname.startsWith(basePath)
+      ? location.pathname.slice(basePath.length)
+      : location.pathname === basePath.slice(0, -1) ? '' : null;
+    if (slug === null) {
+      return null;
+    }
+    slug = slug.replace(/\/+$/, '');
+    if (slug === '' || slug === 'index.html') {
+      return hasPage(requested) ? requested : 'explore';
+    }
+    const entry = Object.entries(routes).find(([, value]) => value === slug);
+    return entry ? entry[0] : legacy[slug] || null;
+  }
+
+  function href(page) {
+    return web ? basePath + routes[page] : files[page];
+  }
+
+  function write(page, options = {}) {
+    if (!hasPage(page)) {
+      return;
+    }
+    const url = new URL(location.href);
+    if (web) {
+      url.pathname = basePath + routes[page];
+    }
+    if (!options.preserveQuery) {
+      url.search = '';
+    }
+    url.searchParams.delete('view');
+    if (!web) {
+      url.searchParams.set('view', page);
+    }
+    url.hash = '';
+    const selection = options.selection && Object.keys(options.selection).length
+      ? {...options.selection} : null;
+    const state = {...(history.state || {}), cwPage: page, cwSelection: selection};
+    if (options.replace || (url.href === location.href && !selection)) {
+      history.replaceState(state, '', url.href);
+    } else {
+      history.pushState(state, '', url.href);
+    }
+  }
+
+  window.NexiaWikiRoutes = {read, href, write, web, basePath};
+})();
+</script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&amp;family=Cormorant+Garamond:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+  <title>Detail Item — Nexia Classic Wiki</title>
+  <style>html{color-scheme:dark;background:#120f0b}body{margin:0;padding:18px;background:#120f0b}#wiki-document{max-width:1440px;margin:0 auto}button,a,input,select{touch-action:manipulation}a{color:#d5b675}@media(max-width:650px){body{padding:6px}}</style>
+  <script>
+  (()=>{
+    let state=null;
+    try{state=JSON.parse(sessionStorage.getItem('nexia-classic-wiki-state')||'null');}catch{}
+    window.openai=window.openai||{widgetState:state,setWidgetState(next){this.widgetState=next;try{sessionStorage.setItem('nexia-classic-wiki-state',JSON.stringify(next));}catch{}return Promise.resolve();}};
+  })();
+  </script>
+  <script src="data/items-public.js?v=d352bc71f0d1cb61"></script>
+</head>
+<body>
+  <main id="wiki-document"><div id="classic-wiki-prototype" data-page="items" data-item-document aria-label="Detail item Nexia Classic">
+  <header class="cw-header"><div class="cw-brand"><span class="cw-crest" aria-hidden="true">⚔️</span><div>NEXIA CLASSIC<small>CATATAN PERLENGKAPAN</small></div></div><a id="item-back" class="item-return" href="monsters.html">← Kembali ke tab sebelumnya</a></header>
+  <div class="item-page-location">Wiki <span>/</span> Detail Item <span>/</span> <strong data-item-title></strong></div>
+  <section id="item-fallback" hidden></section>
+  <section id="item-content"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap">
+<div id="nx-equip" aria-label="Prototipe detail perlengkapan Nexia Classic">
+  <header class="eq-header">
+    <div class="eq-brand"><span class="eq-crest"><span aria-hidden="true">⚔️</span></span><div>NEXIA <b>CLASSIC</b><small>WIKI & DATABASE</small></div></div>
+    <span class="eq-preview-label">PREVIEW</span>
+  </header>
+  <div class="eq-topline"><div>Wiki <span>/</span> Database <span>/</span> <strong>Perlengkapan</strong></div><button type="button" class="eq-theme cursor-interaction" aria-label="Ganti tema terang atau gelap"><span aria-hidden="true">🌗</span></button></div>
+  <div class="eq-workspace">
+    <aside class="eq-browser" aria-label="Pilih perlengkapan">
+      <div class="eq-browser-title"><h2>Perlengkapan</h2><span>8 item pilihan</span></div>
+      <label class="eq-search"><span aria-hidden="true">🔍</span><input type="search" aria-label="Cari perlengkapan" placeholder="Cari perlengkapan…"></label>
+      <select class="eq-category" aria-label="Kategori perlengkapan"><option value="all">Semua kategori</option><option value="3">Senjata</option><option value="4">Baju</option><option value="5">Tameng</option><option value="6">Topi</option><option value="7">Aksesori</option><option value="12">Crown</option></select>
+      <div class="eq-item-list" aria-label="Daftar perlengkapan"></div>
+      <p class="eq-browser-note">Ikon asli Classic.<br>Stat dan syarat bawaan item.</p>
+    </aside>
+    <div class="eq-mobile-picker"><label for="eq-mobile-item">Perlengkapan</label><select id="eq-mobile-item"></select></div>
+    <article class="eq-sheet" aria-label="Detail perlengkapan">
+      <div class="eq-hero"></div>
+      <div class="eq-tabs" role="tablist" aria-label="Informasi perlengkapan">
+        <button type="button" id="eq-tab-overview" role="tab" aria-controls="eq-panel-overview" aria-selected="true" data-tab="overview" class="cursor-interaction">Ringkasan</button>
+        <button type="button" id="eq-tab-stats" role="tab" aria-controls="eq-panel-stats" aria-selected="false" data-tab="stats" class="cursor-interaction">Stat</button>
+        <button type="button" id="eq-tab-requirements" role="tab" aria-controls="eq-panel-requirements" aria-selected="false" data-tab="requirements" class="cursor-interaction">Persyaratan</button>
+        <button type="button" id="eq-tab-sources" role="tab" aria-controls="eq-panel-sources" aria-selected="false" data-tab="sources" class="cursor-interaction">Cara Mendapatkan</button>
+        <button type="button" id="eq-tab-recipes" role="tab" aria-controls="eq-panel-recipes" aria-selected="false" data-tab="recipes" class="cursor-interaction">Kreasi</button>
+        <button type="button" id="eq-tab-rules" role="tab" aria-controls="eq-panel-rules" aria-selected="false" data-tab="rules" class="cursor-interaction">Ketentuan</button>
+      </div>
+      <div class="eq-content">
+        <section id="eq-panel-overview" role="tabpanel" aria-labelledby="eq-tab-overview"></section>
+        <section id="eq-panel-stats" role="tabpanel" aria-labelledby="eq-tab-stats" hidden></section>
+        <section id="eq-panel-requirements" role="tabpanel" aria-labelledby="eq-tab-requirements" hidden></section>
+        <section id="eq-panel-sources" role="tabpanel" aria-labelledby="eq-tab-sources" hidden></section>
+        <section id="eq-panel-recipes" role="tabpanel" aria-labelledby="eq-tab-recipes" hidden></section>
+        <section id="eq-panel-rules" role="tabpanel" aria-labelledby="eq-tab-rules" hidden></section>
+      </div>
+      <div class="eq-sheet-footer"><span data-item-reference></span><span>Cuplikan data: 4 Desember 2026</span></div>
+    </article>
+  </div>
+  <div class="eq-live" aria-live="polite" data-live></div>
+</div>
+<style>
+#nx-equip{--eq-page:light-dark(#f5f2e9,#171b18);--eq-paper:light-dark(#fffdf8,#222823);--eq-muted-surface:light-dark(#eeeadd,#2c332c);--eq-text:light-dark(#2e362d,#eeeade);--eq-dim:light-dark(#66705f,#b0baaa);--eq-line:light-dark(#dcdccf,#424b3e);--eq-accent:light-dark(#805f24,#dbbc77);--eq-selected:light-dark(#eee3c6,#3a3627);--eq-positive:light-dark(#3b694c,#b3d3b3);--eq-danger:light-dark(#a32e30,#ffb3a7);--eq-radius:8px;--eq-row-gap:12px;background:var(--eq-page);color:var(--eq-text);font:13px/1.55 'Inter',sans-serif;border-radius:12px;overflow:hidden;min-width:0;text-align:left}
+#nx-equip *{box-sizing:border-box}
+#nx-equip [hidden]{display:none!important}
+#nx-equip button,#nx-equip select,#nx-equip input{font:inherit;color:inherit}
+#nx-equip button{cursor:inherit}
+#nx-equip button:disabled{opacity:.4}
+#nx-equip h1,#nx-equip h2,#nx-equip h3,#nx-equip p{margin:0}
+#nx-equip .eq-header{display:flex;align-items:center;justify-content:space-between;padding:20px 28px;border-bottom:1px solid var(--eq-line);background:var(--eq-paper);gap:20px}
+#nx-equip .eq-brand{display:flex;align-items:center;gap:12px;font:700 20px/1.1 'Cormorant Garamond',serif;letter-spacing:2px}
+#nx-equip .eq-brand b{color:var(--eq-accent);font-weight:700}
+#nx-equip .eq-brand small{font:500 10px/1.5 'Inter',sans-serif;letter-spacing:2.6px;color:var(--eq-dim);display:block;margin-top:5px}
+#nx-equip .eq-crest{display:grid;place-items:center;width:38px;height:43px;background:var(--eq-selected);color:var(--eq-accent);border:1px solid var(--eq-accent);border-radius:4px 4px 15px 15px}
+#nx-equip .eq-preview-label{font-size:10px;letter-spacing:1.8px;color:var(--eq-dim);padding-right:65px}
+#nx-equip .eq-topline{display:flex;align-items:center;justify-content:space-between;padding:15px 28px;color:var(--eq-dim);font-size:11px;gap:10px}
+#nx-equip .eq-topline span{color:var(--eq-line);margin:0 8px}
+#nx-equip .eq-topline strong{font-weight:500;color:var(--eq-text)}
+#nx-equip .eq-theme{border:1px solid var(--eq-line);border-radius:50%;width:32px;height:32px;background:var(--eq-paper);display:grid;place-items:center;color:var(--eq-accent)}
+#nx-equip .eq-theme svg{width:16px;height:16px}
+#nx-equip .eq-workspace{display:grid;grid-template-columns:207px minmax(0,1fr);gap:24px;padding:0 28px 28px;align-items:start}
+#nx-equip .eq-browser{min-width:0}
+#nx-equip .eq-browser-title h2{font:600 25px/1.2 'Cormorant Garamond',serif;margin-bottom:3px}
+#nx-equip .eq-browser-title>span{font-size:11px;color:var(--eq-dim)}
+#nx-equip .eq-search{display:flex;align-items:center;gap:7px;border:1px solid var(--eq-line);background:var(--eq-paper);border-radius:6px;padding:0 10px;margin-top:18px;color:var(--eq-dim)}
+#nx-equip .eq-search svg{width:14px;height:14px;flex:none}
+#nx-equip .eq-search input{width:100%;min-width:0;border:0;background:none;font-size:11px;padding:10px 0}
+#nx-equip .eq-search input::placeholder{color:var(--eq-dim)}
+#nx-equip select{border:1px solid var(--eq-line);background:var(--eq-paper);border-radius:6px;padding:9px;font-size:11px;max-width:100%}
+#nx-equip .eq-category{width:100%;margin:8px 0 14px}
+#nx-equip .eq-item-list{display:grid;gap:5px}
+#nx-equip .eq-choice{display:flex;align-items:center;gap:10px;text-align:left;background:transparent;border:1px solid transparent;border-radius:6px;padding:10px 8px;width:100%;min-width:0}
+#nx-equip .eq-choice[aria-pressed=true]{background:var(--eq-selected);border-color:var(--eq-line)}
+#nx-equip .eq-choice:hover{background:var(--eq-muted-surface)}
+#nx-equip .eq-choice strong{font-size:11px;font-weight:600;display:block;line-height:1.45;overflow-wrap:anywhere}
+#nx-equip .eq-choice small{font-size:10px;display:block;color:var(--eq-dim);margin-top:2px}
+#nx-equip .eq-choice-icon{display:grid;place-items:center;flex:none;width:30px;height:34px}
+#nx-equip img{object-fit:contain;image-rendering:pixelated;max-width:100%}
+#nx-equip .eq-choice-icon img{width:30px;height:32px}
+#nx-equip .eq-browser-note{border-top:1px solid var(--eq-line);margin-top:16px;padding-top:14px;font-size:11px;color:var(--eq-dim)}
+#nx-equip .eq-sheet{background:var(--eq-paper);border:1px solid var(--eq-line);border-radius:var(--eq-radius);overflow:hidden;min-width:0}
+#nx-equip .eq-hero{display:flex;align-items:center;gap:20px;padding:26px 26px 24px;background:linear-gradient(115deg,var(--eq-selected),var(--eq-paper) 75%);border-bottom:1px solid var(--eq-line)}
+#nx-equip .eq-hero-image{display:grid;place-items:center;flex:none;width:82px;height:92px;border:1px solid var(--eq-line);border-radius:7px;background:var(--eq-paper);box-shadow:0 4px 14px light-dark(#c0ad8030,#00000018)}
+#nx-equip .eq-hero-image img{width:52px;height:62px}
+#nx-equip .eq-kicker{font-size:10px;color:var(--eq-accent);letter-spacing:1.7px;font-weight:600;text-transform:uppercase}
+#nx-equip h1{font:600 34px/1.07 'Cormorant Garamond',serif;margin:7px 0 12px;overflow-wrap:anywhere}
+#nx-equip .eq-hero-tags{display:flex;align-items:center;gap:7px;flex-wrap:wrap;color:var(--eq-dim);font-size:11px}
+#nx-equip .eq-hero-tags span{border:1px solid var(--eq-line);border-radius:4px;padding:2px 7px;background:var(--eq-paper)}
+#nx-equip .eq-tabs{display:flex;gap:0;flex-wrap:wrap;padding:0 18px;border-bottom:1px solid var(--eq-line)}
+#nx-equip .eq-tabs button{border:0;border-bottom:2px solid transparent;padding:13px 9px 12px;background:none;white-space:nowrap;font-size:11px;color:var(--eq-dim)}
+#nx-equip .eq-tabs button[aria-selected=true]{color:var(--eq-accent);font-weight:600;border-bottom-color:var(--eq-accent)}
+#nx-equip .eq-content{padding:24px 26px;min-height:400px}
+#nx-equip .eq-content h2{font:600 25px/1.2 'Cormorant Garamond',serif}
+#nx-equip .eq-content h3{font-size:12px;font-weight:600;margin-bottom:10px}
+#nx-equip .eq-subtitle{font-size:11px;color:var(--eq-dim);margin-top:6px;line-height:1.6}
+#nx-equip .eq-overview{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;margin-top:22px}
+#nx-equip .eq-info-box{background:var(--eq-muted-surface);padding:17px;border-radius:6px;min-width:0}
+#nx-equip .eq-info-box h3{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--eq-dim)}
+#nx-equip .eq-rows{margin:0}
+#nx-equip .eq-rows>div{display:flex;justify-content:space-between;align-items:baseline;gap:14px;border-bottom:1px solid var(--eq-line);padding:var(--eq-row-gap) 0;font-size:12px}
+#nx-equip .eq-rows>div:first-child{padding-top:0}
+#nx-equip .eq-rows>div:last-child{border-bottom:0;padding-bottom:0}
+#nx-equip .eq-rows dt{color:var(--eq-dim)}
+#nx-equip .eq-rows dd{margin:0;text-align:right;font-weight:500;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#nx-equip .eq-value-accent{color:var(--eq-accent)}
+#nx-equip .eq-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+#nx-equip .eq-action{border:1px solid var(--eq-line);border-radius:5px;padding:8px 12px;background:var(--eq-paper);color:var(--eq-text);font-size:11px;text-align:left}
+#nx-equip .eq-action-primary{background:var(--eq-selected);color:var(--eq-accent);border-color:var(--eq-accent)}
+#nx-equip .eq-section-rule{border-top:1px solid var(--eq-line);margin-top:20px;padding-top:16px}
+#nx-equip .eq-inline-facts{display:flex;gap:22px;flex-wrap:wrap;font-size:11px;color:var(--eq-dim)}
+#nx-equip .eq-inline-facts strong{display:block;color:var(--eq-text);font-weight:500;font-size:12px;margin-top:4px;font-variant-numeric:tabular-nums}
+#nx-equip .eq-stat-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+#nx-equip .eq-check{display:flex;align-items:center;gap:7px;font-size:11px;color:var(--eq-dim)}
+#nx-equip .eq-check input{accent-color:var(--eq-accent)}
+#nx-equip .eq-stat-columns{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:22px}
+#nx-equip .eq-stat-group+.eq-stat-group{margin-top:24px}
+#nx-equip .eq-stat-group h3{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--eq-accent);padding-bottom:9px;border-bottom:1px solid var(--eq-line);margin-bottom:10px}
+#nx-equip .eq-inspect{--eq-tip-bg:light-dark(#182641,#111d31);--eq-tip-edge:light-dark(#607eac,#4b6792);--eq-tip-text:light-dark(#f0f2fb,#f0f2fb);--eq-tip-soft:light-dark(#c4cfe2,#bdcbe1);--eq-tip-gold:light-dark(#ffe2a1,#ffe2a1);--eq-tip-green:light-dark(#b4efb9,#b4efb9);--eq-tip-blue:light-dark(#a6ddff,#a6ddff);--eq-tip-purple:light-dark(#d8c4ff,#d8c4ff);--eq-tip-red:light-dark(#ffb2b3,#ffb2b3);width:100%;max-width:440px;padding:22px;background:var(--eq-tip-bg);border:1px solid var(--eq-tip-edge);border-radius:5px;color:var(--eq-tip-text);font:500 14px/1.85 'IBM Plex Mono',monospace;box-shadow:0 5px 14px light-dark(#1b29421c,#00000025);overflow-wrap:anywhere}
+#nx-equip .eq-inspect .eq-inspect-name{font:600 20px/1.4 'Cinzel',serif;color:var(--eq-tip-gold);margin:0 0 10px}
+#nx-equip .eq-inspect-list{margin:0}
+#nx-equip .eq-inspect-line{display:flex;justify-content:space-between;align-items:baseline;gap:15px;padding:1px 0}
+#nx-equip .eq-inspect-line dt{font-weight:400}
+#nx-equip .eq-inspect-line dd{margin:0;text-align:right;flex:none;font-weight:600;font-variant-numeric:tabular-nums}
+#nx-equip .eq-inspect-dura{color:var(--eq-tip-soft);font-size:12px}
+#nx-equip .eq-inspect-divider{height:1px;background:var(--eq-tip-edge);opacity:.7;margin:13px 0}
+#nx-equip .eq-inspect [data-tone=health],#nx-equip .eq-inspect [data-tone=benefit]{color:var(--eq-tip-green)}
+#nx-equip .eq-inspect [data-tone=mana],#nx-equip .eq-inspect [data-tone=support]{color:var(--eq-tip-blue)}
+#nx-equip .eq-inspect [data-tone=attribute]{color:var(--eq-tip-purple)}
+#nx-equip .eq-inspect [data-tone=combat]{color:var(--eq-tip-gold)}
+#nx-equip .eq-inspect [data-tone=penalty]{color:var(--eq-tip-red)}
+#nx-equip .eq-inspect [data-tone=zero]{color:var(--eq-tip-soft)}
+#nx-equip .eq-inspect-requirements{color:var(--eq-tip-gold);font-size:12px;line-height:1.8}
+#nx-equip .eq-inspect-bod{color:var(--eq-tip-red);font-weight:600;margin-top:9px;font-size:12px}
+#nx-equip .eq-inspect-compact{padding:17px;font-size:13px;line-height:1.85}
+#nx-equip .eq-inspect-compact .eq-inspect-name{font-size:17px}
+#nx-equip .eq-inspect-compact .eq-inspect-line{gap:9px}
+#nx-equip .eq-inspection-area{margin-top:20px}
+#nx-equip .eq-zero{color:var(--eq-dim);font-size:11px}
+#nx-equip .eq-requirements{display:grid;grid-template-columns:1fr 1fr;gap:0 25px;margin-top:20px}
+#nx-equip .eq-requirement{padding:15px 0;border-bottom:1px solid var(--eq-line)}
+#nx-equip .eq-requirement span{font-size:11px;color:var(--eq-dim);display:block;margin-bottom:5px}
+#nx-equip .eq-requirement strong{font-size:13px;font-weight:500}
+#nx-equip .eq-source-block{border-top:1px solid var(--eq-line);margin-top:20px;padding-top:17px}
+#nx-equip .eq-source-block:first-of-type{border-top:0}
+#nx-equip .eq-source-row{display:flex;justify-content:space-between;align-items:start;gap:15px;border-bottom:1px solid var(--eq-line);padding:12px 0;font-size:12px}
+#nx-equip .eq-source-row:last-child{border:0}
+#nx-equip .eq-source-row small{display:block;font-size:11px;color:var(--eq-dim);margin-top:4px}
+#nx-equip .eq-source-row>span{color:var(--eq-dim);font-size:11px;text-align:right;flex:none}
+#nx-equip .eq-text-link{color:var(--eq-accent);text-decoration:underline;text-underline-offset:3px;background:none;border:0;padding:0;text-align:left;font-size:12px}
+#nx-equip .eq-ingredient-table{width:100%;border-collapse:collapse;margin-top:16px;font-size:12px}
+#nx-equip .eq-ingredient-table th{font-size:10px;letter-spacing:.7px;text-transform:uppercase;font-weight:500;color:var(--eq-dim);text-align:left;padding:9px 0;border-bottom:1px solid var(--eq-line)}
+#nx-equip .eq-ingredient-table td{border-bottom:1px solid var(--eq-line);padding:10px 0}
+#nx-equip .eq-ingredient-table th:last-child,#nx-equip .eq-ingredient-table td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+#nx-equip .eq-material-button{display:flex;align-items:center;gap:10px;border:0;background:none;padding:0;font-size:12px;text-align:left;color:var(--eq-text)}
+#nx-equip .eq-material-button img{width:26px;height:30px;flex:none}
+#nx-equip .eq-material-button span{text-decoration:underline;text-decoration-color:var(--eq-line);text-underline-offset:3px}
+#nx-equip .eq-material-panel{margin-top:18px;border:1px solid var(--eq-line);border-radius:6px;background:var(--eq-muted-surface);padding:16px}
+#nx-equip .eq-material-panel strong{font-weight:600;font-size:12px}
+#nx-equip .eq-material-panel p{font-size:11px;color:var(--eq-dim);margin-top:5px}
+#nx-equip .eq-recipe-breadcrumb{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:14px;font-size:11px;color:var(--eq-dim)}
+#nx-equip .eq-recipe-breadcrumb button{font-size:11px}
+#nx-equip .eq-rules{margin-top:20px}
+#nx-equip .eq-rule{display:flex;align-items:start;justify-content:space-between;gap:20px;border-bottom:1px solid var(--eq-line);padding:11px 0;font-size:12px}
+#nx-equip .eq-rule:last-child{border:0}
+#nx-equip .eq-rule>span:first-child{color:var(--eq-dim)}
+#nx-equip .eq-rule>span:last-child{text-align:right;font-weight:500}
+#nx-equip .eq-danger{color:var(--eq-danger)}
+#nx-equip .eq-ok{color:var(--eq-positive)}
+#nx-equip .eq-sheet-footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:13px 26px;border-top:1px solid var(--eq-line);color:var(--eq-dim);font-size:10px}
+#nx-equip .eq-live{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#nx-equip .eq-mobile-picker{display:none}
+@media(max-width:900px){#nx-equip .eq-workspace{grid-template-columns:175px minmax(0,1fr);gap:16px;padding:0 20px 20px}#nx-equip .eq-hero{padding:22px 20px;gap:15px}#nx-equip .eq-content{padding:22px 20px}#nx-equip .eq-tabs{padding:0 12px}#nx-equip .eq-tabs button{padding:12px 7px}#nx-equip h1{font-size:31px}#nx-equip .eq-overview{gap:18px}}
+@media(max-width:680px){#nx-equip .eq-browser{display:none}#nx-equip .eq-workspace{display:block;padding:0 16px 20px}#nx-equip .eq-mobile-picker{display:flex;align-items:center;gap:12px;margin-bottom:14px;font-size:11px;color:var(--eq-dim)}#nx-equip .eq-mobile-picker select{flex:1;min-width:0;font-size:13px}#nx-equip .eq-topline{padding:12px 16px}#nx-equip .eq-header{padding:18px 16px}#nx-equip .eq-content{min-height:400px}#nx-equip .eq-preview-label{padding-right:60px}}
+@media(max-width:420px){#nx-equip .eq-hero{padding:20px 16px;gap:12px}#nx-equip .eq-hero-image{width:62px;height:76px}#nx-equip .eq-hero-image img{width:44px;height:54px}#nx-equip h1{font-size:28px}#nx-equip .eq-hero-tags{gap:4px;font-size:10px}#nx-equip .eq-content{padding:20px 16px}#nx-equip .eq-overview,#nx-equip .eq-stat-columns{grid-template-columns:1fr}#nx-equip .eq-tabs{padding:0 9px}#nx-equip .eq-tabs button{padding:11px 7px;font-size:11px}#nx-equip .eq-preview-label{display:none}#nx-equip .eq-source-row{flex-wrap:wrap}#nx-equip .eq-sheet-footer{padding:12px 16px}#nx-equip .eq-rows>div{font-size:12px}#nx-equip .eq-topline span{margin:0 5px}}
+@media(pointer:coarse){#nx-equip button,#nx-equip input,#nx-equip select{min-height:44px}#nx-equip input,#nx-equip select{font-size:16px}}
+
+#nx-equip .eq-choice-icon,#nx-equip .eq-hero-image{position:relative;overflow:hidden;contain:paint}
+#nx-equip .eq-choice-icon img,#nx-equip .eq-hero-image img{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);min-width:0;min-height:0;max-width:calc(100% - 12px);max-height:calc(100% - 12px);object-fit:contain;image-rendering:pixelated}
+#nx-equip .eq-inspect-ability{margin-top:14px;border-top:1px solid var(--eq-line);padding-top:12px;font-size:11px;line-height:1.65;white-space:normal}#nx-equip .eq-inspect-ability strong{color:var(--eq-accent)}#nx-equip .eq-inspect-ability p{margin:8px 0 0;color:var(--eq-text)}
+#nx-equip .eq-spell-conditions{margin-top:12px}#nx-equip .eq-spell-conditions ul{padding-left:18px;margin:8px 0 0}#nx-equip .eq-spell-conditions li{margin:6px 0;line-height:1.65;overflow-wrap:anywhere}
+</style>
+<script type="application/json" id="eq-public-data">{}</script>
+<script>
+(() => {
+  const root = document.getElementById('nx-equip');
+  const data = window.NexiaWikiItemData || JSON.parse(document.getElementById('eq-public-data').textContent);
+  const get = selector => root.querySelector(selector);
+  const types = {3:'Senjata',4:'Baju',5:'Tameng',6:'Topi',7:'Aksesori',12:'Crown',13:'Mantle',24:'Mount'};
+  const jobs = data.jobNames || {0:'Semua job',1:'Warrior',2:'Rogue',3:'Mage',4:'Poet'};
+  const tabNames = {overview:'Ringkasan',stats:'Stat',requirements:'Persyaratan',sources:'Cara Mendapatkan',recipes:'Kreasi',rules:'Ketentuan'};
+  const state = {key:'burgundy_shield',tab:'stats',search:'',category:'all',showZero:false,material:null,recipeKey:null};
+  const design = {rowGap:12,radius:8};
+  const format = new Intl.NumberFormat('id-ID');
+  const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+  const num = value => format.format(Number(value) || 0);
+  const signed = value => (Number(value) > 0 ? '+' : '') + num(value);
+  const label = key => data.names[key]?.name || key.replaceAll('_',' ');
+  const picture = key => data.pictures['i' + data.names[key]?.icon];
+  const image = key => picture(key) ? `<img src="${picture(key)}" alt="">` : '<span aria-hidden="true">◇</span>';
+  const recipeFor = key => data.recipes.find(row => row.result === key);
+  const stats = [
+    ['ItmArmor','AC','Pertahanan'],['ItmHit','Hit','Pertempuran'],['ItmDam','Damage tambahan','Pertempuran'],
+    ['ItmVita','Vita','Atribut'],['ItmMana','Mana','Atribut'],['ItmMight','Might','Atribut'],
+    ['ItmWill','Will','Atribut'],['ItmGrace','Grace','Atribut'],['ItmProtection','Protection','Pertahanan'],
+    ['ItmHealing','Healing','Pemulihan'],['ItmWisdom','Wisdom','Pemulihan'],['ItmCon','CON','Atribut']
+  ];
+  function inspectLine(name,value,tone) {
+    return `<div class="eq-inspect-line" data-tone="${tone}"><dt>${escape(name)}</dt><dd>${escape(value)}</dd></div>`;
+  }
+  function baseStatRequirement(eq) {
+    const vita = Math.max(0,Number(eq.ItmVitaReq) || 0);
+    const magic = Math.max(0,Number(eq.ItmMagicReq) || 0);
+    const values = [];
+    if (vita > 0) values.push('Vita dasar ≥ ' + num(vita));
+    if (magic > 0) values.push('Magic dasar ≥ ' + num(magic));
+    return values.join(Number(eq.ItemReqVitaMagic) === 1 ? ' DAN ' : ' ATAU ');
+  }
+  function spellConditions(eq) {
+    const rows = eq.abilityRequirements || [];
+    return rows.length ? `<div class="eq-spell-conditions"><strong>Syarat mengaktifkan</strong><ul>${rows.map(text => `<li>${escape(text)}</li>`).join('')}</ul></div>` : '';
+  }
+  function spellInformation(eq) {
+    const rows = eq.abilities || [];
+    return rows.length ? `<div class="eq-inspect-ability"><strong>Spell tambahan${eq.abilityName ? ': ' + escape(eq.abilityName) : ''}</strong>${rows.map(text => `<p>${escape(text)}</p>`).join('')}${spellConditions(eq)}</div>` : '';
+  }
+  function itemInspection(eq,compact=false,displayName=label(state.key)) {
+    const tones = {
+      ItmVita:'health',ItmMana:'mana',ItmMight:'attribute',ItmWill:'attribute',ItmGrace:'attribute',
+      ItmCon:'attribute',ItmHit:'combat',ItmDam:'combat',ItmProtection:'support',ItmHealing:'support',ItmWisdom:'support'
+    };
+    const selectedStats = stats.filter(([key]) => Number(eq[key]) !== 0 || (!compact && state.showZero));
+    const shownStats = compact ? selectedStats.slice(0,6) : selectedStats;
+    const lines = shownStats.map(([key,name]) => {
+      const value = Number(eq[key]);
+      let tone = tones[key] || 'benefit';
+      if (key === 'ItmArmor') {
+        tone = value < 0 ? 'benefit' : 'penalty';
+      } else if (value < 0) {
+        tone = 'penalty';
+      }
+      if (value === 0) {
+        tone = 'zero';
+      }
+      return inspectLine(name,signed(value),tone);
+    });
+    const hasDamage = [eq.ItmMinimumSDamage,eq.ItmMaximumSDamage,eq.ItmMinimumLDamage,eq.ItmMaximumLDamage].some(value => Number(value) !== 0);
+    const damage = hasDamage || (!compact && state.showZero)
+      ? inspectLine('Damage S',num(eq.ItmMinimumSDamage) + '–' + num(eq.ItmMaximumSDamage),hasDamage ? 'combat' : 'zero')
+        + inspectLine('Damage L',num(eq.ItmMinimumLDamage) + '–' + num(eq.ItmMaximumLDamage),hasDamage ? 'combat' : 'zero')
+      : '';
+    const abilities = spellInformation(eq);
+    const grade = eq.ItmMark > 0 ? `<br>Grade ${num(eq.ItmMark)}` : '';
+    const might = eq.ItmMightRequired > 0 ? `<br>Might minimum ${num(eq.ItmMightRequired)}` : '';
+    const base = baseStatRequirement(eq);
+    const baseRequirement = base ? `<br>${escape(base)}` : '';
+    const gender = Number(eq.ItmSex) === 0 ? '<br>Khusus pria' : Number(eq.ItmSex) === 1 ? '<br>Khusus wanita' : '';
+    return `<div class="eq-inspect${compact ? ' eq-inspect-compact' : ''}" aria-label="Detail stat ${escape(displayName)}"><h3 class="eq-inspect-name">${escape(displayName)}</h3><dl class="eq-inspect-list eq-inspect-dura">${inspectLine('Durability',num(eq.ItmDurability),'zero')}</dl><div class="eq-inspect-divider"></div><dl class="eq-inspect-list">${damage}${lines.join('') || (damage ? '' : inspectLine('Bonus stat','Tidak ada','zero'))}</dl><div class="eq-inspect-divider"></div><div class="eq-inspect-requirements">${escape(jobs[eq.ItmPthId] || 'Job khusus')} · Level ${num(eq.ItmLevel)}${grade}${might}${baseRequirement}${gender}</div>${eq.ItmBoD > 0 ? '<p class="eq-inspect-bod">Break On Death Item</p>' : ''}${abilities}</div>`;
+  }
+  window.NexiaWikiInspection = {render:(eq,name) => itemInspection(eq,false,name)};
+
+  function save() {
+    if (window.openai?.setWidgetState) {
+      window.openai.setWidgetState({modelContent:{equipment:state.key,tab:state.tab,material:state.material},privateContent:{...state,mainPage:document.getElementById('classic-wiki-prototype')?.dataset.page || 'items'}}).catch(() => {});
+    }
+  }
+  function restore(saved) {
+    const value = saved?.privateContent;
+    if (value && data.equipment[value.key] && tabNames[value.tab]) {
+      Object.assign(state,value);
+    }
+  }
+  function rowList(values) {
+    return `<dl class="eq-rows">${values.map(([name,value]) => `<div><dt>${escape(name)}</dt><dd>${escape(value)}</dd></div>`).join('')}</dl>`;
+  }
+  function sourceRows(key) {
+    const rows = data.sources[key] || [];
+    if (!rows.length) {
+      return '<p class="eq-subtitle">Lokasi drop belum tercatat dalam pilihan data ini.</p>';
+    }
+    return rows.map(row => `<div class="eq-source-row"><div>${escape(row.mob)}<small>${escape(row.location)}</small></div><span>${row.coords ? 'Pintu masuk<br>' + escape(row.coords.x) + ', ' + escape(row.coords.y) : 'Koordinat belum tercatat'}</span></div>`).join('');
+  }
+  function mergedIngredients(recipe) {
+    const map = new Map();
+    recipe.ingredients.forEach(row => map.set(row.item,(map.get(row.item) || 0) + Number(row.amount)));
+    return [...map].map(([key,amount]) => ({key,amount}));
+  }
+  function renderBrowser() {
+    const keys = data.keys.filter(key => {
+      const eq = data.equipment[key];
+      return (state.category === 'all' || String(eq.ItmType) === state.category) && (label(key) + ' ' + key).toLowerCase().includes(state.search.toLowerCase().trim());
+    });
+    get('.eq-item-list').innerHTML = keys.map(key => {
+      const eq = data.equipment[key];
+      return `<button type="button" class="eq-choice cursor-interaction" data-equip="${escape(key)}" aria-pressed="${key===state.key}"><span class="eq-choice-icon">${image(key)}</span><span><strong>${escape(label(key))}</strong><small>${escape(types[eq.ItmType] || 'Lainnya')} · Lv.${num(eq.ItmLevel)}</small></span></button>`;
+    }).join('') || '<p class="eq-subtitle">Tidak ada item yang cocok.</p>';
+    get('.eq-browser-title>span').textContent = keys.length + ' item pilihan';
+    get('#eq-mobile-item').innerHTML = data.keys.map(key => `<option value="${escape(key)}">${escape(label(key))}</option>`).join('');
+    get('#eq-mobile-item').value = state.key;
+  }
+  function renderOverview(eq) {
+    const recipe = recipeFor(state.key);
+    const sourceCount = (data.sources[state.key] || []).length;
+    get('#eq-panel-overview').innerHTML = `<h2>Kenali perlengkapanmu</h2><p class="eq-subtitle">Bonus bawaan item, belum termasuk buff dan perlengkapan lain.</p><div class="eq-overview"><div>${itemInspection(eq,true)}<div class="eq-actions"><button type="button" class="eq-action cursor-interaction" data-open-tab="stats">Lihat seluruh stat →</button></div></div><div class="eq-info-box"><h3>Informasi singkat</h3>${rowList([['Slot',types[eq.ItmType] || 'Lainnya'],['Job',jobs[eq.ItmPthId] || 'Job khusus'],['Level minimum',num(eq.ItmLevel)],['Durability',num(eq.ItmDurability)]])}</div></div><div class="eq-section-rule"><div class="eq-inline-facts"><div>Cara mendapatkan<strong>${recipe ? 'Kreasi' : sourceCount ? 'Drop monster' : 'Belum tercatat'}</strong></div><div>Bahan kreasi<strong>${recipe ? mergedIngredients(recipe).length + ' jenis' : 'Tidak tercatat'}</strong></div><div>Penampilan<strong>Look ${num(eq.ItmLook)}</strong></div></div><div class="eq-actions"><button type="button" class="eq-action eq-action-primary cursor-interaction" data-open-tab="${recipe ? 'recipes' : 'sources'}">${recipe ? 'Lihat bahan kreasi' : 'Lihat cara mendapatkan'} ↗</button></div></div>`;
+  }
+  function renderStats(eq) {
+    get('#eq-panel-stats').innerHTML = `<div class="eq-stat-heading"><h2>Stat perlengkapan</h2><label class="eq-check"><input type="checkbox" data-show-zero ${state.showZero ? 'checked' : ''}> Tampilkan nilai 0</label></div><div class="eq-inspection-area">${itemInspection(eq)}</div><p class="eq-subtitle" style="margin-top:16px">Bonus bawaan item. Durability yang ditampilkan adalah nilai maksimum.</p>`;
+  }
+  function renderRequirements(eq) {
+    const rows = [['Level minimum',eq.ItmLevel > 0 ? num(eq.ItmLevel) : 'Tanpa syarat level'],['Job',jobs[eq.ItmPthId] || 'Job khusus'],['Grade minimum',eq.ItmMark > 0 ? num(eq.ItmMark) : 'Tanpa syarat grade'],['Might minimum',eq.ItmMightRequired > 0 ? num(eq.ItmMightRequired) : 'Tanpa syarat Might'],['Gender',eq.ItmSex === 2 ? 'Pria & wanita' : eq.ItmSex === 0 ? 'Pria' : 'Wanita']];
+    const base = baseStatRequirement(eq);
+    if (base) rows.push(['Vita / Magic dasar',base]);
+    get('#eq-panel-requirements').innerHTML = `<h2>Syarat memakai item</h2><p class="eq-subtitle">Periksa persyaratan sebelum menyiapkan bahan atau membeli perlengkapan.</p><div class="eq-requirements">${rows.map(([name,value]) => `<div class="eq-requirement"><span>${escape(name)}</span><strong>${escape(value)}</strong></div>`).join('')}</div>${(eq.abilityRequirements || []).length ? '<div class="eq-inspect-ability">' + spellConditions(eq) + '</div>' : ''}`;
+  }
+  function renderSources(eq) {
+    const recipe = recipeFor(state.key);
+    get('#eq-panel-sources').innerHTML = `<h2>Cara mendapatkan</h2><p class="eq-subtitle">Sumber item dan lokasi yang sudah tercatat di Wiki.</p>${recipe ? '<div class="eq-source-block"><h3>Melalui kreasi</h3><p class="eq-subtitle">Buat item menggunakan bahan yang sesuai melalui menu Kreasi di dalam game.</p><div class="eq-actions"><button type="button" class="eq-action eq-action-primary cursor-interaction" data-open-tab="recipes">Buka resep kreasi ↗</button></div></div>' : ''}<div class="eq-source-block"><h3>Drop monster</h3>${sourceRows(state.key)}</div><div class="eq-source-block"><h3>NPC & quest</h3><p class="eq-subtitle">Sumber NPC dan quest belum tercatat pada cuplikan ini.</p></div>`;
+  }
+  function renderRecipes() {
+    const recipeKey = state.recipeKey || state.key;
+    const recipe = recipeFor(recipeKey);
+    const uses = data.recipes.filter(row => row.ingredients.some(ingredient => ingredient.item === state.key));
+    let html = '<h2>Kreasi & bahan</h2>';
+    if (recipeKey !== state.key) {
+      html += `<div class="eq-recipe-breadcrumb"><button type="button" class="eq-text-link cursor-interaction" data-recipe-key="${escape(state.key)}">${escape(label(state.key))}</button><span>/</span><span>${escape(label(recipeKey))}</span></div>`;
+    }
+    if (recipe) {
+      const rows = mergedIngredients(recipe);
+      if (recipe.notice) html += `<p class="eq-subtitle">${escape(recipe.notice)}</p>`;
+      html += `<p class="eq-subtitle">Resep ${escape(label(recipeKey))}. Pilih bahan untuk melihat sumbernya.</p><table class="eq-ingredient-table"><thead><tr><th scope="col">Bahan</th><th scope="col">Jumlah</th></tr></thead><tbody>${rows.map(row => `<tr><td><button type="button" class="eq-material-button cursor-interaction" data-material="${escape(row.key)}">${image(row.key)}<span>${escape(label(row.key))}</span></button></td><td>×${num(row.amount)}</td></tr>`).join('')}</tbody></table>`;
+      if (state.material) {
+        html += `<div class="eq-material-panel"><strong>${escape(label(state.material))}</strong>${sourceRows(state.material)}${recipeFor(state.material) ? `<div class="eq-actions"><button type="button" class="eq-action cursor-interaction" data-recipe-key="${escape(state.material)}">Buka resep bahan ini ↗</button></div>` : ''}</div>`;
+      }
+      html += '<p class="eq-subtitle" style="margin-top:16px">Menu Kreasi di dalam game: Shift + I.</p>';
+    } else {
+      html += '<p class="eq-subtitle">Resep untuk membuat item ini belum tercatat.</p>';
+    }
+    if (uses.length) {
+      html += `<div class="eq-section-rule"><h3>Digunakan sebagai bahan untuk</h3><div class="eq-actions">${uses.map(row => `<button type="button" class="eq-action cursor-interaction" data-recipe-key="${escape(row.result)}">${escape(label(row.result))} ↗</button>`).join('')}</div></div>`;
+    }
+    get('#eq-panel-recipes').innerHTML = html;
+  }
+  function renderRules(eq) {
+    const wardrobe = Number(eq.ItmSkinnable) === 1 || [12,13,24].includes(Number(eq.ItmType));
+    const rows = [['Durability maksimum',num(eq.ItmDurability),''],['Dapat diperbaiki',eq.ItmRepairable === 1 ? 'Ya' : 'Tidak',''],['Bisa ditukar',eq.ItmExchangeable === 0 ? 'Ya' : 'Tidak',''],['Bisa dijatuhkan',eq.ItmDroppable === 0 ? 'Ya' : 'Tidak',''],['Izin penyimpanan dasar',eq.ItmDepositable === 0 ? 'Diizinkan' : 'Dilarang',''],['Tempat penyimpanan',wardrobe ? 'Wardrobe' : 'Bank biasa',''],['Break On Death',eq.ItmBoD > 0 ? 'Ya' : 'Tidak',eq.ItmBoD > 0 ? 'eq-danger' : ''],['Maksimum per stack',num(eq.ItmStackAmount),'']];
+    get('#eq-panel-rules').innerHTML = `<h2>Ketentuan item</h2><p class="eq-subtitle">Ketentuan dasar untuk jenis item ini.</p><div class="eq-rules">${rows.map(([name,value,color]) => `<div class="eq-rule"><span>${escape(name)}</span><span class="${color}">${escape(value)}</span></div>`).join('')}</div><p class="eq-subtitle" style="margin-top:18px">Status bonded, skin yang terpasang, dan aturan NPC dapat memberi batasan tambahan pada item yang kamu miliki.</p>`;
+  }
+  function renderPanels() {
+    const eq = data.equipment[state.key];
+    root.style.setProperty('--eq-row-gap',design.rowGap + 'px');
+    root.style.setProperty('--eq-radius',design.radius + 'px');
+    get('.eq-hero').innerHTML = `<div class="eq-hero-image">${image(state.key)}</div><div><div class="eq-kicker">${escape(types[eq.ItmType] || 'Perlengkapan')}</div><h1>${escape(label(state.key))}</h1><div class="eq-hero-tags"><span>${escape(jobs[eq.ItmPthId] || 'Job khusus')}</span><span>Level ${num(eq.ItmLevel)}</span><span>${eq.ItmSex === 2 ? 'Pria & wanita' : eq.ItmSex === 0 ? 'Pria' : 'Wanita'}</span></div></div>`;
+    renderOverview(eq);
+    renderStats(eq);
+    renderRequirements(eq);
+    renderSources(eq);
+    renderRecipes();
+    renderRules(eq);
+    root.querySelectorAll('[data-tab]').forEach(button => {
+      const active = button.dataset.tab === state.tab;
+      button.setAttribute('aria-selected',String(active));
+      get('#eq-panel-' + button.dataset.tab).hidden = !active;
+    });
+    get('[data-item-reference]').textContent = 'NEXIA CLASSIC';
+  }
+  function selectItem(key) {
+    if (!data.equipment[key]) return;
+    state.key = key;
+    state.material = null;
+    state.recipeKey = null;
+    renderBrowser();
+    renderPanels();
+    get('[data-live]').textContent = label(key) + ' · ' + tabNames[state.tab];
+    save();
+  }
+  root.addEventListener('click', event => {
+    const button = event.target.closest('button');
+    if (!button) return;
+    if (button.dataset.equip) {
+      selectItem(button.dataset.equip);
+      return;
+    }
+    if (button.dataset.tab || button.dataset.openTab) {
+      state.tab = button.dataset.tab || button.dataset.openTab;
+    } else if (button.dataset.material) {
+      state.material = button.dataset.material;
+    } else if (button.dataset.recipeKey) {
+      state.recipeKey = button.dataset.recipeKey;
+      state.material = null;
+    } else if (button.classList.contains('eq-theme')) {
+      const dark = getComputedStyle(root).colorScheme === 'dark' || (!root.style.colorScheme && matchMedia('(prefers-color-scheme: dark)').matches);
+      root.style.colorScheme = dark ? 'light' : 'dark';
+      return;
+    } else return;
+    renderPanels();
+    get('[data-live]').textContent = label(state.key) + ' · ' + tabNames[state.tab];
+    save();
+  });
+  root.addEventListener('change', event => {
+    if (event.target.matches('[data-show-zero]')) {
+      state.showZero = event.target.checked;
+      renderPanels();
+      save();
+    }
+  });
+  get('.eq-search input').addEventListener('input', event => {
+    state.search = event.target.value;
+    renderBrowser();
+    save();
+  });
+  get('.eq-category').addEventListener('change', event => {
+    state.category = event.target.value;
+    renderBrowser();
+    save();
+  });
+  get('#eq-mobile-item').addEventListener('change', event => selectItem(event.target.value));
+  root.addEventListener('classic:equip-select', event => {
+    const detail = event.detail || {};
+    if (!data.equipment[detail.key]) {
+      return;
+    }
+    if (tabNames[detail.tab]) {
+      state.tab = detail.tab;
+    }
+    selectItem(detail.key);
+  });
+  restore(window.openai?.widgetState);
+  get('.eq-search input').value = state.search;
+  get('.eq-category').value = state.category;
+  renderBrowser();
+  renderPanels();
+  addEventListener('openai:set_globals', event => {
+    if (event.detail?.globals?.widgetState) {
+      restore(event.detail.globals.widgetState);
+      get('.eq-search input').value = state.search;
+      get('.eq-category').value = state.category;
+      renderBrowser();
+      renderPanels();
+    }
+  });
+  if (globalThis.Tweak) {
+    const tweak = new Tweak({container:root,onChange:renderPanels});
+    tweak.addSlider(design,'rowGap',{label:'Jarak baris informasi',min:8,max:18,unit:'px'});
+    tweak.addSlider(design,'radius',{label:'Sudut panel detail',min:0,max:16,unit:'px'});
+  }
+})();
+</script>
+</section>
+</div>
+<style>
+
+#classic-wiki-prototype{--cw-background:#17130f;--cw-panel:#221c16;--cw-panel-raised:#2b241c;--cw-text:#e2d7c2;--cw-secondary:#b4a68f;--cw-border:#4b3e2c;--cw-gold:#c6a66a;--cw-selected:#352b1d;background:var(--cw-background);color:var(--cw-text);color-scheme:dark;border:1px solid var(--cw-border);border-radius:9px;overflow:hidden;font:13px/1.6 'Inter',sans-serif;min-width:0;text-align:left}
+#classic-wiki-prototype *{box-sizing:border-box}
+#classic-wiki-prototype [hidden]{display:none!important}
+#classic-wiki-prototype .cw-header{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 28px 23px;background:repeating-linear-gradient(0deg,#ffffff02 0,#ffffff02 1px,transparent 1px,transparent 4px),linear-gradient(110deg,#2c2217,#211b15);border-bottom:1px solid #705836}
+#classic-wiki-prototype .cw-brand{display:flex;align-items:center;gap:13px;color:#d5bb88;font:600 20px/1.2 'Cinzel',serif;letter-spacing:1.3px}
+#classic-wiki-prototype .cw-brand small{display:block;margin-top:6px;color:var(--cw-secondary);font:400 10px/1.4 'Inter',sans-serif;letter-spacing:3.2px}
+#classic-wiki-prototype .cw-crest{display:grid;place-items:center;width:43px;height:47px;background:#302719;border:1px solid #735f3e;border-radius:5px 5px 17px 17px;color:#c5a76d}
+#classic-wiki-prototype .cw-crest svg{width:23px;height:23px}
+#classic-wiki-prototype .cw-edition{font:400 15px/1.4 'Cormorant Garamond',serif;color:#b5a58a;padding-right:65px}
+#classic-wiki-prototype .cw-navigation{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:7px;padding:12px 22px;background:#201911;border-top:1px solid #ffffff05;border-bottom:1px solid var(--cw-border)}
+#classic-wiki-prototype .cw-navigation :is(button,a){position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:linear-gradient(#2c2319,#251d14);border:1px solid #443622;border-radius:6px;min-height:72px;padding:11px 5px;font:500 12px/1.4 'Inter',sans-serif;color:#c7b89c;box-shadow:inset 0 1px #ffffff04;transition:background .16s,border-color .16s}
+#classic-wiki-prototype .cw-menu-symbol{font:400 23px/1.15 'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif;filter:saturate(.72)}
+#classic-wiki-prototype .cw-navigation :is(button,a) small{position:absolute;top:4px;right:4px;font-size:8px;color:#b3a38b;letter-spacing:.2px}
+#classic-wiki-prototype .cw-navigation :is(button,a) svg{width:15px;height:15px;flex:none;stroke-width:1.6}
+#classic-wiki-prototype .cw-navigation :is(button,a)[aria-current=page]{background:#3a2d1b;border-color:#82683f;color:#dfc48d;box-shadow:inset 0 1px #c5a76d14}
+#classic-wiki-prototype .cw-navigation :is(button,a):not(:disabled):hover{background:#3c3020;border-color:#8b744d;color:#e3cfab}
+#classic-wiki-prototype .cw-navigation :is(button,a):disabled{color:#a69780;background:#231c14;border-color:#3c3021;opacity:.78}
+#classic-wiki-prototype .cw-navigation a{text-decoration:none}
+#classic-wiki-prototype .cw-location{display:flex;gap:11px;align-items:center;padding:18px 28px 23px;color:var(--cw-secondary);font-size:11px}
+#classic-wiki-prototype .cw-location strong{font-weight:500;color:var(--cw-text)}
+#classic-wiki-prototype .cw-location-divider{color:#66553d}
+#classic-wiki-prototype .cw-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px 28px;border-top:1px solid var(--cw-border);font-size:10px;color:var(--cw-secondary)}
+#classic-wiki-prototype .cw-footer b{font-weight:400;color:var(--cw-gold);margin:0 5px}
+#classic-wiki-prototype .cw-explore{padding:0 28px 28px}
+#classic-wiki-prototype .cw-welcome{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 23px;background:radial-gradient(ellipse at top left,#44321b77,transparent 75%),#211b14;border:1px solid #4d3b24;border-radius:7px}
+#classic-wiki-prototype .cw-welcome-title{display:flex;align-items:center;gap:17px;min-width:0}
+#classic-wiki-prototype .cw-compass{font:400 37px/1 'Segoe UI Emoji','Apple Color Emoji',sans-serif;filter:saturate(.65);flex:none}
+#classic-wiki-prototype .cw-eyebrow{font-size:9px;letter-spacing:1.8px;color:#c0a577}
+#classic-wiki-prototype .cw-welcome h1{margin:8px 0 9px;font:600 30px/1.15 'Cormorant Garamond',serif;color:#e2cfa9}
+#classic-wiki-prototype .cw-welcome p{margin:0;color:#b8aa93;font-size:11px;line-height:1.7}
+#classic-wiki-prototype .cw-surprise{display:flex;align-items:center;justify-content:center;gap:9px;flex:none;padding:11px 13px;border:1px solid #866b41;border-radius:5px;background:#3b2c19;color:#dfc48e;font:500 11px/1.4 'Inter',sans-serif}
+#classic-wiki-prototype .cw-surprise>span{font-size:18px;filter:saturate(.65)}
+#classic-wiki-prototype .cw-paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin-top:17px}
+#classic-wiki-prototype .cw-path{display:flex;align-items:center;gap:12px;padding:18px 15px;border:1px solid #493b28;background:#251e16;border-radius:6px;text-align:left;min-width:0;color:#d2bd96}
+#classic-wiki-prototype .cw-path-symbol{font:400 25px/1 'Segoe UI Emoji','Apple Color Emoji',sans-serif;filter:saturate(.65);flex:none}
+#classic-wiki-prototype .cw-path strong{display:block;font:600 18px/1.2 'Cormorant Garamond',serif;color:#d8c297}
+#classic-wiki-prototype .cw-path small{display:block;color:#b0a18a;font-size:10px;line-height:1.5;margin-top:7px}
+#classic-wiki-prototype .cw-path-arrow{margin-left:auto;color:#ad8e58;font-size:18px;flex:none}
+#classic-wiki-prototype .cw-path:hover,#classic-wiki-prototype .cw-surprise:hover{background:#382a1a;border-color:#967b4d}
+#classic-wiki-prototype .cw-featured-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:29px 0 13px}
+#classic-wiki-prototype .cw-featured-heading h2{font:600 24px/1.2 'Cormorant Garamond',serif;color:#d7c298;margin:0}
+#classic-wiki-prototype .cw-featured-heading>span{font-size:10px;color:#ac9f88}
+#classic-wiki-prototype .cw-featured{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+#classic-wiki-prototype .cw-discovery{background:#241d15;border:1px solid #4b3b26;border-radius:7px;overflow:hidden;min-width:0}
+#classic-wiki-prototype .cw-discovery-meta{display:flex;justify-content:space-between;gap:12px;padding:13px 16px;color:#baa78a;font-size:10px}
+#classic-wiki-prototype .cw-discovery-body{text-align:center;padding:5px 15px 17px;background:radial-gradient(ellipse at 50% 20%,#a17a2b18,transparent 65%)}
+#classic-wiki-prototype .cw-discovery-art{display:grid;place-items:center;height:82px;margin-bottom:13px}
+#classic-wiki-prototype .cw-discovery-art img{width:55px;height:68px;object-fit:contain;image-rendering:pixelated}
+#classic-wiki-prototype .cw-discovery h3{font:600 22px/1.15 'Cormorant Garamond',serif;color:#ddc89f;margin:0 0 7px;overflow-wrap:anywhere}
+#classic-wiki-prototype .cw-discovery p{font-size:11px;color:#b3a48c;margin:0}
+#classic-wiki-prototype .cw-discovery-actions{display:flex;border-top:1px solid #453723;background:#201a13}
+#classic-wiki-prototype .cw-discovery-actions button{flex:1;display:flex;justify-content:center;align-items:center;gap:6px;padding:11px 5px;border:0;background:none;color:#c9b184;font:500 11px/1.4 'Inter',sans-serif}
+#classic-wiki-prototype .cw-discovery-actions button+button{border-left:1px solid #453723}
+#classic-wiki-prototype .cw-discovery-actions button:hover{background:#362918;color:#e1cfa9}
+#classic-wiki-prototype #nx-equip{--eq-page:var(--cw-background);--eq-paper:var(--cw-panel);--eq-muted-surface:var(--cw-panel-raised);--eq-text:var(--cw-text);--eq-dim:var(--cw-secondary);--eq-line:var(--cw-border);--eq-accent:var(--cw-gold);--eq-selected:var(--cw-selected);--eq-positive:#afc09b;--eq-danger:#d0a09a;color-scheme:dark;border-radius:0}
+#classic-wiki-prototype #nx-equip .eq-header,#classic-wiki-prototype #nx-equip .eq-topline{display:none}
+#classic-wiki-prototype #nx-equip .eq-workspace{padding-top:0}
+#classic-wiki-prototype #nx-equip .eq-browser-title h2{font-family:'Cinzel',serif;font-size:18px;color:#d0b781}
+#classic-wiki-prototype #nx-equip .eq-choice{border-radius:5px}
+#classic-wiki-prototype #nx-equip .eq-choice[aria-pressed=true]{border-color:#645033;background:#30261a}
+#classic-wiki-prototype #nx-equip .eq-choice strong{color:#dacfba}
+#classic-wiki-prototype #nx-equip .eq-hero{background:linear-gradient(115deg,#302619,#221c16 83%)}
+#classic-wiki-prototype #nx-equip h1{font:600 27px/1.3 'Cinzel',serif;color:#decca8;margin:9px 0 12px}
+#classic-wiki-prototype #nx-equip .eq-hero-image{background:#211a12;border-color:#695333;box-shadow:inset 0 0 18px #00000022}
+#classic-wiki-prototype #nx-equip .eq-hero-tags span{background:#292117;color:#c0b196;border-color:#51412d}
+#classic-wiki-prototype #nx-equip .eq-tabs{background:#251e16}
+#classic-wiki-prototype #nx-equip .eq-tabs button{color:#baac96}
+#classic-wiki-prototype #nx-equip .eq-tabs button[aria-selected=true]{color:#d5ba84;border-bottom-color:#ac8b51}
+#classic-wiki-prototype #nx-equip .eq-content h2{color:#d9c6a2;font-size:24px}
+#classic-wiki-prototype #nx-equip .eq-inspect{--eq-tip-bg:#242019;--eq-tip-edge:#66583e;--eq-tip-text:#e4d8c1;--eq-tip-soft:#b9ae99;--eq-tip-gold:#d7bd86;--eq-tip-green:#b4c69e;--eq-tip-blue:#a4bbc5;--eq-tip-purple:#beb3cd;--eq-tip-red:#d0a09a;box-shadow:0 4px 12px #0000001a;background:linear-gradient(135deg,#29231b,#211d17);border-radius:5px}
+#classic-wiki-prototype #nx-equip .eq-inspect .eq-inspect-name{font-size:19px;letter-spacing:.15px}
+#classic-wiki-prototype #nx-equip .eq-inspect-compact .eq-inspect-name{font-size:16px}
+#classic-wiki-prototype #nx-equip .eq-inspect-line dt{font-weight:400;opacity:.95}
+#classic-wiki-prototype #nx-equip .eq-inspect-line dd{font-weight:500}
+#classic-wiki-prototype #nexia-wiki-preview{--nw-ground:var(--cw-background);--nw-paper:var(--cw-panel);--nw-soft:var(--cw-panel-raised);--nw-ink:var(--cw-text);--nw-muted:var(--cw-secondary);--nw-line:var(--cw-border);--nw-gold:var(--cw-gold);--nw-gold-soft:var(--cw-selected);--nw-green:#afc09b;border-radius:0;color-scheme:dark}
+#classic-wiki-prototype #nexia-wiki-preview .nw-masthead,#classic-wiki-prototype #nexia-wiki-preview .nw-breadcrumb,#classic-wiki-prototype #nexia-wiki-preview .nw-intro,#classic-wiki-prototype #nexia-wiki-preview .nw-tabs,#classic-wiki-prototype #nexia-wiki-preview .nw-footer{display:none}
+#classic-wiki-prototype #nexia-wiki-preview .nw-main{padding-top:0}
+#classic-wiki-prototype #nexia-wiki-preview .nw-searchbar{padding-top:0}
+#classic-wiki-prototype #nexia-wiki-preview .nw-detail-head{background:linear-gradient(115deg,#302619,#282016)}
+#classic-wiki-prototype #nexia-wiki-preview .nw-table tr[data-selected=true] td{background:#34291c}
+#classic-wiki-prototype #nexia-wiki-preview .nw-detail-head h3{color:#dfcda9}
+#classic-wiki-prototype{--cw-border:#8d6c36;border:2px solid #bf994f;box-shadow:inset 0 0 0 2px #4c371a,inset 0 0 0 3px #a27b3333}
+#classic-wiki-prototype .cw-header{border-bottom-color:#b48b43}
+#classic-wiki-prototype .cw-navigation{border-bottom-color:#987239}
+#classic-wiki-prototype .cw-navigation :is(button,a){border-color:#86602d}
+#classic-wiki-prototype .cw-navigation :is(button,a)[aria-current=page]{border-color:#d0ad63;color:#e8cb8f}
+#classic-wiki-prototype .cw-welcome,#classic-wiki-prototype .cw-path,#classic-wiki-prototype .cw-discovery{border-color:#a27c3b}
+#classic-wiki-prototype #nx-equip .eq-sheet,#classic-wiki-prototype #nexia-wiki-preview .nw-detail{border-color:#a98442}
+#classic-wiki-prototype #nx-equip .eq-inspect{--eq-tip-edge:#99763a}
+@media(max-width:760px){#classic-wiki-prototype .cw-navigation{gap:5px;padding:9px 16px;grid-template-columns:repeat(4,minmax(0,1fr))}#classic-wiki-prototype .cw-header{padding:21px 20px}#classic-wiki-prototype .cw-edition{display:none}#classic-wiki-prototype .cw-location{padding:16px 20px 20px}#classic-wiki-prototype .cw-footer{padding:16px 20px}}
+@media(max-width:450px){#classic-wiki-prototype .cw-header{padding:19px 16px}#classic-wiki-prototype .cw-brand{font-size:17px;gap:10px}#classic-wiki-prototype .cw-brand small{font-size:9px}#classic-wiki-prototype .cw-navigation{padding:9px 12px}#classic-wiki-prototype .cw-navigation :is(button,a){font-size:11px;padding:10px 5px}#classic-wiki-prototype .cw-navigation :is(button,a) svg{display:none}#classic-wiki-prototype .cw-location{padding:15px 16px 18px}#classic-wiki-prototype #nx-equip h1{font-size:23px}#classic-wiki-prototype .cw-footer{padding:15px 16px;font-size:9px}}
+@media(pointer:coarse){#classic-wiki-prototype .cw-navigation :is(button,a){min-height:44px}}
+@media(max-width:820px){#classic-wiki-prototype .cw-welcome{align-items:start;flex-direction:column;gap:15px}#classic-wiki-prototype .cw-paths{grid-template-columns:1fr}#classic-wiki-prototype .cw-path{padding:15px 17px}#classic-wiki-prototype .cw-path small{margin-top:4px;font-size:11px}#classic-wiki-prototype .cw-featured{gap:10px}#classic-wiki-prototype .cw-discovery h3{font-size:20px}}
+@media(max-width:550px){#classic-wiki-prototype .cw-explore{padding:0 16px 22px}#classic-wiki-prototype .cw-featured{grid-template-columns:1fr}#classic-wiki-prototype .cw-discovery-body{display:grid;grid-template-columns:60px minmax(0,1fr);gap:0 15px;text-align:left;padding:10px 17px 18px}#classic-wiki-prototype .cw-discovery-art{grid-row:1/3;height:65px;margin:0}#classic-wiki-prototype .cw-discovery-art img{width:45px;height:58px}#classic-wiki-prototype .cw-discovery h3{align-self:end}#classic-wiki-prototype .cw-welcome{padding:19px 17px}#classic-wiki-prototype .cw-welcome-title{gap:12px}#classic-wiki-prototype .cw-welcome h1{font-size:27px}#classic-wiki-prototype .cw-compass{font-size:29px}#classic-wiki-prototype .cw-navigation :is(button,a){min-height:70px}#classic-wiki-prototype .cw-navigation :is(button,a) small{font-size:8px}#classic-wiki-prototype .cw-featured-heading{margin-top:24px}}
+@media(prefers-reduced-motion:reduce){#classic-wiki-prototype .cw-navigation :is(button,a){transition:none}}
+
+#classic-wiki-prototype .cw-navigation [data-cw-page="mobs"]>span:last-child{color:#dfb0a0}
+#classic-wiki-prototype .cw-navigation [data-cw-page="maps"]>span:last-child{color:#b9cba5}
+#classic-wiki-prototype .cw-navigation [data-cw-page="skills"]>span:last-child{color:#cbbbdc}
+#classic-wiki-prototype #nx-equip .eq-tabs [data-tab="overview"]::before{content:"📜 ";}
+#classic-wiki-prototype #nx-equip .eq-tabs [data-tab="stats"]::before{content:"📊 ";}
+#classic-wiki-prototype #nx-equip .eq-tabs [data-tab="requirements"]::before{content:"🎓 ";}
+#classic-wiki-prototype #nx-equip .eq-tabs [data-tab="sources"]::before{content:"📍 ";}
+#classic-wiki-prototype #nx-equip .eq-tabs [data-tab="recipes"]::before{content:"⚒️ ";}
+#classic-wiki-prototype #nx-equip .eq-tabs [data-tab="rules"]::before{content:"📋 ";}
+#classic-wiki-prototype #classic-skills-browser .sk-paths button::before{content:"🛤️ ";}
+#classic-wiki-prototype #classic-skills-browser .sk-list strong{color:#c8b9dc}
+#classic-wiki-prototype #classic-skills-browser .sk-list strong::before{content:"✨ ";}
+
+#classic-wiki-prototype[data-item-document] .eq-browser,#classic-wiki-prototype[data-item-document] .eq-mobile-picker{display:none}
+#classic-wiki-prototype[data-item-document] .eq-workspace{display:block;padding:0 28px 28px}
+#classic-wiki-prototype[data-item-document] .eq-content{max-width:1000px}
+#classic-wiki-prototype[data-item-document] .item-return{color:#ddc28a;border:1px solid #a17c3d;border-radius:5px;padding:10px 14px;background:#352818;text-decoration:none;font:500 12px/1.5 'Inter',sans-serif;max-width:100%;text-align:center}
+#classic-wiki-prototype[data-item-document] .item-page-location{padding:19px 28px;font:400 12px/1.7 'Inter',sans-serif;color:#bca98a}
+#classic-wiki-prototype[data-item-document] .item-page-location span{margin:0 9px;color:#7c6138}
+#classic-wiki-prototype[data-item-document] .item-page-location strong{font-weight:500;color:#dfc38f}
+#classic-wiki-prototype #item-fallback{padding:12px 28px 30px;font:400 13px/1.7 'Inter',sans-serif;color:#d5c3a3}
+#classic-wiki-prototype #item-fallback h1{font:600 28px/1.2 'Cormorant Garamond',serif;color:#dfc18b}
+#classic-wiki-prototype #item-fallback a{display:block;padding:12px;border:1px solid #876632;background:#292015;margin-top:10px;color:#d7b97c;text-decoration:none;border-radius:5px}
+@media(max-width:650px){#classic-wiki-prototype[data-item-document] .cw-header{align-items:start;flex-direction:column;gap:17px}#classic-wiki-prototype[data-item-document] .item-page-location{padding:16px}#classic-wiki-prototype[data-item-document] .eq-workspace{padding:0 12px 18px}}
+</style>
+<script>
+(() => {
+  const params=new URLSearchParams(location.search);
+  const requested=params.get('item')||'';
+  const id=params.get('id');
+  const data=window.NexiaWikiItemData;
+  const alternatives=data.variants[requested]||[];
+  let selected=data.equipment[requested] ? requested : null;
+  if(alternatives.length && id) selected=alternatives.find(key=>String(data.equipment[key].ItmId)===id)||null;
+  const escape=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const from=params.get('from')||'monsters.html';
+  const allowed=['index.html','monsters.html','database.html','maps.html','skills.html'];
+  let safeFrom=allowed.includes(from.split('?')[0]) ? from : 'monsters.html';
+  if (window.NexiaWikiRoutes?.web) {
+    const pages={'index.html':'explore','monsters.html':'mobs','database.html':'recipes','maps.html':'maps','skills.html':'skills'};
+    const part=safeFrom.split('?')[0];
+    const query=safeFrom.includes('?') ? safeFrom.slice(safeFrom.indexOf('?')) : '';
+    safeFrom=window.NexiaWikiRoutes.href(pages[part])+query;
+  }
+  const back=document.getElementById('item-back');
+  back.href=safeFrom;
+  back.addEventListener('click',event=>{
+    event.preventDefault();
+    if(history.length<=1) window.close();
+    setTimeout(()=>location.assign(safeFrom),120);
+  });
+  const name=data.names[requested]?.name || data.equipment[selected]?.ItmDescription || requested;
+  document.querySelector('[data-item-title]').textContent=name;
+  document.title=(name||'Detail Item')+' — Nexia Classic Wiki';
+  if(selected) {
+    window.NexiaWikiRequestedItem=selected;
+    data.keys=[selected];
+    document.getElementById('nx-equip').dispatchEvent(new CustomEvent('classic:equip-select',{detail:{key:selected,tab:'overview'}}));
+  } else {
+    document.getElementById('item-content').hidden=true;
+    const panel=document.getElementById('item-fallback');
+    panel.hidden=false;
+    panel.innerHTML=alternatives.length
+      ? '<h1>'+escape(name)+'</h1><p>Ada beberapa definisi item dengan identifier yang sama. Pilih variannya:</p>'+alternatives.map(key=>{
+        const item=data.equipment[key];
+        const url=new URL(location.href);url.searchParams.set('id',item.ItmId);
+        return '<a href="'+escape(url.href)+'">'+escape(item.ItmDescription)+' · Lv. '+item.ItmLevel+' · ID '+item.ItmId+'</a>';
+      }).join('')
+      : '<h1>'+escape(name||'Item belum tercatat')+'</h1><p>Stat item ini belum tersedia di cuplikan database lokal.</p>';
+  }
+})();
+</script>
+</main>
+</body>
+</html>

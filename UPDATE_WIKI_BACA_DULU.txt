@@ -1,0 +1,301 @@
+UPDATE GUIDE HUNTING SEMUA WILAYAH - 19 NOVEMBER 2026
+
+Guide > Hunting & EXP sekarang menampilkan 117 goa/lokasi, 12 kelompok wilayah,
+dengan rincian monster menurut spawn pada 692 map.
+Termasuk Buya, Kugnae, Belantara, Jepang (pantai, hutan, Iga Ninja, gua jenderal),
+Mistik Non-PK/PK/II, Kutub, Gunung Perampok, Padang Nan Luas, Nagnang dan lainnya.
+Ada pencarian nama goa/map/monster, pemilihan wilayah, halaman daftar,
+serta rincian lantai dan tautan peta. Goa bernama sama berbeda kota dipisahkan.
+Boss dipisahkan dari acuan level hunting. Syarat yang belum terverifikasi ditandai.
+Syarat masuk, penalti level, informasi pada peta, Goa Sute, seluruh quest,
+Quest Harian dan Panduan Buletin sebelumnya tetap termasuk.
+
+FILE YANG DITIMPA DI VPS /var/www/html/wiki/:
+  index.html
+  database.html
+  monsters.html
+  maps.html
+  skills.html
+  guide.html
+
+UPDATE_GUIDE_QUEST.rar berisi enam HTML tersebut dan empat gambar dari paket
+sebelumnya: wiki/assets/maps/world/102.png, 660.png, 1080.png, 2052.png.
+Jika empat gambar itu sudah ada di VPS, untuk update kali ini cukup enam HTML.
+Ekstrak isi RAR ke /var/www/html/ dengan mempertahankan folder wiki di dalamnya,
+atau pindahkan file manual sesuai path. Struktur directory tidak berubah.
+Setelah update, Ctrl+F5 lalu buka /wiki/guide?tab=hunting.
+Wilayah Jepang: /wiki/guide?tab=hunting&wilayah=jepang.
+
+Data panduan sudah tertanam dalam HTML. File src, tools, data JSON, SQL dan
+laporan audit tidak perlu dipindahkan ke VPS. Tidak ada koneksi database langsung.
+Tidak ada perubahan update_status.sh, Nginx, atau script game untuk update ini.
+Map 108 tetap dikeluarkan. Paket belum dipasang ke VPS oleh Codex.
+
+
+UPDATE GOA SUTE + HUNTING & EXP - 19 NOVEMBER 2026
+
+Goa Sute / Penjara Sute ditambahkan pada peta Buya, pintu (103-104,22).
+Masuk memerlukan quest Sute atau Bulan Mage yang aktif; ruangan harus kosong.
+Guide > Hunting & EXP memuat Mistik I Non-PK, Mistik I PK, Mistik II:
+syarat masuk normal, level monster, rentang hunting, jalur yang belum dibuka,
+aturan penalti EXP dan kalkulator selisih level. Informasi juga tampil pada peta.
+Semua 78 quest, 8 kegiatan harian dan Panduan Buletin tetap dipertahankan.
+Koreksi Bulan Putih khusus Rogue serta tautan peta quest sebelumnya sudah termasuk.
+
+FILE YANG DIPINDAH KE VPS:
+Timpa di /var/www/html/wiki/:
+  index.html
+  database.html
+  monsters.html
+  maps.html
+  skills.html
+  guide.html
+Tambahkan /var/www/html/wiki/assets/maps/world/660.png (Goa Sute).
+
+Paket UPDATE_GUIDE_QUEST.rar berisi keenam HTML dan 4 gambar peta:
+wiki/assets/maps/world/102.png, 660.png, 1080.png, 2052.png.
+Tiga gambar selain 660 adalah tambahan quest dari paket sebelumnya.
+Ekstrak isi RAR ke /var/www/html/ dengan mempertahankan folder wiki di dalamnya,
+atau pindahkan file secara manual sesuai path di atas. Directory website tetap.
+Kemudian Ctrl+F5 pada browser. Menu baru: /wiki/guide?tab=hunting.
+
+Tidak perlu memindahkan file src, tools, data/hunting-public.json, atau SQL:
+data panduan sudah tertanam dalam HTML. Tidak ada koneksi browser ke database.
+Tidak ada perubahan script game, konfigurasi Nginx, atau update_status.sh.
+Map 108 tetap dikeluarkan. Paket belum dipasang ke VPS oleh Codex.
+
+
+KOREKSI GUIDE BULAN PUTIH - 19 NOVEMBER 2026
+
+Kapak Bulan Putih khusus Rogue level 35, bukan semua job.
+NPC: Soryu, kuil Rogue Buya (6,4), atau Gwanse, kuil Rogue Kugnae (5,4).
+Ucapkan bulan putih; pakai 2 Gelang Pembisik untuk memulai ujian.
+Guide, filter job, daftar NPC, laporan audit dan paket upload telah dikoreksi.
+Aturan quest pada Lua game sudah benar dan tidak diubah untuk koreksi ini.
+
+File yang berubah untuk VPS ada di /var/www/html/wiki/:
+index.html, database.html, monsters.html, maps.html, skills.html, guide.html.
+Timpa keenam HTML tersebut lalu Ctrl+F5.
+
+UPDATE_GUIDE_QUEST.rar berisi enam HTML dan tiga PNG tambahan sebelumnya:
+wiki/assets/maps/world/102.png, 1080.png, 2052.png.
+Map 108 tetap dikeluarkan. Struktur directory website tetap /var/www/html/wiki/.
+Data Quest tetap statis tanpa koneksi langsung ke database game.
+Paket belum dipasang ke VPS oleh Codex.
+
+
+REVISI: MAP 108 DIABAIKAN - 18 NOVEMBER 2026
+
+Map 108 dan NPC Splinter Clone tidak dimasukkan ke Guide Quest / paket Wiki.
+Keahlian Menebang memakai Splinter di map Splinter, Hutan Belantara (4,6).
+
+UPDATE_GUIDE_QUEST.rar terbaru berisi:
+6 HTML dalam wiki/: index.html, database.html, monsters.html,
+maps.html, skills.html, guide.html.
+3 PNG dalam wiki/assets/maps/world/: 102.png, 1080.png, 2052.png.
+
+Timpa file sesuai foldernya di /var/www/html/wiki/.
+Atau ekstrak RAR ke /var/www/html/ dengan mempertahankan folder wiki.
+Setelah upload, Ctrl+F5. Paket ini belum dipasang ke VPS oleh Codex.
+Perintah rutin tetap sudo bash /home/classic/update_status.sh,
+tetapi perintah itu tidak menggantikan upload HTML/PNG.
+Data Wiki tetap statis, tanpa koneksi langsung ke database game.
+
+
+UPDATE WIKI QUEST, PETA NPC DAN DAFTAR MONSTER - 18 NOVEMBER 2026
+
+Paket UPDATE_GUIDE_QUEST.rar telah diperbarui. Gunakan paket terbaru ini.
+Tujuan website tetap /var/www/html, dan Wiki tetap /var/www/html/wiki.
+
+Isi paket:
+wiki/index.html
+wiki/database.html
+wiki/monsters.html
+wiki/maps.html
+wiki/skills.html
+wiki/guide.html
+wiki/assets/maps/world/102.png
+wiki/assets/maps/world/108.png
+wiki/assets/maps/world/1080.png
+wiki/assets/maps/world/2052.png
+
+Timpa enam HTML di /var/www/html/wiki/ dan empat PNG di
+/var/www/html/wiki/assets/maps/world/ melalui WinSCP.
+Atau ekstrak isi RAR ke /var/www/html/ dengan mempertahankan folder wiki.
+Index ini adalah index subfolder wiki, bukan halaman depan website.
+Lakukan Ctrl+F5 setelah upload.
+
+Perintah rutin tetap sudo bash /home/classic/update_status.sh.
+Menjalankan perintah tersebut saja tidak mengganti HTML/PNG yang belum diupload.
+Tidak ada perubahan Nginx atau database untuk fitur ini.
+
+Daftar monster: 14 monster per halaman, dua kolom / tujuh baris.
+Quest: klik nama map di detail NPC untuk membuka peta dan menandai titik NPC.
+Wilayah asal juga ditampilkan untuk NPC di dalam bangunan.
+Paket mencakup Guide, Quest, serta 8 kegiatan harian sebelumnya.
+Data tetap statis; tidak mengakses database game atau mengirim kredensial.
+Backup SQL, identifier NPC dan source Lua tidak disertakan.
+Belum dipasang ke VPS oleh Codex.
+
+
+UPDATE GUIDE QUEST DAN QUEST HARIAN - 18 NOVEMBER 2026
+
+Folder website tetap: /var/www/html
+Subfolder Wiki tetap: /var/www/html/wiki
+
+Paket UPDATE_GUIDE_QUEST.rar hanya berisi enam file HTML di dalam folder wiki:
+index.html, database.html, monsters.html, maps.html, skills.html, guide.html.
+Timpa enam file itu di /var/www/html/wiki/ melalui WinSCP.
+Atau ekstrak isi RAR ke /var/www/html/ dengan mempertahankan folder wiki.
+Ini bukan index.html halaman depan website; seluruhnya berada di subfolder wiki.
+
+Perintah rutin website tetap:
+sudo bash /home/classic/update_status.sh
+Perintah tersebut tidak menggantikan upload enam HTML di atas.
+Untuk fitur ini tidak ada perubahan konfigurasi Nginx atau database.
+Setelah upload, lakukan Ctrl+F5.
+
+Menu: Guide -> Panduan Buletin / Daftar Quest / Quest Harian.
+URL Quest: https://nexiaclassic.com/wiki/guide?tab=quest
+URL Harian: https://nexiaclassic.com/wiki/guide?tab=harian
+
+78 entri publik; 8 kegiatan harian dengan syarat dan koordinat NPC.
+Seluruh data quest tertanam sebagai JSON statis pada HTML.
+Halaman Quest tidak mengakses database game, tidak memanggil endpoint SQL,
+dan tidak menyertakan backup SQL, kredensial, identifier NPC atau source Lua.
+Data perlu dibuat ulang bila informasi quest berubah di server.
+
+Source untuk pemeliharaan lokal ada pada wiki/src/guide-browser.html,
+wiki/src/quest-browser.html, wiki/data/quests-public.json dan wiki/tools/build.py.
+Source pemeliharaan tidak perlu diupload ke VPS.
+Paket ini tidak berisi gambar karena menggunakan aset Wiki yang sudah ada.
+Belum dipasang ke VPS oleh Codex.
+
+
+URUTAN GUIDE TERBARU - 18 NOVEMBER 2026
+
+Guide kini diurutkan dari kiriman buletin terbaru ke terlama. Pencarian,
+kategori dan pagination mengikuti urutan yang sama. Tautan artikel tetap sama.
+Data tetap mengikuti cuplikan 17 November 2026, bukan pembacaan buletin live.
+
+Untuk perubahan urutan ini, timpa enam file dari wiki ke /var/www/html/wiki/:
+index.html, database.html, monsters.html, maps.html, skills.html, guide.html.
+item.html dan gambar tidak berubah. Setelah upload, Ctrl+F5 di browser.
+Menjalankan update_status.sh saja tidak mengganti HTML Wiki yang belum diupload.
+Perintah update website tetap sudo bash /home/classic/update_status.sh.
+
+UPDATE GUIDE WIKI - 18 NOVEMBER 2026
+
+Menu Guide kini berisi 60 panduan dari papan Panduan di buletin game,
+berdasarkan backup lokal 17 November 2026. Ada pencarian judul/isi, kategori,
+pagination dan tautan langsung per artikel. Empat kiriman non-panduan tidak
+diterbitkan. Panduan lama dan revisi tetap mengikuti teks penulisnya.
+Data bersifat statis. Website tidak perlu koneksi atau password database.
+Halaman depan website, aset map dan file game tetap sama.
+update_status.sh diperbarui agar pengaturan URL Guide cukup memakai perintah biasa.
+
+UPLOAD HTML dari folder wiki ke lokasi yang sama: /var/www/html/wiki/
+- index.html
+- database.html
+- monsters.html
+- maps.html
+- skills.html
+- guide.html (baru)
+- item.html
+
+Isi panduan sudah tertanam pada HTML. Tidak perlu upload dump SQL, src/,
+tools/, gambar, data karakter, atau seluruh aset Wiki lagi.
+
+URL baru: /wiki/guide
+Tetap gunakan update_status.sh, tidak perlu installer URL terpisah:
+1. Upload update_status.sh dari folder utama website_nexiaclassic
+   ke /home/classic/update_status.sh (timpa script lama).
+2. Setelah tujuh HTML di atas diupload, jalankan perintah yang biasa:
+   sudo bash /home/classic/update_status.sh
+Script tetap memperbarui data/status seperti sebelumnya. Jika guide.html ada,
+aturan URL Wiki ditambahkan otomatis, dengan backup dan nginx -t sebelum reload.
+Jika aturan sudah sesuai, tidak menjalankan nginx -t atau reload lagi.
+Jika konfigurasi/reload gagal, konfigurasi sebelumnya dipulihkan.
+Folder website tetap /var/www/html. Server game tidak direstart.
+Tidak perlu upload atau menjalankan PASANG_URL_WIKI.sh terpisah.
+
+Setelah upload, Ctrl+F5 pada Wiki. Belum dipasang ke VPS oleh Codex.
+
+CATATAN PEMBARUAN SEBELUMNYA:
+PEMBARUAN TERBARU — 15 NOVEMBER 2026
+
+Ikon item diperbaiki supaya seluruh bentuk muat di frame.
+Boss Mistik/PK/Mistik II sudah mengikuti spawn Lua: 12 / 12 / 24 boss.
+Goa Naga dan Goa Naga PK ditambahkan pada Monster.
+Detail monster ditambah kartu HP/EXP, interval spawn, area/peta,
+dan jumlah item drop. Persentase drop tidak dipublikasikan.
+
+Untuk pembaruan ini, upload ulang ENAM HTML berikut dari folder wiki:
+index.html, database.html, monsters.html, maps.html, skills.html, item.html
+Tujuan tetap: /var/www/html/wiki/
+
+Tidak perlu upload ulang gambar, folder assets/map, data/items-public.js,
+dump SQL, src/, tools/, atau update_status.sh.
+File besar RAR/ZIP lama tidak diperbarui; gunakan enam HTML langsung.
+Setelah upload, buka Wiki lalu Ctrl+F5. Halaman depan website tetap sama.
+Belum dilakukan upload ke VPS oleh Codex.
+
+CATATAN PEMASANGAN SEBELUMNYA:
+UPDATE WIKI - 14 NOVEMBER 2026
+
+Folder project tetap:
+E:\ALFI\Driver\Source RTK\website_nexiaclassic
+
+Perubahan:
+- URL menu: /wiki/, /wiki/map, /wiki/skills, /wiki/item, /wiki/monster, /wiki/kreasi.
+- Kreasi memiliki filter job Umum, Warrior, Rogue, Mage dan Poet.
+- Aksesori dipisahkan dari bahan; urutan job, jenis item, lalu nama.
+- Panel resep menampilkan stat dan cara mendapatkan item berdasarkan data yang tercatat.
+- Hasil serta bahan resep dapat dibuka ke detail item di tab baru.
+
+UPLOAD MANUAL (HTML diganti di lokasi lama):
+Dari website_nexiaclassic\wiki ke /var/www/html/wiki/:
+1. index.html
+2. database.html
+3. monsters.html
+4. maps.html
+5. skills.html
+6. item.html
+
+Tambahan wilayah Jepang:
+- Kota Jepang tersedia pada pilihan utama Map dengan panel 20 kawasan.
+- Monster Jepang: 43 jenis, 18 pilihan lokasi, 8 boss Istana Naga.
+- Selain enam HTML, upload LIMA gambar dari wiki/assets/mobs/japan/
+  ke /var/www/html/wiki/assets/mobs/japan/ dengan nama yang sama:
+  408_31.png, 398_1.png, 398_2.png, 404_2.png, 420_2.png.
+- Tidak perlu upload ulang seluruh gambar map atau folder assets lama.
+
+Total HTML: 9400642 byte. Tidak perlu upload ulang folder gambar/map.
+File data/items-public.js tetap memakai file yang sudah ada di VPS.
+Tidak perlu memindahkan src/, tools/, dump SQL, atau server_private/ ke web root.
+update_status.sh tidak berubah dan tetap menjalankan tugas lamanya.
+Paket UPDATE_WEBSITE.rar/zip yang lebih lama belum memuat perubahan kecil ini;
+gunakan enam file di atas, bukan menimpa kembali memakai arsip lama.
+
+AKTIFKAN URL BERSIH SATU KALI:
+Upload hanya website_nexiaclassic\server_private\PASANG_URL_WIKI.sh
+ke /home/classic/PASANG_URL_WIKI.sh. Lalu jalankan SATU baris:
+
+sudo bash /home/classic/PASANG_URL_WIKI.sh
+
+Script memakai /etc/nginx/sites-enabled/default yang sudah kamu konfirmasi.
+Ia membuat backup sebelum menambah aturan, memeriksa nginx -t, lalu reload Nginx.
+Jika pemeriksaan gagal, konfigurasi sebelumnya dipulihkan.
+Tidak menghapus file atau me-restart server game.
+Tanpa aturan ini, /wiki/map dan menu URL baru masih 404 di VPS.
+
+Setelah upload, buka https://nexiaclassic.com/wiki/ lalu Ctrl+F5.
+Uji klik tiap menu dan refresh /wiki/kreasi.
+
+Validasi lokal: 58 pemeriksaan URL browser, 37 pemeriksaan Kreasi browser,
+12 pemeriksaan installer dengan konfigurasi uji, dan 2.525 pemeriksaan data publik.
+Ini belum membuktikan upload atau pemasangan Nginx di VPS telah dilakukan.
+
+Jepang: 49 pemeriksaan Map dan 112 pemeriksaan Monster browser lulus. Belum dipasang ke VPS.
+
+Lima ruang Iga Ninja sekarang dipisah mengikuti mobSpawnHandler. Gunakan HTML hasil build terbaru di folder wiki yang sama.

@@ -1,0 +1,454 @@
+<div id="classic-mob-browser" aria-label="Monster, lokasi, dan drop Nexia Classic">
+  <header class="mb-heading"><div><span class="mb-eyebrow">🐉 CATATAN PENGHUNI DUNIA</span><h1>Monster & Tempat Berburu</h1><p>Pilih wilayah, jelajahi goanya, lalu kenali monster dan bahan buruannya.</p></div><span class="mb-total" data-mb-total></span></header>
+  <section class="mb-region-section" aria-label="Pilih wilayah"><div class="mb-section-label">🧭 Wilayah</div><div class="mb-regions" data-mb-regions></div></section>
+  <section class="mb-location-section" data-mb-location-section aria-label="Pilih lokasi"><div class="mb-section-label">🚪 Lokasi & Goa</div><div class="mb-locations" data-mb-locations></div></section>
+  <div class="mb-route" data-mb-route></div>
+  <div class="mb-toolbar"><label class="mb-search"><span aria-hidden="true">🔍</span><input type="search" aria-label="Cari nama monster atau item drop" placeholder="Cari monster atau item drop di pilihan ini…" maxlength="120"></label><div class="mb-modes" aria-label="Jenis monster"><button type="button" class="cursor-interaction" data-mb-mode="all" aria-pressed="true">🌐 Semua</button><button type="button" class="cursor-interaction" data-mb-mode="boss" aria-pressed="false">👑 Boss</button><button type="button" class="cursor-interaction" data-mb-mode="drop" aria-pressed="false">🎒 Ada drop</button></div></div>
+  <div class="mb-exact-filter" data-mb-exact-filter hidden></div>
+  <div class="mb-workspace"><section class="mb-results" aria-label="Daftar monster"><div class="mb-results-heading"><h2>Penghuni lokasi ini</h2><span data-mb-results-count aria-live="polite"></span></div><div class="mb-cards" data-mb-cards></div><div class="mb-pagination"><span data-mb-page-label></span><div><button type="button" data-mb-prev class="cursor-interaction" aria-label="Halaman monster sebelumnya">◀</button><button type="button" data-mb-next class="cursor-interaction" aria-label="Halaman monster berikutnya">▶</button></div></div></section><aside class="mb-detail" data-mb-detail aria-label="Detail monster"></aside></div>
+  <footer class="mb-footer">📖 Wiki Classic · Angka HP dan EXP merupakan perkiraan.</footer>
+</div>
+<style>
+#classic-mob-browser{--mb-bg:#17130f;--mb-panel:#241d15;--mb-raised:#2c2319;--mb-line:#776039;--mb-gold:#d3b475;--mb-text:#e0d1b5;--mb-muted:#b6a68a;--mb-atlas:none;color:var(--mb-text);background:var(--mb-bg);font:13px/1.55 'Inter',sans-serif;padding:0 28px 24px;min-width:0;color-scheme:dark}
+#classic-mob-browser *{box-sizing:border-box}
+#classic-mob-browser button,#classic-mob-browser input{font:inherit;color:inherit}
+#classic-mob-browser button:disabled{opacity:.35}
+#classic-mob-browser h1,#classic-mob-browser h2,#classic-mob-browser h3,#classic-mob-browser p{margin:0}
+#classic-mob-browser .mb-heading{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:22px}
+#classic-mob-browser .mb-eyebrow{color:#c3a46b;font-size:10px;letter-spacing:1.4px}
+#classic-mob-browser h1{font:600 29px/1.2 'Cormorant Garamond',serif;color:#dfc58d;margin:7px 0 9px}
+#classic-mob-browser .mb-heading p{font-size:11px;color:var(--mb-muted)}
+#classic-mob-browser .mb-total{flex:none;color:#c9af7c;font-size:11px;border:1px solid var(--mb-line);border-radius:5px;padding:8px 10px;background:#2b2216}
+#classic-mob-browser .mb-section-label{color:#c7ad7a;font-size:11px;margin-bottom:10px;font-weight:500}
+#classic-mob-browser .mb-region-section{padding-bottom:17px;border-bottom:1px solid #4d3c25}
+#classic-mob-browser .mb-regions{display:flex;gap:7px;flex-wrap:wrap}
+#classic-mob-browser .mb-regions button{display:flex;align-items:center;gap:6px;padding:8px 10px;border:1px solid #71542b;background:#271f15;border-radius:5px;font-size:11px;color:#c7b594}
+#classic-mob-browser .mb-regions button small{color:#ac9877;font-size:10px}
+#classic-mob-browser .mb-regions button[aria-pressed=true]{border-color:#c4a15a;background:#40301a;color:#efd49b;box-shadow:inset 0 1px #d8af5015}
+#classic-mob-browser .mb-region-emoji{font-size:15px;filter:saturate(.7)}
+#classic-mob-browser .mb-location-section{margin-top:18px}
+#classic-mob-browser .mb-locations{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+#classic-mob-browser .mb-locations button{display:flex;align-items:center;justify-content:space-between;gap:9px;padding:10px 11px;background:#211a12;border:1px solid #5d4727;border-radius:4px;text-align:left;font-size:11px;min-width:0}
+#classic-mob-browser .mb-locations button>span{overflow-wrap:anywhere}
+#classic-mob-browser .mb-locations button>small{font-size:10px;color:#ac9875;flex:none}
+#classic-mob-browser .mb-locations button[aria-pressed=true]{background:#342718;border-color:#b38d48;color:#e5c789}
+#classic-mob-browser .mb-regions button:hover,#classic-mob-browser .mb-locations button:hover{border-color:#c1a05c;background:#362819}
+#classic-mob-browser .mb-route{font-size:11px;color:#c9b58e;margin:17px 0;padding:10px 13px;border-left:2px solid #b28d47;background:#241c12;line-height:1.7}
+#classic-mob-browser .mb-toolbar{display:flex;align-items:center;gap:10px;margin-bottom:15px;flex-wrap:wrap}
+#classic-mob-browser .mb-search{display:flex;align-items:center;gap:9px;flex:1;min-width:200px;border:1px solid #846633;background:#221b13;border-radius:5px;padding:0 11px}
+#classic-mob-browser .mb-search input{border:0;background:none;padding:11px 0;width:100%;min-width:0;font-size:11px}
+#classic-mob-browser .mb-search input::placeholder{color:#ae9e81}
+#classic-mob-browser .mb-modes{display:flex;gap:5px;flex-wrap:wrap}
+#classic-mob-browser .mb-modes button{border:1px solid #654b29;background:#261e14;border-radius:4px;padding:9px 10px;font-size:11px}
+#classic-mob-browser .mb-modes button[aria-pressed=true]{background:#3a2b17;border-color:#ad8743;color:#dec18b}
+#classic-mob-browser .mb-exact-filter{font-size:11px;color:#ddc18b;margin-bottom:13px}
+#classic-mob-browser .mb-exact-filter button{background:#36291a;border:1px solid #8b6a37;border-radius:4px;padding:7px 10px;font-size:11px}
+#classic-mob-browser .mb-workspace{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(265px,1fr);gap:21px;align-items:start}
+#classic-mob-browser .mb-results{min-width:0}
+#classic-mob-browser .mb-results-heading{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:3px 0 12px}
+#classic-mob-browser .mb-results-heading h2{font:600 22px/1.2 'Cormorant Garamond',serif;color:#d8bf8b}
+#classic-mob-browser .mb-results-heading>span{font-size:11px;color:#b6a286}
+#classic-mob-browser .mb-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+#classic-mob-browser .mb-card{display:flex;align-items:center;gap:11px;width:100%;min-width:0;padding:10px;background:linear-gradient(110deg,#2b2218,#211a13);border:1px solid #6b502a;border-radius:6px;text-align:left}
+#classic-mob-browser .mb-card:hover{border-color:#c5a366;background:#342719}
+#classic-mob-browser .mb-card[aria-pressed=true]{border-color:#c9a456;background:linear-gradient(110deg,#3d2f1b,#2d2215);box-shadow:inset 0 0 0 1px #93713a35}
+#classic-mob-browser .mb-card-copy{min-width:0}
+#classic-mob-browser .mb-card strong{font-size:12px;font-weight:500;color:#e2cba1;display:block;overflow-wrap:anywhere;line-height:1.4}
+#classic-mob-browser .mb-card small{display:block;color:#bcab8d;font-size:10px;margin-top:5px}
+#classic-mob-browser .mb-card .mb-drop-count{font-size:10px;color:#b3baa0}
+#classic-mob-browser .mb-sprite{display:inline-block;flex:none;background-image:var(--mb-atlas);background-repeat:no-repeat;image-rendering:pixelated;vertical-align:middle}
+#classic-mob-browser .mb-pagination{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:15px;color:#b2a083;font-size:11px}
+#classic-mob-browser .mb-pagination>div{display:flex;gap:5px}
+#classic-mob-browser .mb-pagination button{width:32px;height:32px;display:grid;place-items:center;border:1px solid #856633;background:#2a2015;border-radius:4px}
+#classic-mob-browser .mb-detail{border:1px solid #ac8844;border-radius:6px;overflow:hidden;background:#241c13;min-width:0}
+#classic-mob-browser .mb-detail-head{display:flex;align-items:center;gap:11px;padding:15px 13px;border-bottom:1px solid #7a5e31;background:radial-gradient(ellipse at 25% 60%,#96713022,transparent 70%),#2b2115;min-width:0}
+#classic-mob-browser .mb-detail-head>div{min-width:0}
+#classic-mob-browser .mb-detail-head h3{font:600 24px/1.1 'Cormorant Garamond',serif;color:#e0c48c;margin-bottom:8px;overflow-wrap:anywhere}
+#classic-mob-browser .mb-detail-head p{font-size:11px;color:#bdab88}
+#classic-mob-browser .mb-detail-tabs{display:flex;background:#261c11;border-bottom:1px solid #71552b;padding:0 8px}
+#classic-mob-browser .mb-detail-tabs button{flex:1;background:none;border:0;border-bottom:2px solid transparent;padding:11px 4px;color:#bca885;font-size:11px}
+#classic-mob-browser .mb-detail-tabs button[aria-pressed=true]{border-bottom-color:#c6a055;color:#e4c991}
+#classic-mob-browser .mb-detail-body{padding:16px}
+#classic-mob-browser .mb-detail-subtitle{color:#bba788;font-size:11px;line-height:1.7;margin-bottom:13px}
+#classic-mob-browser .mb-stat-list{margin:0}
+#classic-mob-browser .mb-stat-list>div{display:flex;justify-content:space-between;align-items:baseline;gap:15px;border-bottom:1px solid #4c3b24;padding:10px 0;font-size:12px}
+#classic-mob-browser .mb-stat-list>div:last-child{border:0}
+#classic-mob-browser .mb-stat-list dt{color:#bba98a}
+#classic-mob-browser .mb-stat-list dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;color:#d7c6a8;overflow-wrap:anywhere}
+#classic-mob-browser .mb-stat-list .mb-hp dd{color:#b4c69e}
+#classic-mob-browser .mb-stat-list .mb-mana dd{color:#a4bbc5}
+#classic-mob-browser .mb-item-list{display:grid;gap:5px}
+#classic-mob-browser .mb-item-button{display:flex;align-items:center;gap:8px;border:1px solid #584326;border-radius:4px;background:#2a2116;padding:5px 8px;text-align:left;font-size:11px;min-width:0;text-decoration:none;color:#d9c39d}
+#classic-mob-browser .mb-item-button>span:last-child{min-width:0;overflow-wrap:anywhere}
+#classic-mob-browser .mb-item-button:hover,#classic-mob-browser .mb-item-button[aria-pressed=true]{background:#3a2c19;border-color:#b58e47;color:#e6c68b}
+#classic-mob-browser .mb-item-preview{border:1px solid #9a7439;background:#302416;border-radius:5px;margin-top:15px;padding:13px;min-width:0}
+#classic-mob-browser .mb-item-preview h3{font:600 20px/1.2 'Cormorant Garamond',serif;color:#dfc18b;margin:0 0 8px}
+#classic-mob-browser .mb-item-preview p{font-size:11px;color:#bdaa87;margin:6px 0 10px}
+#classic-mob-browser .mb-small-action{display:block;width:100%;padding:8px 9px;border:1px solid #92703a;border-radius:4px;background:#3b2b16;color:#dfc28d;font-size:11px;text-align:left;margin-top:7px}
+#classic-mob-browser .mb-place-button{display:block;width:100%;text-align:left;padding:11px 10px;border:1px solid #70532b;border-radius:4px;background:#2a2015;margin-bottom:7px;font-size:12px;color:#d5bd91}
+#classic-mob-browser .mb-place-button small{display:block;font-size:10px;color:#b3a080;margin-top:5px}
+#classic-mob-browser .mb-empty{padding:26px 14px;border:1px solid #614925;border-radius:5px;font-size:12px;color:#bda987;grid-column:1/-1}
+#classic-mob-browser .mb-footer{font-size:10px;color:#ac9b7f;border-top:1px solid #544025;margin-top:23px;padding-top:13px}
+@media(max-width:850px){#classic-mob-browser .mb-locations{grid-template-columns:repeat(3,minmax(0,1fr))}#classic-mob-browser .mb-workspace{grid-template-columns:minmax(0,1.25fr) minmax(240px,1fr);gap:15px}#classic-mob-browser .mb-cards{grid-template-columns:1fr}#classic-mob-browser .mb-heading{align-items:start}}
+@media(max-width:650px){#classic-mob-browser{padding:0 17px 22px}#classic-mob-browser .mb-workspace{grid-template-columns:1fr}#classic-mob-browser .mb-cards{grid-template-columns:repeat(2,minmax(0,1fr))}#classic-mob-browser .mb-detail-head{justify-content:center}#classic-mob-browser .mb-heading{flex-direction:column;gap:11px}#classic-mob-browser .mb-locations{grid-template-columns:repeat(2,minmax(0,1fr))}#classic-mob-browser .mb-card{gap:8px;padding:9px 7px}#classic-mob-browser .mb-card strong{font-size:11px}#classic-mob-browser .mb-card small{font-size:10px}#classic-mob-browser .mb-search{flex-basis:100%}#classic-mob-browser .mb-detail-head h3{font-size:27px}}
+@media(max-width:390px){#classic-mob-browser .mb-cards{grid-template-columns:1fr}#classic-mob-browser .mb-card{padding:8px 12px}#classic-mob-browser .mb-regions{gap:5px}#classic-mob-browser .mb-regions button{padding:7px 8px}#classic-mob-browser h1{font-size:27px}}
+@media(pointer:coarse){#classic-mob-browser button,#classic-mob-browser input{min-height:44px}#classic-mob-browser input{font-size:16px}}
+
+#classic-mob-browser .mb-portrait{display:grid;place-items:center;width:84px;height:94px;flex:none;border:1px solid #b29050;border-radius:5px;background:radial-gradient(ellipse at center,#65523544,#17150f 80%);box-shadow:inset 0 0 0 3px #332715,inset 0 0 0 4px #8d6b332d;overflow:hidden}
+#classic-mob-browser .mb-portrait-large{width:132px;height:152px;border-color:#cfaa5d}
+#classic-mob-browser .mb-art{display:grid;place-items:center;flex:none}
+#classic-mob-browser .mb-art img{display:block;width:100%;height:100%;object-fit:contain;image-rendering:pixelated}
+#classic-mob-browser .mb-card{gap:13px;padding:11px}
+#classic-mob-browser .mb-card strong{font-size:14px;color:#e6c88d}
+#classic-mob-browser .mb-card small{font-size:11px;color:#adcad8}
+#classic-mob-browser .mb-card .mb-drop-count{color:#bac7a3}
+#classic-mob-browser .mb-detail-head{gap:16px;padding:16px;align-items:center}
+#classic-mob-browser .mb-detail-head h3{font:600 25px/1.25 'Cormorant Garamond',serif;color:#e5c68c}
+#classic-mob-browser .mb-detail-head p{color:#a8c4d4;font:400 12px/1.7 'IBM Plex Mono',monospace}
+#classic-mob-browser .mb-item-list{gap:10px}
+#classic-mob-browser .mb-item-button{gap:13px;padding:10px;font-size:13px;border-color:#806439;background:#282015}
+#classic-mob-browser .mb-item-button strong{display:block;color:#e5c794;font-weight:500;line-height:1.6;overflow-wrap:anywhere}
+#classic-mob-browser .mb-item-button small{display:block;color:#9bbbc8;font-size:10px;margin-top:4px}
+#classic-mob-browser .mb-drop-art{display:grid;place-items:center;width:78px;height:78px;flex:none;background:radial-gradient(ellipse at center,#65533255,#17150f);border:1px solid #a18045;border-radius:5px}
+#classic-mob-browser .mb-drop-art img{width:72px;height:72px;object-fit:contain;image-rendering:pixelated}
+#classic-mob-browser .mb-stat-list dd{font-family:'IBM Plex Mono',monospace;font-size:13px}
+#classic-mob-browser .mb-stat-list .mb-exp dd{color:#dcc18c}
+#classic-mob-browser .mb-stat-list .mb-ac dd{color:#aac1ca}
+#classic-mob-browser .mb-stat-list .mb-damage dd{color:#d4a598}
+#classic-mob-browser .mb-stat-list .mb-protection dd{color:#c0b1d0}
+#classic-mob-browser .mb-place-button{color:#b3cbd4}
+@media(max-width:1050px) and (min-width:651px){#classic-mob-browser .mb-detail-head{flex-direction:column;text-align:center}#classic-mob-browser .mb-card{padding:8px;gap:9px}#classic-mob-browser .mb-portrait{width:70px;height:86px}#classic-mob-browser .mb-portrait-large{width:132px;height:152px}}
+@media(max-width:500px){#classic-mob-browser .mb-cards{grid-template-columns:1fr}#classic-mob-browser .mb-detail-head{gap:12px}#classic-mob-browser .mb-detail-head h3{font-size:24px}}
+
+#classic-mob-browser .mb-portrait{position:relative;width:78px;height:82px;display:block;flex:none;overflow:hidden;contain:paint}
+#classic-mob-browser .mb-portrait-large{width:106px;height:114px}
+#classic-mob-browser .mb-portrait>.mb-art{position:absolute;inset:9px;width:auto!important;height:auto!important;display:block;min-width:0;min-height:0;background-position:center;background-repeat:no-repeat;background-size:contain;image-rendering:pixelated}
+#classic-mob-browser .mb-card{padding:10px;gap:12px;align-items:center}
+#classic-mob-browser .mb-card strong,#classic-mob-browser .mb-detail-head h3{color:#dfb0a0}
+#classic-mob-browser .mb-card strong{font-size:13px}
+#classic-mob-browser .mb-detail-head{padding:14px;gap:14px}
+#classic-mob-browser .mb-detail-head h3{font-size:25px}
+#classic-mob-browser .mb-detail-head p{font-size:11px}
+#classic-mob-browser .mb-stat-list>div{align-items:start}
+#classic-mob-browser .mb-stat-list dt{flex:0 0 43%;line-height:1.7}
+#classic-mob-browser .mb-stat-list dd{line-height:1.8;font-size:12px}
+#classic-mob-browser .mb-gameplay-note{padding:13px;border:1px solid #776039;border-radius:5px;background:#292317;margin-top:16px;font-size:11px;line-height:1.8;color:#b8c5ac}
+#classic-mob-browser .mb-gameplay-note strong{display:block;color:#cfbc93;margin-bottom:6px}
+#classic-mob-browser .mb-gameplay-note p{margin:6px 0}
+@media(max-width:1050px) and (min-width:651px){#classic-mob-browser .mb-portrait{width:72px;height:78px}#classic-mob-browser .mb-portrait-large{width:106px;height:114px}}
+#classic-mob-browser .mb-summary-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:13px 14px;background:#211b13;border-bottom:1px solid #65502c}
+#classic-mob-browser .mb-fact{min-width:0;border:1px solid #69512c;border-radius:5px;background:#191813;padding:11px 10px;display:flex;flex-direction:column;gap:7px}
+#classic-mob-browser .mb-fact>span{font:500 10px/1.6 'Inter',sans-serif;color:#baa887}
+#classic-mob-browser .mb-fact>strong{font:500 12px/1.65 'IBM Plex Mono',monospace;overflow-wrap:anywhere;color:#d5c6aa;font-variant-numeric:tabular-nums}
+#classic-mob-browser .mb-fact-hp>strong{color:#add49d}
+#classic-mob-browser .mb-fact-exp>strong{color:#a6d4d6}
+#classic-mob-browser .mb-fact-time>strong{color:#c8b6e0}
+#classic-mob-browser .mb-map-link{color:#a7cee2;text-decoration:none}
+#classic-mob-browser .mb-map-link:hover{text-decoration:underline}
+#classic-mob-browser .mb-spawn-section{padding:13px 14px;border-bottom:1px solid #65502c;background:#251e14}
+#classic-mob-browser .mb-spawn-section h4{margin:0 0 10px;color:#e4bd74;font:600 12px/1.5 'Inter',sans-serif}
+#classic-mob-browser .mb-spawn-links{display:grid;gap:6px}
+#classic-mob-browser .mb-spawn-link{display:flex;justify-content:space-between;align-items:center;gap:9px;padding:8px;border:1px solid #604b2c;border-radius:4px;background:#1b1914;text-decoration:none;color:#a5d0df;font-size:11px;min-width:0}
+#classic-mob-browser .mb-spawn-link>span{min-width:0;overflow-wrap:anywhere}
+#classic-mob-browser .mb-spawn-link small{color:#c4b4d5;font:400 10px/1.5 'IBM Plex Mono',monospace;text-align:right;max-width:45%}
+#classic-mob-browser .mb-spawn-link:hover{border-color:#bc954e;background:#30261a}
+#classic-mob-browser .mb-spawn-section summary{cursor:pointer;color:#d6bc85;font-size:11px;padding:10px 0}
+#classic-mob-browser .mb-spawn-note{font-size:10px;line-height:1.7;color:#b9aa91;margin:9px 0 0}
+#classic-mob-browser .mb-item-button{display:grid;grid-template-columns:54px minmax(0,1fr) minmax(70px,auto);padding:9px;gap:10px;align-items:center}
+#classic-mob-browser .mb-drop-art{position:relative;width:54px;height:60px;overflow:hidden;contain:paint}
+#classic-mob-browser .mb-drop-art>img,#classic-mob-browser .mb-drop-art>.mb-art{position:absolute;inset:6px;width:calc(100% - 12px)!important;height:calc(100% - 12px)!important;min-width:0;min-height:0;object-fit:contain;image-rendering:pixelated;background-size:contain;background-position:center;background-repeat:no-repeat}
+#classic-mob-browser .mb-loot-copy{min-width:0}
+#classic-mob-browser .mb-loot-copy strong{font-size:12px;color:#e4c486}
+#classic-mob-browser .mb-loot-copy em{display:block;color:#cab8df;font-size:10px;font-style:normal;line-height:1.6;margin-top:4px}
+#classic-mob-browser .mb-loot-facts{text-align:right;display:flex;flex-direction:column;gap:3px;min-width:0}
+#classic-mob-browser .mb-loot-facts small{color:#b6aa91;margin:0;font-size:9px;line-height:1.6}
+#classic-mob-browser .mb-loot-facts b{font:500 12px/1.6 'IBM Plex Mono',monospace}
+#classic-mob-browser .mb-detail-head h3,#classic-mob-browser .mb-card strong{color:#e4c486}
+@media(max-width:370px){#classic-mob-browser .mb-item-button{grid-template-columns:44px minmax(0,1fr);gap:8px}#classic-mob-browser .mb-drop-art{width:44px;height:50px}#classic-mob-browser .mb-loot-facts{grid-column:2;text-align:left;flex-direction:row;align-items:center;gap:6px;flex-wrap:wrap}#classic-mob-browser .mb-summary-grid{gap:6px;padding:10px}#classic-mob-browser .mb-fact{padding:9px 7px}}
+
+</style>
+<script type="application/json" id="mob-browser-data">__MOB_DATA__</script>
+<script>
+(() => {
+  const root = document.getElementById('classic-mob-browser');
+  const data = JSON.parse(document.getElementById('mob-browser-data').textContent);
+  const get = selector => root.querySelector(selector);
+  const mobs = new Map(data.mobs.map(row => [row.key,row]));
+  const locations = new Map(data.locations.map(row => [row.key,row]));
+  const regions = new Map(data.regions.map(row => [row.key,row]));
+  const state = {region:'buya',location:'location-1',query:'',mode:'all',page:0,selected:'tikus',tab:'drops',item:null,exactItem:null};
+  const pageSize = 14;
+  const number = new Intl.NumberFormat('id-ID');
+  const escape = value => String(value ?? '').replace(/[&<>"']/g,char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+  const itemName = key => data.items[key]?.name || key.replaceAll('_',' ');
+  const source = key => mobs.get(key);
+  const count = value => number.format(value);
+  root.style.setProperty('--mb-atlas','url("' + data.atlas.image + '")');
+  get('[data-mb-mode="boss"]').hidden = !data.mobs.some(mob=>Number(mob.boss)>0);
+  function sprite(key,scale=1) {
+    if (data.portraits?.[key]) {
+      return `<span class="mb-art" aria-hidden="true" style="background-image:url(&quot;${escape(data.portraits[key])}&quot;)"></span>`;
+    }
+    const point = data.atlas.sprites[key];
+    if (!point) return '<span class="mb-sprite" style="width:56px;height:64px" aria-hidden="true"></span>';
+    return `<span class="mb-sprite" aria-hidden="true" style="width:${data.atlas.cellWidth*scale}px;height:${data.atlas.cellHeight*scale}px;background-size:${data.atlas.width*scale}px ${data.atlas.height*scale}px;background-position:${-point[0]*scale}px ${-point[1]*scale}px"></span>`;
+  }
+  function itemHref(key) {
+    const context = new URLSearchParams({
+      region:state.region,location:state.location,mob:state.selected || '',
+      query:state.query,page:String(state.page),mode:state.mode,
+      exactItem:state.exactItem || ''
+    });
+    const params = new URLSearchParams({item:key,from:'monsters.html?' + context.toString()});
+    return 'item.html?' + params.toString();
+  }
+  function activePlaces(mob) {
+    return mob.locations.map(key => locations.get(key)).filter(place => {
+      if (state.region !== 'all' && state.region !== 'unmapped' && place.region !== state.region) return false;
+      return state.location === 'all' || place.key === state.location;
+    });
+  }
+  function dropKeys(mob) {
+    if (!mob.locations.length) return mob.drops;
+    return [...new Set(activePlaces(mob).flatMap(place => place.dropMap[mob.key] || []))];
+  }
+  function filtered() {
+    const query = state.query.toLocaleLowerCase('id-ID').trim();
+    return data.mobs.filter(mob => {
+      if (state.region === 'unmapped' && mob.locations.length) return false;
+      if (!['all','unmapped'].includes(state.region) && !activePlaces(mob).length) return false;
+      if (state.location !== 'all' && !mob.locations.includes(state.location)) return false;
+      const drops = dropKeys(mob);
+      if (state.mode === 'boss' && Number(mob.boss) <= 0) return false;
+      if (state.mode === 'drop' && !drops.length) return false;
+      if (state.exactItem && !drops.includes(state.exactItem)) return false;
+      const haystack = [mob.name,mob.key,...drops.map(itemName),...activePlaces(mob).map(place => place.name)].join(' ').toLocaleLowerCase('id-ID');
+      return !query || haystack.includes(query);
+    }).sort((a,b) => a.name.localeCompare(b.name,'id-ID'));
+  }
+  function save() {
+    if (!window.openai?.setWidgetState) return;
+    const previous = window.openai.widgetState || {};
+    window.openai.setWidgetState({modelContent:{...(previous.modelContent || {}),page:'mobs',monster:state.selected,region:state.region,location:state.location},privateContent:{...(previous.privateContent || {}),mainPage:'mobs',mobBrowser:{...state}}}).catch(() => {});
+  }
+  function restore(value) {
+    const saved = value?.privateContent?.mobBrowser;
+    if (!saved) return;
+    if (!['all','unmapped'].includes(saved.region) && !regions.has(saved.region)) return;
+    if (saved.location !== 'all' && !locations.has(saved.location)) return;
+    Object.assign(state,saved);
+    state.page = Math.max(0,Number(state.page) || 0);
+    if (!['all','boss','drop'].includes(state.mode)) state.mode = 'all';
+    if (!['drops','stats','locations'].includes(state.tab)) state.tab = 'drops';
+    if (state.item && !data.items[state.item]) state.item = null;
+    if (state.exactItem && !data.items[state.exactItem]) state.exactItem = null;
+  }
+  function renderRegions() {
+    const unmapped = data.mobs.filter(mob => !mob.locations.length).length;
+    const buttons = [{key:'all',name:'Semua',emoji:'🌐',total:data.mobs.length},...data.regions.map(region => ({...region,total:new Set(data.locations.filter(place => place.region===region.key).flatMap(place=>place.mobs)).size})),{key:'unmapped',name:'Belum dipetakan',emoji:'📜',total:unmapped}];
+    get('[data-mb-regions]').innerHTML = buttons.map(row => `<button type="button" class="cursor-interaction" data-mb-region="${row.key}" aria-pressed="${row.key===state.region}"><span class="mb-region-emoji" aria-hidden="true">${row.emoji}</span>${escape(row.name)}<small>${count(row.total)}</small></button>`).join('');
+    const places = data.locations.filter(place => place.region === state.region);
+    get('[data-mb-location-section]').hidden = !places.length;
+    get('[data-mb-locations]').innerHTML = [{key:'all',name:'Semua lokasi',mobs:[]},...places].map(place => `<button type="button" class="cursor-interaction" data-mb-location="${place.key}" aria-pressed="${place.key===state.location}"><span>🚪 ${escape(place.name.replace(/ - (Buya|Kugnae|Hutan Belantara|Mistik Nexia II|Mistik Nexia)$/,''))}</span><small>${place.key==='all' ? '🌐' : count(place.mobs.length)}</small></button>`).join('');
+    const regionName = state.region==='all' ? 'Semua wilayah' : state.region==='unmapped' ? 'Belum dipetakan' : regions.get(state.region).name;
+    const place = locations.get(state.location);
+    get('[data-mb-route]').textContent = 'Monster  ›  ' + regionName + (place ? '  ›  ' + place.name + (place.coords ? '  ·  Pintu masuk ' + place.coords.x + ', ' + place.coords.y : '') : '  ›  Semua lokasi');
+  }
+  function itemPanel() {
+    if (!state.item || !data.items[state.item]) return '';
+    const key = state.item;
+    const item = data.items[key];
+    const uses = data.recipes.filter(recipe => recipe.ingredients.some(row=>row.item===key));
+    const result = data.recipes.find(recipe=>recipe.result===key);
+    return `<div class="mb-item-preview"><h3>${escape(item.name)}</h3><p>${uses.length ? 'Bahan untuk ' + uses.length + ' resep yang tercatat.' : 'Item dari daftar drop monster.'}</p><button type="button" class="mb-small-action cursor-interaction" data-mb-find="${escape(key)}">🔍 Monster yang menjatuhkan item ini</button>${result ? `<button type="button" class="mb-small-action cursor-interaction" data-mb-recipe="${escape(key)}">🔨 Resep membuat item ini</button>` : ''}${uses.map(recipe => `<button type="button" class="mb-small-action cursor-interaction" data-mb-recipe="${escape(recipe.result)}">🔨 Bahan ${escape(data.recipeNames[recipe.result] || recipe.result)}</button>`).join('')}</div>`;
+  }
+  function hpLabel(mob) {
+    if (mob.gameplay?.hpMode === 'fixed') {
+      return count(mob.gameplay.hpValue);
+    }
+    if (Array.isArray(mob.hpRanges)) {
+      return mob.hpRanges.map(range => count(range[0])+'–'+count(range[1])).join(' atau ');
+    }
+    return mob.gameplay?.hpMode === 'variable' ? 'Menyesuaikan area' : 'Belum tercatat';
+  }
+
+  function spawnAreas(mob) {
+    const selectedMaps = activePlaces(mob).flatMap(place => place.mapIds || []);
+    const rows = mob.spawnAreas || [];
+    return selectedMaps.length ? rows.filter(row => selectedMaps.includes(row.mapId)) : rows;
+  }
+
+  function spawnLabel(area) {
+    if (!Number.isFinite(area?.seconds) || area.seconds <= 0) {
+      return 'Sesuai kondisi area';
+    }
+    const seconds = area.seconds;
+    if (seconds % 3600 === 0) return count(seconds/3600)+' jam';
+    if (seconds % 60 === 0) return count(seconds/60)+' menit';
+    return seconds >= 60 ? Math.floor(seconds/60)+' menit '+seconds%60+' detik' : count(seconds)+' detik';
+  }
+
+  function mobSummary(mob) {
+    const areas = spawnAreas(mob);
+    const interval = [...new Set(areas.map(spawnLabel))];
+    const timer = interval.length === 1 ? interval[0] : interval.length ? 'Berbeda tiap area' : 'Belum tercatat';
+    const xp = Number.isFinite(mob.expEstimate) ? count(mob.expEstimate) : 'Bervariasi';
+    const mapLink = areas[0] ? `<a href="maps.html?map=${areas[0].mapId}" class="mb-map-link">🗺️ Buka peta</a>` : 'Belum dipetakan';
+    const tile = (style,label,value) => `<div class="mb-fact ${style}"><span>${label}</span><strong>${value}</strong></div>`;
+    const links = areas.map(area => `<a class="mb-spawn-link" href="maps.html?map=${area.mapId}"><span>🗺️ ${escape(area.name)}</span><small>⏱️ ${escape(spawnLabel(area))}</small></a>`);
+    return `<div class="mb-summary-grid">${tile('mb-fact-hp','❤️ HP (Perkiraan)',escape(hpLabel(mob)))}${tile('mb-fact-exp','✨ EXP (Perkiraan)',escape(xp))}${tile('mb-fact-time','⏱️ Interval spawn',escape(timer))}${tile('mb-fact-map','📍 Jelajahi lokasi',mapLink)}</div><section class="mb-spawn-section" aria-label="Area spawn"><h4>📍 Area kemunculan</h4><div class="mb-spawn-links">${links.slice(0,4).join('') || '<p class="mb-detail-subtitle">Area spawn belum tercatat.</p>'}</div>${links.length>4 ? `<details><summary>Lihat ${links.length-4} area lainnya</summary><div class="mb-spawn-links">${links.slice(4).join('')}</div></details>` : ''}${areas.length ? '<p class="mb-spawn-note">Interval acuan; kemunculan mengikuti kondisi area.</p>' : ''}</section>`;
+  }
+
+  function dropRow(mob,key) {
+    const detail = mob.dropAmounts?.[key];
+    const amount = detail ? (detail.minAmount === detail.maxAmount ? count(detail.maxAmount) : count(detail.minAmount)+'–'+count(detail.maxAmount)) : '—';
+    const image = data.dropImages?.['item:'+key] ? `<img src="${escape(data.dropImages['item:'+key])}" alt="">` : sprite('item:'+key,1);
+    return `<a class="mb-item-button" href="${escape(itemHref(key))}" target="_blank" rel="noopener noreferrer" title="Buka detail item di tab baru"><span class="mb-drop-art">${image}</span><span class="mb-loot-copy"><strong>${escape(itemName(key))}</strong><small>🔎 Detail item ↗</small>${detail?.condition ? `<em>${escape(detail.condition)}</em>` : ''}</span><span class="mb-loot-facts"><small>Jumlah</small><b>×${escape(amount)}</b></span></a>`;
+  }
+
+  function gameplayStats(mob) {
+    const stats = mob.stats;
+    const rules = mob.gameplay;
+    let hp = 'Belum dipastikan';
+    if (stats && rules?.hpMode === 'fixed') {
+      hp = count(rules.hpValue);
+    } else if (Array.isArray(mob.hpRanges)) {
+      hp = mob.hpRanges.map(range => count(range[0])+'–'+count(range[1])).join(' atau ');
+    } else if (rules?.hpMode === 'variable') {
+      hp = 'Menyesuaikan area / kondisi';
+    }
+    const xp = Number.isFinite(mob.expEstimate) ? count(mob.expEstimate) : 'Bervariasi';
+    const variable = rules?.hpMode === 'variable';
+    const values = [
+      ['❤️ HP saat muncul',hp,'mb-hp'],
+      ['🔹 Mana',variable ? 'Bervariasi' : stats ? count(stats.MobMana) : '—','mb-mana'],
+      ['⭐ EXP',xp+' (Perkiraan)','mb-exp'],
+      ['🛡️ AC acuan',variable ? 'Bervariasi' : stats ? count(stats.MobArmor) : '—','mb-ac'],
+      ['⚔️ Damage acuan',variable ? 'Bervariasi' : stats ? count(stats.MobMinimumDamage)+'–'+count(stats.MobMaximumDamage) : '—','mb-damage'],
+      ['🔰 Protection acuan',variable ? 'Bervariasi' : stats ? count(stats.MobProtection) : '—','mb-protection']
+    ];
+    return '<p class="mb-detail-subtitle">HP dapat berbeda untuk monster sejenis.</p><dl class="mb-stat-list">'
+      +values.map(([label,value,style])=>'<div class="'+style+'"><dt>'+label+'</dt><dd>'+escape(value)+'</dd></div>').join('')
+      +'</dl>';
+  }
+
+  function renderDetail() {
+    const mob = source(state.selected);
+    if (!mob) {
+      get('[data-mb-detail]').innerHTML = '<p class="mb-empty">Pilih monster untuk melihat detailnya.</p>';
+      return;
+    }
+    let body = '';
+    if (state.tab === 'stats') {
+      body = gameplayStats(mob);
+    } else if (state.tab === 'locations') {
+      body = `<p class="mb-detail-subtitle">Pilih lokasi untuk membuka daftar monster di sana.</p>${mob.locations.length ? mob.locations.map(key=>{
+        const place=locations.get(key);
+        return `<button type="button" class="mb-place-button cursor-interaction" data-mb-place="${key}">📍 ${escape(place.name)}<small>${place.coords ? 'Pintu masuk '+place.coords.x+', '+place.coords.y : 'Koordinat belum tercatat'}</small></button>`;
+      }).join('') : '<p class="mb-detail-subtitle">Lokasi monster ini belum tercatat di Wiki.</p>'}`;
+    } else {
+      const keys = dropKeys(mob);
+      body = `<p class="mb-detail-subtitle">🎒 Item yang dapat ditemukan dari monster ini.</p><div class="mb-item-list">${keys.length ? keys.map(key=>dropRow(mob,key)).join('') : '<p class="mb-detail-subtitle">Tidak ada drop yang tercatat untuk pilihan ini.</p>'}</div>${itemPanel()}`;
+    }
+    get('[data-mb-detail]').innerHTML = `<div class="mb-detail-head"><span class="mb-portrait mb-portrait-large">${sprite('mob:'+mob.key,2)}</span><div><h3>🐾 ${escape(mob.name)}</h3><p>${mob.gameplay?.hpMode==='variable' ? 'Level menyesuaikan area' : Number(mob.level)>0 ? 'Level '+count(mob.level) : 'Level belum tercatat'}${Number(mob.boss)>0 ? ' · 👑 Boss' : ''}</p></div></div>${mobSummary(mob)}<div class="mb-detail-tabs" aria-label="Informasi monster">${[['drops','🎒 Drop'],['stats','📊 Stat'],['locations','📍 Lokasi']].map(([key,label])=>`<button type="button" class="cursor-interaction" data-mb-tab="${key}" aria-pressed="${state.tab===key}">${label}</button>`).join('')}</div><div class="mb-detail-body">${body}</div>`;
+  }
+  function render() {
+    renderRegions();
+    const rows = filtered();
+    const maxPage = Math.max(0,Math.ceil(rows.length/pageSize)-1);
+    state.page = Math.min(state.page,maxPage);
+    if (!rows.some(row=>row.key===state.selected)) {
+      state.selected = rows[0]?.key || null;
+      state.item = null;
+    }
+    const start = state.page*pageSize;
+    get('[data-mb-total]').textContent = count(data.mobs.length)+' monster · '+count(data.locations.length)+' lokasi';
+    get('[data-mb-results-count]').textContent = count(rows.length)+' monster';
+    get('[data-mb-cards]').innerHTML = rows.slice(start,start+pageSize).map(mob=>`<button type="button" class="mb-card cursor-interaction" data-mb-select="${escape(mob.key)}" aria-pressed="${state.selected===mob.key}"><span class="mb-portrait">${sprite('mob:'+mob.key,1.2)}</span><span class="mb-card-copy"><strong>${escape(mob.name)}</strong><small>${mob.gameplay?.hpMode==='variable' ? '🌀 Level dinamis' : Number(mob.level)>0 ? '⚔️ Lv. '+count(mob.level) : '⚔️ Lv. —'}${Number(mob.boss)>0 ? ' · 👑 Boss' : ''}</small><small class="mb-drop-count">🎒 ${count(dropKeys(mob).length)} item tercatat</small></span></button>`).join('') || '<div class="mb-empty">Tidak ada monster yang cocok. Coba wilayah, nama, atau filter lain.</div>';
+    get('[data-mb-page-label]').textContent = rows.length ? (start+1)+'–'+Math.min(start+pageSize,rows.length)+' dari '+count(rows.length)+' · '+(state.page+1)+'/'+(maxPage+1) : '0 hasil';
+    get('[data-mb-prev]').disabled = state.page===0;
+    get('[data-mb-next]').disabled = state.page===maxPage;
+    root.querySelectorAll('[data-mb-mode]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.mbMode===state.mode)));
+    const exact = get('[data-mb-exact-filter]');
+    exact.hidden = !state.exactItem;
+    exact.innerHTML = state.exactItem ? `<button type="button" class="cursor-interaction" data-mb-clear-item>🎒 Drop: ${escape(itemName(state.exactItem))} &nbsp; ×</button>` : '';
+    if (get('input').value!==state.query) get('input').value = state.query;
+    renderDetail();
+  }
+  function selectPlace(key) {
+    const place = locations.get(key);
+    if (!place) return;
+    state.region = place.region;
+    state.location = place.key;
+    state.query='';state.exactItem=null;state.item=null;state.mode='all';
+    const rows = filtered();
+    const index = rows.findIndex(row=>row.key===state.selected);
+    state.page = index>=0 ? Math.floor(index/pageSize) : 0;
+  }
+  root.addEventListener('click',event=>{
+    const button = event.target.closest('button');
+    if (!button || button.disabled) return;
+    if (button.dataset.mbRegion) {
+      state.region=button.dataset.mbRegion;state.location='all';state.query='';state.mode='all';state.page=0;state.exactItem=null;state.item=null;
+    } else if (button.dataset.mbLocation) {
+      state.location=button.dataset.mbLocation;state.page=0;state.query='';state.exactItem=null;state.item=null;
+    } else if (button.dataset.mbMode) {
+      state.mode=button.dataset.mbMode;state.page=0;state.item=null;
+    } else if (button.dataset.mbSelect) {
+      state.selected=button.dataset.mbSelect;state.item=null;
+    } else if (button.dataset.mbTab) {
+      state.tab=button.dataset.mbTab;
+    } else if (button.dataset.mbItem) {
+      state.item=button.dataset.mbItem;
+    } else if (button.dataset.mbPlace) {
+      selectPlace(button.dataset.mbPlace);
+    } else if (button.dataset.mbFind) {
+      state.region='all';state.location='all';state.mode='all';state.page=0;state.query='';state.exactItem=button.dataset.mbFind;state.item=null;
+    } else if (button.dataset.mbRecipe) {
+      root.dispatchEvent(new CustomEvent('classic:open-page',{bubbles:true,detail:{page:'recipes',selection:{selected:button.dataset.mbRecipe}}}));
+      return;
+    } else if (button.hasAttribute('data-mb-clear-item')) {
+      state.exactItem=null;state.page=0;
+    } else if (button.hasAttribute('data-mb-prev')) {
+      state.page--;
+    } else if (button.hasAttribute('data-mb-next')) {
+      state.page++;
+    } else return;
+    render();save();
+  });
+  get('input').addEventListener('input',event=>{
+    state.query=event.target.value;state.page=0;state.exactItem=null;state.item=null;
+    render();save();
+  });
+  restore(window.openai?.widgetState);
+  const params = new URLSearchParams(location.search);
+  if (regions.has(params.get('region')) || ['all','unmapped'].includes(params.get('region'))) {
+    state.region = params.get('region');
+  }
+  if (locations.has(params.get('location')) || params.get('location') === 'all') {
+    state.location = params.get('location');
+  }
+  if (mobs.has(params.get('mob'))) {
+    state.selected = params.get('mob');
+  }
+  if (params.has('query')) {
+    state.query = params.get('query');
+  }
+  if (['all','boss','drop'].includes(params.get('mode'))) {
+    state.mode = params.get('mode');
+  }
+  if (params.has('page')) {
+    state.page = Math.max(0,Math.floor(Number(params.get('page')) || 0));
+  }
+  if (params.has('exactItem')) {
+    state.exactItem = data.items[params.get('exactItem')] ? params.get('exactItem') : null;
+  }
+  render();
+  addEventListener('openai:set_globals',event=>{
+    if (event.detail?.globals?.widgetState) {
+      restore(event.detail.globals.widgetState);
+      render();
+    }
+  });
+})();
+</script>

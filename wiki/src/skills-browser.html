@@ -1,0 +1,105 @@
+<div id="classic-skills-browser">
+  <header class="sk-heading"><div><span>CATATAN PERGURUAN</span><h1>✨ Skills &amp; Subpath</h1><p>Temukan spell, syarat belajar, dan jalur karaktermu.</p></div><label>Cari skill<input type="search" data-sk-search placeholder="Nama skill atau syarat belajar..."></label></header>
+  <nav class="sk-jobs" aria-label="Pilih job" data-sk-jobs></nav>
+  <nav class="sk-paths" aria-label="Pilih jalur" data-sk-paths></nav>
+  <div class="sk-layout"><section class="sk-browser"><div class="sk-count" data-sk-count></div><div class="sk-list" data-sk-list></div></section><article class="sk-detail" data-sk-detail></article></div>
+</div>
+<style>
+#classic-skills-browser{padding:0 28px 28px;color:#d9cbb4;font:400 13px/1.7 'Inter',sans-serif}
+#classic-skills-browser *{box-sizing:border-box}
+#classic-skills-browser button,#classic-skills-browser input{font:inherit}
+#classic-skills-browser button{color:#d3bd96;border:1px solid #8d6c36;background:#292116;border-radius:5px;padding:10px 15px;text-align:left}
+#classic-skills-browser button:hover{background:#3c2e1c;border-color:#d1aa5e}
+#classic-skills-browser button[aria-pressed=true]{color:#f0d298;background:#3a2b17;border-color:#d1aa5e}
+#classic-skills-browser .sk-heading{display:flex;align-items:center;justify-content:space-between;gap:22px;margin-bottom:22px}
+#classic-skills-browser .sk-heading span{color:#b89b69;font-size:10px;letter-spacing:1.6px}
+#classic-skills-browser h1{font:600 30px/1.25 'Cormorant Garamond',serif;color:#e3c994;margin:7px 0}
+#classic-skills-browser p{margin:8px 0;color:#b9aa91}
+#classic-skills-browser label{display:grid;gap:6px;color:#c9b085;font-size:11px;width:320px;max-width:100%}
+#classic-skills-browser input{background:#1c1812;color:#e0ceb0;border:1px solid #93703a;padding:12px;border-radius:5px;width:100%}
+#classic-skills-browser input::placeholder{color:#a99a83}
+#classic-skills-browser .sk-jobs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+#classic-skills-browser .sk-jobs button{font-size:14px;text-align:center;padding:13px 10px}
+#classic-skills-browser .sk-paths{display:flex;gap:8px;flex-wrap:wrap;margin:13px 0 22px}
+#classic-skills-browser .sk-paths button{font-size:12px;padding:7px 13px}
+#classic-skills-browser .sk-layout{display:grid;grid-template-columns:minmax(260px,.85fr) minmax(0,1.4fr);gap:19px;align-items:start}
+#classic-skills-browser .sk-count{color:#b69f79;font-size:11px;margin-bottom:10px}
+#classic-skills-browser .sk-list{display:grid;gap:8px;max-height:670px;overflow:auto;padding-right:5px;scrollbar-color:#a17c3d #251e16}
+#classic-skills-browser .sk-list button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:15px;padding:13px}
+#classic-skills-browser .sk-list strong{display:block;font-weight:500;color:#ddc9a2}
+#classic-skills-browser .sk-list small{display:block;color:#b6a58a;font-size:10px;margin-top:3px}
+#classic-skills-browser .sk-level{font:400 11px/1.6 'IBM Plex Mono',monospace;white-space:nowrap;color:#aebfa1}
+#classic-skills-browser .sk-detail{border:1px solid #b18b45;border-radius:7px;background:linear-gradient(120deg,#302619,#211c15);padding:24px;min-height:360px;position:sticky;top:16px}
+#classic-skills-browser h2{font:600 27px/1.3 'Cinzel',serif;color:#e0c593;margin:0 0 10px;overflow-wrap:anywhere}
+#classic-skills-browser h3{font:600 20px/1.4 'Cormorant Garamond',serif;color:#d9bf90;margin:22px 0 10px}
+#classic-skills-browser .sk-tags{display:flex;flex-wrap:wrap;gap:8px;font-size:11px}
+#classic-skills-browser .sk-tags span{padding:4px 8px;border:1px solid #6b5432;border-radius:4px;background:#211b13;color:#bfc9b1}
+#classic-skills-browser .sk-description{white-space:pre-line;color:#d5c7af;line-height:1.9;margin-top:20px}
+#classic-skills-browser ul{padding-left:20px;color:#bfc8ad;line-height:2}
+#classic-skills-browser figure{margin:22px 0 0;border-top:1px solid #67502c;padding-top:18px}
+#classic-skills-browser figure img{display:block;max-height:190px;max-width:100%;object-fit:contain;image-rendering:pixelated;background:#191711;border-radius:5px}
+#classic-skills-browser figcaption{color:#ab9a80;font-size:10px;margin-top:8px}
+#classic-skills-browser :focus-visible{outline:2px solid #e0c38e;outline-offset:3px}
+@media(max-width:760px){#classic-skills-browser{padding:0 16px 22px}#classic-skills-browser .sk-heading{align-items:start;flex-direction:column;gap:15px}#classic-skills-browser label{width:100%}#classic-skills-browser .sk-layout{grid-template-columns:1fr}#classic-skills-browser .sk-list{max-height:340px}#classic-skills-browser .sk-detail{position:static;padding:19px}#classic-skills-browser .sk-jobs{gap:6px}#classic-skills-browser .sk-jobs button{font-size:11px;padding:12px 5px}}
+</style>
+<script type="application/json" id="skills-public-data">__SKILLS_DATA__</script>
+<script>
+(() => {
+  const root=document.getElementById('classic-skills-browser');
+  const data=JSON.parse(document.getElementById('skills-public-data').textContent);
+  const get=selector=>root.querySelector(selector);
+  const escape=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const params=new URLSearchParams(location.search);
+  const initial=data.classes.find(row=>row.key===params.get('job'))||data.classes[0];
+  const state={job:initial.key,path:initial.paths[0].id,selected:null,query:''};
+  const job=()=>data.classes.find(row=>row.key===state.job);
+  const path=()=>job().paths.find(row=>row.id===state.path);
+  function visible() {
+    const query=state.query.trim().toLocaleLowerCase('id');
+    return path().spells.filter(spell=>[spell.name,spell.description,...spell.requirements].join(' ').toLocaleLowerCase('id').includes(query));
+  }
+  function renderDetail() {
+    const spell=path().spells.find(row=>row.identifier===state.selected);
+    if(!spell) {
+      get('[data-sk-detail]').innerHTML='<h2>Belum ada hasil</h2><p>Coba nama lain atau pilih jalur yang berbeda.</p>';
+      return;
+    }
+    get('[data-sk-detail]').innerHTML=`<h2>${escape(spell.name)}</h2><div class="sk-tags"><span>${escape(job().name)} · ${escape(path().name)}</span><span>Level ${spell.level}</span>${spell.mark ? `<span>Grade ${spell.mark}</span>` : ''}</div><p class="sk-description">${escape(spell.description||'Deskripsi belum tersedia.')}</p><h3>Syarat belajar</h3><ul>${spell.requirements.map(text=>`<li>${escape(text)}</li>`).join('')}</ul>${spell.preview ? `<figure><img src="${escape(spell.preview)}" alt="Animasi ${escape(spell.name)}"><figcaption>Pratinjau efek spell</figcaption></figure>` : ''}`;
+  }
+  function render() {
+    const rows=visible();
+    if(!rows.some(row=>row.identifier===state.selected)) {
+      state.selected=rows[0]?.identifier||null;
+    }
+    get('[data-sk-jobs]').innerHTML=data.classes.map(row=>`<button type="button" data-sk-job="${row.key}" aria-pressed="${row.key===state.job}">${escape(row.icon)} ${escape(row.name)}</button>`).join('');
+    get('[data-sk-paths]').innerHTML=job().paths.map(row=>`<button type="button" data-sk-path="${row.id}" aria-pressed="${row.id===state.path}">${escape(row.name)}${row.kind==='base' ? ' · Dasar' : ''}</button>`).join('');
+    get('[data-sk-count]').textContent=rows.length+' skill · '+path().name;
+    get('[data-sk-list]').innerHTML=rows.length ? rows.map(spell=>`<button type="button" data-sk-spell="${escape(spell.identifier)}" aria-pressed="${spell.identifier===state.selected}"><span><strong>${escape(spell.name)}</strong><small>${escape(path().name)}</small></span><span class="sk-level">Lv. ${spell.level}${spell.mark ? '<br>Grade '+spell.mark : ''}</span></button>`).join('') : '<p>Tidak ada skill yang cocok.</p>';
+    renderDetail();
+  }
+  root.addEventListener('click',event=>{
+    const button=event.target.closest('button');
+    if(!button) {
+      return;
+    }
+    if(button.dataset.skJob) {
+      state.job=button.dataset.skJob;
+      state.path=job().paths[0].id;
+      state.selected=null;
+    } else if(button.dataset.skPath) {
+      state.path=Number(button.dataset.skPath);
+      state.selected=null;
+    } else if(button.dataset.skSpell) {
+      state.selected=button.dataset.skSpell;
+    } else {
+      return;
+    }
+    render();
+  });
+  get('[data-sk-search]').addEventListener('input',event=>{
+    state.query=event.target.value;
+    render();
+  });
+  render();
+})();
+</script>

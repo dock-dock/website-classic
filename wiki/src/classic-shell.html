@@ -1,0 +1,270 @@
+<div id="classic-wiki-prototype" data-page="explore" aria-label="Wiki Nexia Classic tema Classic gelap">
+  <header class="cw-header">
+    <div class="cw-brand"><span class="cw-crest"><i data-lucide="swords" aria-hidden="true"></i></span><div>NEXIA CLASSIC<small>WIKI KERAJAAN</small></div></div>
+    <span class="cw-edition">Catatan para petualang</span>
+  </header>
+  <nav class="cw-navigation" aria-label="Menu utama Wiki">
+    <a href="index.html" data-cw-page="explore" aria-current="page" class="cursor-interaction"><span class="cw-menu-symbol" aria-hidden="true">🏮</span><span>Jelajah</span></a>
+    <a href="maps.html" data-cw-page="maps" class="cursor-interaction"><span class="cw-menu-symbol" aria-hidden="true">🗺️</span><span>Map</span></a>
+    <a href="skills.html" data-cw-page="skills" class="cursor-interaction"><span class="cw-menu-symbol" aria-hidden="true">✨</span><span>Skills</span></a>
+    <button type="button" disabled aria-label="Buletin — belum diisi pada prototipe" data-tooltip="Buletin belum diisi pada prototipe"><span class="cw-menu-symbol" aria-hidden="true">📜</span><span>Buletin</span><small>Segera</small></button>
+    <a href="guide.html" data-cw-page="guide" class="cursor-interaction"><span class="cw-menu-symbol" aria-hidden="true">📖</span><span>Guide</span></a>
+    <a href="index.html?view=items" data-cw-page="items" class="cursor-interaction"><span class="cw-menu-symbol" aria-hidden="true">⚔️</span><span>Item</span></a>
+    <a href="monsters.html" data-cw-page="mobs" class="cursor-interaction"><span class="cw-menu-symbol" aria-hidden="true">🐉</span><span>Monster</span></a>
+    <a href="database.html" data-cw-page="recipes" class="cursor-interaction"><span class="cw-menu-symbol" aria-hidden="true">🔨</span><span>Kreasi</span></a>
+  </nav>
+  <div class="cw-location"><span>Wiki</span><span class="cw-location-divider">/</span><strong data-cw-label>Jelajah Kerajaan</strong></div>
+  <section class="cw-explore" data-cw-section="explore" aria-label="Jelajahi Wiki">
+    <div class="cw-welcome">
+      <div class="cw-welcome-title"><span class="cw-compass" aria-hidden="true">🧭</span><div><span class="cw-eyebrow">BEKAL SEBELUM BERPETUALANG</span><h1>Mau menjelajah ke mana?</h1><p>Kenali perlengkapanmu. Temukan bahannya. Cari penghuni dunianya.</p></div></div>
+      <button type="button" class="cw-surprise cursor-interaction" data-cw-random><span aria-hidden="true">🎲</span> Coba item acak</button>
+    </div>
+    <div class="cw-paths">
+      <button type="button" class="cw-path cursor-interaction" data-cw-page="items"><span class="cw-path-symbol" aria-hidden="true">⚔️</span><span><strong>Kenali perlengkapan</strong><small>Stat, syarat, dan ketentuan item</small></span><span class="cw-path-arrow" aria-hidden="true">→</span></button>
+      <button type="button" class="cw-path cursor-interaction" data-cw-page="recipes"><span class="cw-path-symbol" aria-hidden="true">🔨</span><span><strong>Rencanakan kreasi</strong><small>Telusuri resep sampai ke bahan</small></span><span class="cw-path-arrow" aria-hidden="true">→</span></button>
+      <button type="button" class="cw-path cursor-interaction" data-cw-page="mobs"><span class="cw-path-symbol" aria-hidden="true">🐉</span><span><strong>Temukan bahan buruan</strong><small>Monster, lokasi, dan item drop</small></span><span class="cw-path-arrow" aria-hidden="true">→</span></button>
+    </div>
+    <div class="cw-featured-heading"><h2>Mulai dari satu penemuan</h2><span>Lalu ikuti jejak bahan dan sumbernya</span></div>
+    <div class="cw-featured" data-cw-featured></div>
+  </section>
+  <section data-cw-section="items" aria-label="Item dan perlengkapan" hidden>
+__EQUIP_FRAGMENT__
+  </section>
+  <section data-cw-section="mobs" aria-label="Monster dan lokasi" hidden>
+__MOB_FRAGMENT__
+  </section>
+  <section data-cw-section="maps" aria-label="Map dan portal" hidden>
+__MAP_FRAGMENT__
+  </section>
+  <section data-cw-section="skills" aria-label="Skills dan subpath" hidden>
+__SKILLS_FRAGMENT__
+  </section>
+  <section data-cw-section="guide" aria-label="Panduan dari buletin" hidden>
+__GUIDE_FRAGMENT__
+  </section>
+  <section data-cw-section="catalog" aria-label="Katalog Wiki" hidden>
+__CATALOG_FRAGMENT__
+  </section>
+  <footer class="cw-footer"><span>NEXIA CLASSIC <b>·</b> WIKI</span><span><a href="/panduan/">Panduan pemain</a></span></footer>
+</div>
+<style>
+#classic-wiki-prototype{--cw-background:#17130f;--cw-panel:#221c16;--cw-panel-raised:#2b241c;--cw-text:#e2d7c2;--cw-secondary:#b4a68f;--cw-border:#4b3e2c;--cw-gold:#c6a66a;--cw-selected:#352b1d;background:var(--cw-background);color:var(--cw-text);color-scheme:dark;border:1px solid var(--cw-border);border-radius:9px;overflow:hidden;font:13px/1.6 'Inter',sans-serif;min-width:0;text-align:left}
+#classic-wiki-prototype *{box-sizing:border-box}
+#classic-wiki-prototype [hidden]{display:none!important}
+#classic-wiki-prototype .cw-header{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 28px 23px;background:repeating-linear-gradient(0deg,#ffffff02 0,#ffffff02 1px,transparent 1px,transparent 4px),linear-gradient(110deg,#2c2217,#211b15);border-bottom:1px solid #705836}
+#classic-wiki-prototype .cw-brand{display:flex;align-items:center;gap:13px;color:#d5bb88;font:600 20px/1.2 'Cinzel',serif;letter-spacing:1.3px}
+#classic-wiki-prototype .cw-brand small{display:block;margin-top:6px;color:var(--cw-secondary);font:400 10px/1.4 'Inter',sans-serif;letter-spacing:3.2px}
+#classic-wiki-prototype .cw-crest{display:grid;place-items:center;width:43px;height:47px;background:#302719;border:1px solid #735f3e;border-radius:5px 5px 17px 17px;color:#c5a76d}
+#classic-wiki-prototype .cw-crest svg{width:23px;height:23px}
+#classic-wiki-prototype .cw-edition{font:400 15px/1.4 'Cormorant Garamond',serif;color:#b5a58a;padding-right:65px}
+#classic-wiki-prototype .cw-navigation{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:7px;padding:12px 22px;background:#201911;border-top:1px solid #ffffff05;border-bottom:1px solid var(--cw-border)}
+#classic-wiki-prototype .cw-navigation :is(button,a){position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:linear-gradient(#2c2319,#251d14);border:1px solid #443622;border-radius:6px;min-height:72px;padding:11px 5px;font:500 12px/1.4 'Inter',sans-serif;color:#c7b89c;box-shadow:inset 0 1px #ffffff04;transition:background .16s,border-color .16s}
+#classic-wiki-prototype .cw-menu-symbol{font:400 23px/1.15 'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif;filter:saturate(.72)}
+#classic-wiki-prototype .cw-navigation :is(button,a) small{position:absolute;top:4px;right:4px;font-size:8px;color:#b3a38b;letter-spacing:.2px}
+#classic-wiki-prototype .cw-navigation :is(button,a) svg{width:15px;height:15px;flex:none;stroke-width:1.6}
+#classic-wiki-prototype .cw-navigation :is(button,a)[aria-current=page]{background:#3a2d1b;border-color:#82683f;color:#dfc48d;box-shadow:inset 0 1px #c5a76d14}
+#classic-wiki-prototype .cw-navigation :is(button,a):not(:disabled):hover{background:#3c3020;border-color:#8b744d;color:#e3cfab}
+#classic-wiki-prototype .cw-navigation :is(button,a):disabled{color:#a69780;background:#231c14;border-color:#3c3021;opacity:.78}
+#classic-wiki-prototype .cw-navigation a{text-decoration:none}
+#classic-wiki-prototype .cw-location{display:flex;gap:11px;align-items:center;padding:18px 28px 23px;color:var(--cw-secondary);font-size:11px}
+#classic-wiki-prototype .cw-location strong{font-weight:500;color:var(--cw-text)}
+#classic-wiki-prototype .cw-location-divider{color:#66553d}
+#classic-wiki-prototype .cw-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px 28px;border-top:1px solid var(--cw-border);font-size:10px;color:var(--cw-secondary)}
+#classic-wiki-prototype .cw-footer b{font-weight:400;color:var(--cw-gold);margin:0 5px}
+#classic-wiki-prototype .cw-explore{padding:0 28px 28px}
+#classic-wiki-prototype .cw-welcome{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 23px;background:radial-gradient(ellipse at top left,#44321b77,transparent 75%),#211b14;border:1px solid #4d3b24;border-radius:7px}
+#classic-wiki-prototype .cw-welcome-title{display:flex;align-items:center;gap:17px;min-width:0}
+#classic-wiki-prototype .cw-compass{font:400 37px/1 'Segoe UI Emoji','Apple Color Emoji',sans-serif;filter:saturate(.65);flex:none}
+#classic-wiki-prototype .cw-eyebrow{font-size:9px;letter-spacing:1.8px;color:#c0a577}
+#classic-wiki-prototype .cw-welcome h1{margin:8px 0 9px;font:600 30px/1.15 'Cormorant Garamond',serif;color:#e2cfa9}
+#classic-wiki-prototype .cw-welcome p{margin:0;color:#b8aa93;font-size:11px;line-height:1.7}
+#classic-wiki-prototype .cw-surprise{display:flex;align-items:center;justify-content:center;gap:9px;flex:none;padding:11px 13px;border:1px solid #866b41;border-radius:5px;background:#3b2c19;color:#dfc48e;font:500 11px/1.4 'Inter',sans-serif}
+#classic-wiki-prototype .cw-surprise>span{font-size:18px;filter:saturate(.65)}
+#classic-wiki-prototype .cw-paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin-top:17px}
+#classic-wiki-prototype .cw-path{display:flex;align-items:center;gap:12px;padding:18px 15px;border:1px solid #493b28;background:#251e16;border-radius:6px;text-align:left;min-width:0;color:#d2bd96}
+#classic-wiki-prototype .cw-path-symbol{font:400 25px/1 'Segoe UI Emoji','Apple Color Emoji',sans-serif;filter:saturate(.65);flex:none}
+#classic-wiki-prototype .cw-path strong{display:block;font:600 18px/1.2 'Cormorant Garamond',serif;color:#d8c297}
+#classic-wiki-prototype .cw-path small{display:block;color:#b0a18a;font-size:10px;line-height:1.5;margin-top:7px}
+#classic-wiki-prototype .cw-path-arrow{margin-left:auto;color:#ad8e58;font-size:18px;flex:none}
+#classic-wiki-prototype .cw-path:hover,#classic-wiki-prototype .cw-surprise:hover{background:#382a1a;border-color:#967b4d}
+#classic-wiki-prototype .cw-featured-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:29px 0 13px}
+#classic-wiki-prototype .cw-featured-heading h2{font:600 24px/1.2 'Cormorant Garamond',serif;color:#d7c298;margin:0}
+#classic-wiki-prototype .cw-featured-heading>span{font-size:10px;color:#ac9f88}
+#classic-wiki-prototype .cw-featured{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+#classic-wiki-prototype .cw-discovery{background:#241d15;border:1px solid #4b3b26;border-radius:7px;overflow:hidden;min-width:0}
+#classic-wiki-prototype .cw-discovery-meta{display:flex;justify-content:space-between;gap:12px;padding:13px 16px;color:#baa78a;font-size:10px}
+#classic-wiki-prototype .cw-discovery-body{text-align:center;padding:5px 15px 17px;background:radial-gradient(ellipse at 50% 20%,#a17a2b18,transparent 65%)}
+#classic-wiki-prototype .cw-discovery-art{display:grid;place-items:center;height:82px;margin-bottom:13px}
+#classic-wiki-prototype .cw-discovery-art img{width:55px;height:68px;object-fit:contain;image-rendering:pixelated}
+#classic-wiki-prototype .cw-discovery h3{font:600 22px/1.15 'Cormorant Garamond',serif;color:#ddc89f;margin:0 0 7px;overflow-wrap:anywhere}
+#classic-wiki-prototype .cw-discovery p{font-size:11px;color:#b3a48c;margin:0}
+#classic-wiki-prototype .cw-discovery-actions{display:flex;border-top:1px solid #453723;background:#201a13}
+#classic-wiki-prototype .cw-discovery-actions button{flex:1;display:flex;justify-content:center;align-items:center;gap:6px;padding:11px 5px;border:0;background:none;color:#c9b184;font:500 11px/1.4 'Inter',sans-serif}
+#classic-wiki-prototype .cw-discovery-actions button+button{border-left:1px solid #453723}
+#classic-wiki-prototype .cw-discovery-actions button:hover{background:#362918;color:#e1cfa9}
+#classic-wiki-prototype #nx-equip{--eq-page:var(--cw-background);--eq-paper:var(--cw-panel);--eq-muted-surface:var(--cw-panel-raised);--eq-text:var(--cw-text);--eq-dim:var(--cw-secondary);--eq-line:var(--cw-border);--eq-accent:var(--cw-gold);--eq-selected:var(--cw-selected);--eq-positive:#afc09b;--eq-danger:#d0a09a;color-scheme:dark;border-radius:0}
+#classic-wiki-prototype #nx-equip .eq-header,#classic-wiki-prototype #nx-equip .eq-topline{display:none}
+#classic-wiki-prototype #nx-equip .eq-workspace{padding-top:0}
+#classic-wiki-prototype #nx-equip .eq-browser-title h2{font-family:'Cinzel',serif;font-size:18px;color:#d0b781}
+#classic-wiki-prototype #nx-equip .eq-choice{border-radius:5px}
+#classic-wiki-prototype #nx-equip .eq-choice[aria-pressed=true]{border-color:#645033;background:#30261a}
+#classic-wiki-prototype #nx-equip .eq-choice strong{color:#dacfba}
+#classic-wiki-prototype #nx-equip .eq-hero{background:linear-gradient(115deg,#302619,#221c16 83%)}
+#classic-wiki-prototype #nx-equip h1{font:600 27px/1.3 'Cinzel',serif;color:#decca8;margin:9px 0 12px}
+#classic-wiki-prototype #nx-equip .eq-hero-image{background:#211a12;border-color:#695333;box-shadow:inset 0 0 18px #00000022}
+#classic-wiki-prototype #nx-equip .eq-hero-tags span{background:#292117;color:#c0b196;border-color:#51412d}
+#classic-wiki-prototype #nx-equip .eq-tabs{background:#251e16}
+#classic-wiki-prototype #nx-equip .eq-tabs button{color:#baac96}
+#classic-wiki-prototype #nx-equip .eq-tabs button[aria-selected=true]{color:#d5ba84;border-bottom-color:#ac8b51}
+#classic-wiki-prototype #nx-equip .eq-content h2{color:#d9c6a2;font-size:24px}
+#classic-wiki-prototype #nx-equip .eq-inspect{--eq-tip-bg:#242019;--eq-tip-edge:#66583e;--eq-tip-text:#e4d8c1;--eq-tip-soft:#b9ae99;--eq-tip-gold:#d7bd86;--eq-tip-green:#b4c69e;--eq-tip-blue:#a4bbc5;--eq-tip-purple:#beb3cd;--eq-tip-red:#d0a09a;box-shadow:0 4px 12px #0000001a;background:linear-gradient(135deg,#29231b,#211d17);border-radius:5px}
+#classic-wiki-prototype #nx-equip .eq-inspect .eq-inspect-name{font-size:19px;letter-spacing:.15px}
+#classic-wiki-prototype #nx-equip .eq-inspect-compact .eq-inspect-name{font-size:16px}
+#classic-wiki-prototype #nx-equip .eq-inspect-line dt{font-weight:400;opacity:.95}
+#classic-wiki-prototype #nx-equip .eq-inspect-line dd{font-weight:500}
+#classic-wiki-prototype #nexia-wiki-preview{--nw-ground:var(--cw-background);--nw-paper:var(--cw-panel);--nw-soft:var(--cw-panel-raised);--nw-ink:var(--cw-text);--nw-muted:var(--cw-secondary);--nw-line:var(--cw-border);--nw-gold:var(--cw-gold);--nw-gold-soft:var(--cw-selected);--nw-green:#afc09b;border-radius:0;color-scheme:dark}
+#classic-wiki-prototype #nexia-wiki-preview .nw-masthead,#classic-wiki-prototype #nexia-wiki-preview .nw-breadcrumb,#classic-wiki-prototype #nexia-wiki-preview .nw-intro,#classic-wiki-prototype #nexia-wiki-preview .nw-tabs,#classic-wiki-prototype #nexia-wiki-preview .nw-footer{display:none}
+#classic-wiki-prototype #nexia-wiki-preview .nw-main{padding-top:0}
+#classic-wiki-prototype #nexia-wiki-preview .nw-searchbar{padding-top:0}
+#classic-wiki-prototype #nexia-wiki-preview .nw-detail-head{background:linear-gradient(115deg,#302619,#282016)}
+#classic-wiki-prototype #nexia-wiki-preview .nw-table tr[data-selected=true] td{background:#34291c}
+#classic-wiki-prototype #nexia-wiki-preview .nw-detail-head h3{color:#dfcda9}
+#classic-wiki-prototype{--cw-border:#8d6c36;border:2px solid #bf994f;box-shadow:inset 0 0 0 2px #4c371a,inset 0 0 0 3px #a27b3333}
+#classic-wiki-prototype .cw-header{border-bottom-color:#b48b43}
+#classic-wiki-prototype .cw-navigation{border-bottom-color:#987239}
+#classic-wiki-prototype .cw-navigation :is(button,a){border-color:#86602d}
+#classic-wiki-prototype .cw-navigation :is(button,a)[aria-current=page]{border-color:#d0ad63;color:#e8cb8f}
+#classic-wiki-prototype .cw-welcome,#classic-wiki-prototype .cw-path,#classic-wiki-prototype .cw-discovery{border-color:#a27c3b}
+#classic-wiki-prototype #nx-equip .eq-sheet,#classic-wiki-prototype #nexia-wiki-preview .nw-detail{border-color:#a98442}
+#classic-wiki-prototype #nx-equip .eq-inspect{--eq-tip-edge:#99763a}
+@media(max-width:760px){#classic-wiki-prototype .cw-navigation{gap:5px;padding:9px 16px;grid-template-columns:repeat(4,minmax(0,1fr))}#classic-wiki-prototype .cw-header{padding:21px 20px}#classic-wiki-prototype .cw-edition{display:none}#classic-wiki-prototype .cw-location{padding:16px 20px 20px}#classic-wiki-prototype .cw-footer{padding:16px 20px}}
+@media(max-width:450px){#classic-wiki-prototype .cw-header{padding:19px 16px}#classic-wiki-prototype .cw-brand{font-size:17px;gap:10px}#classic-wiki-prototype .cw-brand small{font-size:9px}#classic-wiki-prototype .cw-navigation{padding:9px 12px}#classic-wiki-prototype .cw-navigation :is(button,a){font-size:11px;padding:10px 5px}#classic-wiki-prototype .cw-navigation :is(button,a) svg{display:none}#classic-wiki-prototype .cw-location{padding:15px 16px 18px}#classic-wiki-prototype #nx-equip h1{font-size:23px}#classic-wiki-prototype .cw-footer{padding:15px 16px;font-size:9px}}
+@media(pointer:coarse){#classic-wiki-prototype .cw-navigation :is(button,a){min-height:44px}}
+@media(max-width:820px){#classic-wiki-prototype .cw-welcome{align-items:start;flex-direction:column;gap:15px}#classic-wiki-prototype .cw-paths{grid-template-columns:1fr}#classic-wiki-prototype .cw-path{padding:15px 17px}#classic-wiki-prototype .cw-path small{margin-top:4px;font-size:11px}#classic-wiki-prototype .cw-featured{gap:10px}#classic-wiki-prototype .cw-discovery h3{font-size:20px}}
+@media(max-width:550px){#classic-wiki-prototype .cw-explore{padding:0 16px 22px}#classic-wiki-prototype .cw-featured{grid-template-columns:1fr}#classic-wiki-prototype .cw-discovery-body{display:grid;grid-template-columns:60px minmax(0,1fr);gap:0 15px;text-align:left;padding:10px 17px 18px}#classic-wiki-prototype .cw-discovery-art{grid-row:1/3;height:65px;margin:0}#classic-wiki-prototype .cw-discovery-art img{width:45px;height:58px}#classic-wiki-prototype .cw-discovery h3{align-self:end}#classic-wiki-prototype .cw-welcome{padding:19px 17px}#classic-wiki-prototype .cw-welcome-title{gap:12px}#classic-wiki-prototype .cw-welcome h1{font-size:27px}#classic-wiki-prototype .cw-compass{font-size:29px}#classic-wiki-prototype .cw-navigation :is(button,a){min-height:70px}#classic-wiki-prototype .cw-navigation :is(button,a) small{font-size:8px}#classic-wiki-prototype .cw-featured-heading{margin-top:24px}}
+@media(prefers-reduced-motion:reduce){#classic-wiki-prototype .cw-navigation :is(button,a){transition:none}}
+
+#classic-wiki-prototype .cw-navigation [data-cw-page="mobs"]>span:last-child{color:#dfb0a0}
+#classic-wiki-prototype .cw-navigation [data-cw-page="maps"]>span:last-child{color:#b9cba5}
+#classic-wiki-prototype .cw-navigation [data-cw-page="skills"]>span:last-child{color:#cbbbdc}
+#classic-wiki-prototype #nx-equip .eq-tabs [data-tab="overview"]::before{content:"📜 ";}
+#classic-wiki-prototype #nx-equip .eq-tabs [data-tab="stats"]::before{content:"📊 ";}
+#classic-wiki-prototype #nx-equip .eq-tabs [data-tab="requirements"]::before{content:"🎓 ";}
+#classic-wiki-prototype #nx-equip .eq-tabs [data-tab="sources"]::before{content:"📍 ";}
+#classic-wiki-prototype #nx-equip .eq-tabs [data-tab="recipes"]::before{content:"⚒️ ";}
+#classic-wiki-prototype #nx-equip .eq-tabs [data-tab="rules"]::before{content:"📋 ";}
+#classic-wiki-prototype #classic-skills-browser .sk-paths button::before{content:"🛤️ ";}
+#classic-wiki-prototype #classic-skills-browser .sk-list strong{color:#c8b9dc}
+#classic-wiki-prototype #classic-skills-browser .sk-list strong::before{content:"✨ ";}
+</style>
+<script>
+(() => {
+  const root = document.getElementById('classic-wiki-prototype');
+  const names = {explore:'Jelajah Kerajaan',items:'Item & Perlengkapan',mobs:'Monster & Drop',recipes:'Resep Kreasi',maps:'Map & Portal',skills:'Skills & Subpath',guide:'Guide Petualang'};
+  const equipment = JSON.parse(root.querySelector('#eq-public-data').textContent);
+  const jobNames = {0:'Semua job',1:'Warrior',2:'Rogue',3:'Mage',4:'Poet'};
+  const typeNames = {3:'Senjata',5:'Tameng',7:'Aksesori'};
+  const escape = value => String(value).replace(/[&<>"']/g,char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+  const routing = window.NexiaWikiRoutes;
+  root.querySelectorAll('.cw-navigation a[data-cw-page]').forEach(link => {
+    link.href = routing.href(link.dataset.cwPage);
+  });
+  let lastRandom = null;
+  function featuredItems() {
+    const keys = ['burgundy_shield','pure_gold_ring','iga_ninja_sword'].filter(key => equipment.equipment[key]);
+    root.querySelector('[data-cw-featured]').innerHTML = keys.map(key => {
+      const item = equipment.equipment[key];
+      const picture = equipment.pictures['i' + item.ItmIcon];
+      const recipe = equipment.recipes.some(row => row.result === key);
+      return `<article class="cw-discovery"><div class="cw-discovery-meta"><span>${escape(typeNames[item.ItmType] || 'Perlengkapan')}</span><span>Lv. ${item.ItmLevel}</span></div><div class="cw-discovery-body"><div class="cw-discovery-art">${picture ? `<img src="${picture}" alt="">` : ''}</div><h3>${escape(item.ItmDescription)}</h3><p>${escape(jobNames[item.ItmPthId] || 'Job khusus')}</p></div><div class="cw-discovery-actions"><button type="button" class="cursor-interaction" data-cw-equip="${key}"><span aria-hidden="true">🔍</span> Lihat stat</button>${recipe ? `<button type="button" class="cursor-interaction" data-cw-recipe="${key}"><span aria-hidden="true">🔨</span> Bahan</button>` : `<button type="button" class="cursor-interaction" data-cw-equip="${key}" data-cw-tab="rules"><span aria-hidden="true">📜</span> Ketentuan</button>`}</div></article>`;
+    }).join('');
+  }
+  function openPage(page,remember=false,detail={}) {
+    if (!names[page]) return;
+    root.dataset.page = page;
+    root.querySelector('[data-cw-section="explore"]').hidden = page !== 'explore';
+    root.querySelector('[data-cw-section="items"]').hidden = page !== 'items';
+    root.querySelector('[data-cw-section="mobs"]').hidden = page !== 'mobs';
+    root.querySelector('[data-cw-section="maps"]').hidden = page !== 'maps';
+    root.querySelector('[data-cw-section="skills"]').hidden = page !== 'skills';
+    root.querySelector('[data-cw-section="guide"]').hidden = page !== 'guide';
+    root.querySelector('[data-cw-section="catalog"]').hidden = page !== 'recipes';
+    root.querySelectorAll('.cw-navigation [data-cw-page]').forEach(button => {
+      if (button.dataset.cwPage === page) {
+        button.setAttribute('aria-current','page');
+      } else {
+        button.removeAttribute('aria-current');
+      }
+    });
+    root.querySelector('[data-cw-label]').textContent = names[page];
+    document.title = 'Nexia Classic Wiki — ' + names[page];
+    if (page === 'maps') {
+      root.querySelector('#classic-map-browser').dispatchEvent(new CustomEvent('classic:map-open'));
+    }
+    if (page === 'recipes') {
+      root.querySelector('#nexia-wiki-preview').dispatchEvent(new CustomEvent('classic:catalog-view',{detail:{view:page,...detail}}));
+    }
+    if (page === 'items' && detail.key) {
+      root.querySelector('#nx-equip').dispatchEvent(new CustomEvent('classic:equip-select',{detail}));
+    }
+    if (remember && window.openai?.setWidgetState) {
+      const previous = window.openai.widgetState || {};
+      window.openai.setWidgetState({
+        modelContent:{...(previous.modelContent || {}),page},
+        privateContent:{...(previous.privateContent || {}),mainPage:page}
+      }).catch(() => {});
+    }
+    if (remember) {
+      routing.write(page, {selection: detail});
+    }
+    if (page === 'guide') {
+      root.querySelector('#classic-guide-browser').dispatchEvent(new CustomEvent('classic:guide-open'));
+    }
+  }
+  root.addEventListener('click',event => {
+    const button = event.target.closest('button,a[data-cw-page]');
+    if (!button || button.disabled) {
+      return;
+    }
+    if (button.tagName === 'A') {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) {
+        return;
+      }
+      event.preventDefault();
+    }
+    if (button.dataset.cwPage) {
+      openPage(button.dataset.cwPage,true);
+    } else if (button.dataset.cwEquip) {
+      openPage('items',true,{key:button.dataset.cwEquip,tab:button.dataset.cwTab || 'stats'});
+    } else if (button.dataset.cwRecipe) {
+      openPage('recipes',true,{selected:button.dataset.cwRecipe});
+    } else if (button.hasAttribute('data-cw-random')) {
+      const pool = equipment.keys.filter(key => key !== lastRandom);
+      const key = pool[Math.floor(Math.random()*pool.length)];
+      lastRandom = key;
+      openPage('items',true,{key,tab:'stats'});
+    }
+  });
+  root.addEventListener('classic:open-page', event => {
+    const detail = event.detail || {};
+    if (names[detail.page]) {
+      openPage(detail.page,true,detail.selection || {});
+    }
+  });
+  featuredItems();
+  const stored = window.openai?.widgetState?.privateContent?.mainPage;
+  const initialPage = root.dataset.page;
+  const requestedPage = routing.read();
+  const fixedPage = ['mobs','maps','skills','recipes','guide'].includes(initialPage);
+  openPage(names[requestedPage] ? requestedPage : (fixedPage ? initialPage : (names[stored] ? stored : initialPage)));
+  if (routing.web) {
+    routing.write(root.dataset.page, {replace:true, preserveQuery:true});
+  }
+  addEventListener('popstate',event => {
+    const page = routing.read();
+    if (names[page]) {
+      openPage(page, false, event.state?.cwSelection || {});
+    }
+  });
+})();
+</script>

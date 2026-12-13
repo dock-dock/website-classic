@@ -1,0 +1,7 @@
+# Preserve the current source snapshot byte for byte on Windows and Linux.
+* -text
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary

@@ -1,0 +1,38 @@
+# Local credentials and database backups
+.env
+.env.*
+!.env.example
+my.cnf
+.my.cnf
+*.pem
+*.key
+*.p12
+*.pfx
+*.sql
+*.sql.gz
+
+# Release payloads and duplicate deployment snapshots
+/UPLOAD_SEKARANG/
+/internal_patch_test/
+/website_core/
+*.exe
+*.dll
+*.apk
+*.nca
+*.rar
+*.zip
+
+# Local tooling, caches, and editor backups
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.bak
+*.bak.*
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
