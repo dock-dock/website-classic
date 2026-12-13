@@ -11,7 +11,7 @@ my.cnf
 *.sql
 *.sql.gz
 
-# Release payloads and duplicate deployment snapshots
+# Local release payloads and deployment copies are not live website source
 /UPLOAD_SEKARANG/
 /internal_patch_test/
 /website_core/

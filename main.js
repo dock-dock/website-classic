@@ -603,7 +603,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
     // DOWNLOAD PC / ANDROID ACTIONS
-    if (headerDownloadBtn && headerDownloadBtn.getAttribute('href') === '#') {
+    if (headerDownloadBtn) {
         headerDownloadBtn.addEventListener('click', (e) => {
             e.preventDefault();
             setActiveNavLink('header-nav-download');

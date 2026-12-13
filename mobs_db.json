@@ -1,0 +1,3542 @@
+{
+    "naga_pelindung": {
+        "look": 132,
+        "color": 2,
+        "name": "Naga Pelindung"
+    },
+    "ugly_monkey": {
+        "look": 126,
+        "color": 0,
+        "name": "Monyet Monk"
+    },
+    "raja_ular_lunar": {
+        "look": 133,
+        "color": 0,
+        "name": "Raja Ular Lunar"
+    },
+    "tikus_tanah_berkerak": {
+        "look": 120,
+        "color": 3,
+        "name": "Tikus Tanah Berkerak"
+    },
+    "naga_penjaga": {
+        "look": 132,
+        "color": 6,
+        "name": "Naga Penjaga"
+    },
+    "tengkorak_oh": {
+        "look": 30,
+        "color": 8,
+        "name": "Tengkorak Oh"
+    },
+    "tengkorak_sam_pembalas": {
+        "look": 31,
+        "color": 14,
+        "name": "Tengkorak Sam Pembalas"
+    },
+    "harimau_api": {
+        "look": 107,
+        "color": 31,
+        "name": "Harimau Api"
+    },
+    "garok_boss": {
+        "look": 134,
+        "color": 20,
+        "name": "Garok"
+    },
+    "tengkorak_pal_pembalas": {
+        "look": 31,
+        "color": 13,
+        "name": "Tengkorak Pal Pembalas"
+    },
+    "lembu_lapar": {
+        "look": 27,
+        "color": 4,
+        "name": "Lembu Lapar"
+    },
+    "gorila_goa": {
+        "look": 127,
+        "color": 8,
+        "name": "Gorila Goa"
+    },
+    "raja_harimau": {
+        "look": 130,
+        "color": 22,
+        "name": "Raja Harimau"
+    },
+    "siluman_rubah": {
+        "look": 34,
+        "color": 11,
+        "name": "Siluman Rubah"
+    },
+    "gagak": {
+        "look": 92,
+        "color": 0,
+        "name": "Gagak"
+    },
+    "harimau_darah": {
+        "look": 29,
+        "color": 25,
+        "name": "Harimau Darah"
+    },
+    "naga_laut": {
+        "look": 186,
+        "color": 8,
+        "name": "Naga Laut"
+    },
+    "tengkorak_pengawal": {
+        "look": 30,
+        "color": 2,
+        "name": "Tengkorak Pengawal"
+    },
+    "penyihir": {
+        "look": 109,
+        "color": 31,
+        "name": "Penyihir"
+    },
+    "siluman_es_mob": {
+        "look": 158,
+        "color": 19,
+        "name": "Siluman Es"
+    },
+    "kuda_sakti": {
+        "look": 134,
+        "color": 1,
+        "name": "Kuda Sakti"
+    },
+    "iblis_nagnang_barat": {
+        "look": 314,
+        "color": 5,
+        "name": "Iblis Barat Nagnang"
+    },
+    "ular_panjang_beracun": {
+        "look": 33,
+        "color": 25,
+        "name": "Ular Panjang Beracun"
+    },
+    "bee_chung": {
+        "look": 243,
+        "color": 0,
+        "name": "Bee Chung"
+    },
+    "shio_anjing_lunar": {
+        "look": 138,
+        "color": 0,
+        "name": "Shio Anjing"
+    },
+    "tupai_dewa": {
+        "look": 25,
+        "color": 24,
+        "name": "tupai_dewa"
+    },
+    "lembu_mengamuk": {
+        "look": 27,
+        "color": 9,
+        "name": "Lembu Mengamuk"
+    },
+    "tikus_gila": {
+        "look": 91,
+        "color": 0,
+        "name": "Tikus Gila"
+    },
+    "gilim": {
+        "look": 322,
+        "color": 0,
+        "name": "Gilim"
+    },
+    "perampok_hitam": {
+        "look": 100,
+        "color": 0,
+        "name": "Perampok Hitam"
+    },
+    "rubah_matahari": {
+        "look": 22,
+        "color": 30,
+        "name": "Rubah Matahari"
+    },
+    "naga_kutukan": {
+        "look": 108,
+        "color": 2,
+        "name": "Naga Kutukan"
+    },
+    "togaengi": {
+        "look": 441,
+        "color": 0,
+        "name": "Togaengi"
+    },
+    "deer_pole": {
+        "look": 190,
+        "color": 29,
+        "name": "Rusa Kutub"
+    },
+    "ular_pembalas": {
+        "look": 133,
+        "color": 9,
+        "name": "Ular Pembalas"
+    },
+    "anjing_campuran_pembunuh": {
+        "look": 93,
+        "color": 19,
+        "name": "Anjing Campuran Pembunuh"
+    },
+    "raja_domba": {
+        "look": 135,
+        "color": 10,
+        "name": "Raja Domba"
+    },
+    "forsaken_lancer": {
+        "look": 1006,
+        "color": 0,
+        "name": "\\tForsaken Lancer"
+    },
+    "monyet_hutan": {
+        "look": 126,
+        "color": 3,
+        "name": "Monyet Hutan"
+    },
+    "anjing_pembela": {
+        "look": 138,
+        "color": 2,
+        "name": "Anjing Pembela"
+    },
+    "tikus_lumut": {
+        "look": 199,
+        "color": 14,
+        "name": "Tikus Lumut"
+    },
+    "iga_ninja_byung": {
+        "look": 270,
+        "color": 0,
+        "name": "Iga Ninja Byung"
+    },
+    "tikus_peramal": {
+        "look": 128,
+        "color": 4,
+        "name": "Tikus Peramal"
+    },
+    "hantu_ungu": {
+        "look": 167,
+        "color": 7,
+        "name": "Hantu Ungu"
+    },
+    "ular_cokelat": {
+        "look": 33,
+        "color": 44,
+        "name": "Ular Cokelat"
+    },
+    "raja_ular": {
+        "look": 133,
+        "color": 10,
+        "name": "Raja Ular"
+    },
+    "harimau_gila": {
+        "look": 107,
+        "color": 42,
+        "name": "Harimau Gila"
+    },
+    "lipan_buta": {
+        "look": 32,
+        "color": 0,
+        "name": "Lipan Buta"
+    },
+    "jenderal_haema": {
+        "look": 421,
+        "color": 0,
+        "name": "Jenderal Haema"
+    },
+    "giant_unclean": {
+        "look": 185,
+        "color": 9,
+        "name": "Raksasa Kotor"
+    },
+    "ular_pelindung": {
+        "look": 133,
+        "color": 2,
+        "name": "Ular Pelindung"
+    },
+    "tikus_bumi": {
+        "look": 91,
+        "color": 10,
+        "name": "Tikus Bumi"
+    },
+    "jenderal_guiga": {
+        "look": 83,
+        "color": 0,
+        "name": "Jenderal Guiga"
+    },
+    "li_sute": {
+        "look": 257,
+        "color": 0,
+        "name": "Li Sute"
+    },
+    "harimau_penjaga": {
+        "look": 130,
+        "color": 6,
+        "name": "Harimau Penjaga"
+    },
+    "anjing_penjaga": {
+        "look": 138,
+        "color": 31,
+        "name": "Anjing Penjaga"
+    },
+    "kelinci_gila_banget": {
+        "look": 21,
+        "color": 16,
+        "name": "Kelinci Gila Banget"
+    },
+    "kelinci_roh": {
+        "look": 131,
+        "color": 1,
+        "name": "Kelinci Roh"
+    },
+    "tikus_sakit": {
+        "look": 91,
+        "color": 11,
+        "name": "Tikus Sakit"
+    },
+    "kelinci": {
+        "look": 21,
+        "color": 11,
+        "name": "Kelinci"
+    },
+    "tikus_penyihir": {
+        "look": 128,
+        "color": 1,
+        "name": "Tikus Penyihir"
+    },
+    "monyet_lincah_gila": {
+        "look": 126,
+        "color": 14,
+        "name": "Monyet Lincah Gila"
+    },
+    "snowman": {
+        "look": 116,
+        "color": 29,
+        "name": "Manusia Salju"
+    },
+    "babi_berani": {
+        "look": 122,
+        "color": 5,
+        "name": "Babi Berani"
+    },
+    "kuda_badai": {
+        "look": 17,
+        "color": 15,
+        "name": "Kuda Badai"
+    },
+    "gadra_boss": {
+        "look": 129,
+        "color": 15,
+        "name": "Gadra"
+    },
+    "kelelawar_merah": {
+        "look": 105,
+        "color": 31,
+        "name": "Kelelawar Merah"
+    },
+    "babi_keras": {
+        "look": 19,
+        "color": 2,
+        "name": "Babi Keras"
+    },
+    "banteng_besar": {
+        "look": 27,
+        "color": 3,
+        "name": "Banteng Besar"
+    },
+    "domba_api": {
+        "look": 173,
+        "color": 31,
+        "name": "Domba Api"
+    },
+    "ancient_corpse_il": {
+        "look": 30,
+        "color": 24,
+        "name": "Ancient Corpse Il"
+    },
+    "robot_snow": {
+        "look": 116,
+        "color": 21,
+        "name": "Robot Salju"
+    },
+    "raja_naga_mistik": {
+        "look": 132,
+        "color": 22,
+        "name": "Raja Naga"
+    },
+    "tikus_penjaga": {
+        "look": 128,
+        "color": 6,
+        "name": "Tikus Penjaga"
+    },
+    "tupai_defensif": {
+        "look": 25,
+        "color": 0,
+        "name": "Tupai Bertahan"
+    },
+    "general_jungwel": {
+        "look": 231,
+        "color": 0,
+        "name": "General Jungwel"
+    },
+    "kelinci_merah": {
+        "look": 21,
+        "color": 31,
+        "name": "Kelinci Merah"
+    },
+    "monyet_tajir": {
+        "look": 126,
+        "color": 4,
+        "name": "Monyet Tajir"
+    },
+    "belalang_darah": {
+        "look": 98,
+        "color": 31,
+        "name": "Belalang Darah"
+    },
+    "hantu_merah_muda": {
+        "look": 167,
+        "color": 6,
+        "name": "Hantu Merah Muda"
+    },
+    "lobster_batu": {
+        "look": 168,
+        "color": 9,
+        "name": "Lobster Batu"
+    },
+    "ayam_jago_pengawal": {
+        "look": 137,
+        "color": 10,
+        "name": "Ayam Jago Pengawal"
+    },
+    "harimau_hitam_tua": {
+        "look": 29,
+        "color": 10,
+        "name": "Harimau Hitam Tua"
+    },
+    "monyet_cepat": {
+        "look": 126,
+        "color": 3,
+        "name": "Monyet Cepat"
+    },
+    "anjing_roh": {
+        "look": 138,
+        "color": 4,
+        "name": "Anjing Roh"
+    },
+    "siluman_bumi": {
+        "look": 279,
+        "color": 0,
+        "name": "Siluman Bumi"
+    },
+    "karstaag": {
+        "look": 161,
+        "color": 2,
+        "name": "Karstaag"
+    },
+    "kelinci_rambut_halus": {
+        "look": 21,
+        "color": 24,
+        "name": "Kelinci Rambut Halus"
+    },
+    "kelinci_api": {
+        "look": 21,
+        "color": 31,
+        "name": "Kelinci Api"
+    },
+    "anjing_pembunuh_kejam": {
+        "look": 95,
+        "color": 4,
+        "name": "Anjing Pembunuh Kejam"
+    },
+    "goblin_api": {
+        "look": 96,
+        "color": 0,
+        "name": "Raksasa Api"
+    },
+    "dark_deer": {
+        "look": 190,
+        "color": 10,
+        "name": "Rusak Gelap"
+    },
+    "kelinci_pelindung": {
+        "look": 131,
+        "color": 17,
+        "name": "Kelinci Pelindung"
+    },
+    "perampok_gunung_pembunuh": {
+        "look": 141,
+        "color": 8,
+        "name": "Perampok Gunung Pembunuh"
+    },
+    "kelinci_cokelat": {
+        "look": 21,
+        "color": 4,
+        "name": "Kelinci Cokelat"
+    },
+    "tengkorak_il_pembalas": {
+        "look": 31,
+        "color": 7,
+        "name": "Tengkorak Il Pembalas"
+    },
+    "hipokampus_ekor": {
+        "look": 420,
+        "color": 2,
+        "name": "Hipokampus Ekor"
+    },
+    "rubah_hitam_tua": {
+        "look": 22,
+        "color": 23,
+        "name": "Rubah Hitam Tua"
+    },
+    "monyet_gesit": {
+        "look": 126,
+        "color": 2,
+        "name": "Monyet Gesit"
+    },
+    "monyet_hutan_liar": {
+        "look": 126,
+        "color": 4,
+        "name": "Monyet Hutan Liar"
+    },
+    "southern_giant": {
+        "look": 185,
+        "color": 0,
+        "name": "Raksasa Selatan"
+    },
+    "kelinci_penyihir": {
+        "look": 131,
+        "color": 18,
+        "name": "Kelinci Penyihir"
+    },
+    "ular_lumpur": {
+        "look": 184,
+        "color": 4,
+        "name": "Ular Lumpur"
+    },
+    "anjing_kutub": {
+        "look": 138,
+        "color": 2,
+        "name": "Anjing Kutub"
+    },
+    "satan_snow": {
+        "look": 119,
+        "color": 25,
+        "name": "Setan Salju"
+    },
+    "tikus_pemarah": {
+        "look": 90,
+        "color": 31,
+        "name": "Tikus Pemarah"
+    },
+    "jiwa_api": {
+        "look": 0,
+        "color": 0,
+        "name": "Jiwa Api"
+    },
+    "kambing_hitam": {
+        "look": 94,
+        "color": 0,
+        "name": "Kambing Hitam"
+    },
+    "munbi": {
+        "look": 227,
+        "color": 0,
+        "name": "Munbi"
+    },
+    "kepiting_kematian": {
+        "look": 398,
+        "color": 1,
+        "name": "Kepiting Kematian"
+    },
+    "sapu_hidup": {
+        "look": 111,
+        "color": 0,
+        "name": "Sapu Hidup"
+    },
+    "zoan_classic": {
+        "look": 1528,
+        "color": 0,
+        "name": "Kesatria Kegelapan"
+    },
+    "roh_bumi": {
+        "look": 279,
+        "color": 0,
+        "name": "Roh Bumi"
+    },
+    "kuda_lumut": {
+        "look": 17,
+        "color": 14,
+        "name": "Kuda Lumut"
+    },
+    "raja_lembu_lunar": {
+        "look": 129,
+        "color": 0,
+        "name": "Raja Lembu Lunar"
+    },
+    "ular_bumi": {
+        "look": 184,
+        "color": 8,
+        "name": "Ular Bumi"
+    },
+    "ayam_jago_kutub": {
+        "look": 137,
+        "color": 11,
+        "name": "Ayam Jago Kutub"
+    },
+    "batu_tambang_keras": {
+        "look": 846,
+        "color": 0,
+        "name": "Batu Tambang Keras"
+    },
+    "naga_petarung": {
+        "look": 1507,
+        "color": 0,
+        "name": "Naga Petarung"
+    },
+    "ular_bunga": {
+        "look": 26,
+        "color": 25,
+        "name": "Ular Bunga"
+    },
+    "harimau_emas": {
+        "look": 107,
+        "color": 30,
+        "name": "Harimau Emas"
+    },
+    "elemen_api": {
+        "look": 112,
+        "color": 0,
+        "name": "Elemen Api"
+    },
+    "harimau_besi": {
+        "look": 107,
+        "color": 9,
+        "name": "Harimau Besi"
+    },
+    "londo_jahat": {
+        "look": 670,
+        "color": 0,
+        "name": "Warui"
+    },
+    "raja_anjing_lunar": {
+        "look": 138,
+        "color": 0,
+        "name": "Raja Anjing Lunar"
+    },
+    "giung": {
+        "look": 225,
+        "color": 0,
+        "name": "Giung"
+    },
+    "swamp_giant": {
+        "look": 185,
+        "color": 31,
+        "name": "Raksasa Rawa"
+    },
+    "tengkorak_chil_pembalas": {
+        "look": 31,
+        "color": 1,
+        "name": "Tengkorak Chil Pembalas"
+    },
+    "beruang_besar": {
+        "look": 24,
+        "color": 6,
+        "name": "Beruang Besar"
+    },
+    "ashborne": {
+        "look": 1054,
+        "color": 0,
+        "name": "Ashborne"
+    },
+    "londo_ireng": {
+        "look": 671,
+        "color": 8,
+        "name": "Londo Ireng"
+    },
+    "rakta_boss": {
+        "look": 130,
+        "color": 15,
+        "name": "Rakta"
+    },
+    "ayam_kecil_hitam": {
+        "look": 124,
+        "color": 10,
+        "name": "Ayam Kecil Hitam"
+    },
+    "harimau_peramal": {
+        "look": 130,
+        "color": 4,
+        "name": "Harimau Peramal"
+    },
+    "batu_api": {
+        "look": 816,
+        "color": 28,
+        "name": "Batu Api"
+    },
+    "jagra_boss": {
+        "look": 130,
+        "color": 20,
+        "name": "Jagra"
+    },
+    "raja_babi": {
+        "look": 139,
+        "color": 10,
+        "name": "Raja Babi"
+    },
+    "iga_ninja_hwa": {
+        "look": 276,
+        "color": 0,
+        "name": "Iga Ninja Hwa"
+    },
+    "shio_kelinci_lunar": {
+        "look": 131,
+        "color": 0,
+        "name": "Shio Kelinci"
+    },
+    "tupai_kekuasaan": {
+        "look": 25,
+        "color": 22,
+        "name": "Tupai Kekuasaan"
+    },
+    "tengkorak_uk_pembalas": {
+        "look": 31,
+        "color": 4,
+        "name": "Tengkorak Uk Pembalas"
+    },
+    "jenderal_gejang": {
+        "look": 400,
+        "color": 0,
+        "name": "Jenderal GeJang"
+    },
+    "amryung": {
+        "look": 239,
+        "color": 0,
+        "name": "Amryung"
+    },
+    "peti_harta_wb1": {
+        "look": 809,
+        "color": 11,
+        "name": "Peti Harta Naga Kuno"
+    },
+    "anjing_campuran_berbusa": {
+        "look": 95,
+        "color": 3,
+        "name": "Anjing Campuran Berbusa"
+    },
+    "rusa_tanduk": {
+        "look": 89,
+        "color": 3,
+        "name": "Rusa Tanduk"
+    },
+    "kambing_jantan": {
+        "look": 94,
+        "color": 0,
+        "name": "Kambing Jantan"
+    },
+    "rubah_es": {
+        "look": 22,
+        "color": 11,
+        "name": "Rubah Es"
+    },
+    "gorila_tua": {
+        "look": 127,
+        "color": 4,
+        "name": "Gorila Tua"
+    },
+    "hantu_coklat": {
+        "look": 167,
+        "color": 21,
+        "name": "Hantu Coklat"
+    },
+    "raja_anjing": {
+        "look": 138,
+        "color": 10,
+        "name": "Raja Anjing"
+    },
+    "babi_pembela": {
+        "look": 139,
+        "color": 8,
+        "name": "Babi Pembela"
+    },
+    "anak_ayam_cahaya": {
+        "look": 121,
+        "color": 25,
+        "name": "Anak Ayam Cahaya"
+    },
+    "anjing_totol": {
+        "look": 93,
+        "color": 3,
+        "name": "Anjing Totol"
+    },
+    "ular_lahar": {
+        "look": 184,
+        "color": 31,
+        "name": "Ular Lahar"
+    },
+    "putri_duyung_kucing": {
+        "look": 416,
+        "color": 0,
+        "name": "Putri Duyung Kucing"
+    },
+    "spirit_banteng_guard2": {
+        "look": 129,
+        "color": 8,
+        "name": "Banteng Mual"
+    },
+    "goblin": {
+        "look": 99,
+        "color": 0,
+        "name": "Raksasa"
+    },
+    "rattusk_boss": {
+        "look": 128,
+        "color": 20,
+        "name": "Rattusk"
+    },
+    "raja_kuda": {
+        "look": 134,
+        "color": 10,
+        "name": "Raja Kuda"
+    },
+    "tengkorak": {
+        "look": 30,
+        "color": 2,
+        "name": "Tengkorak"
+    },
+    "domba_roh": {
+        "look": 135,
+        "color": 3,
+        "name": "Domba Roh"
+    },
+    "tengkorak_ji": {
+        "look": 30,
+        "color": 18,
+        "name": "Tengkorak Ji"
+    },
+    "tupai_cepat": {
+        "look": 25,
+        "color": 28,
+        "name": "Tupai Cepat"
+    },
+    "medusa_boss": {
+        "look": 133,
+        "color": 15,
+        "name": "Medusa"
+    },
+    "ayam_kunyit": {
+        "look": 121,
+        "color": 2,
+        "name": "Ayam Kuning"
+    },
+    "dokhwa": {
+        "look": 235,
+        "color": 0,
+        "name": "Dokhwa"
+    },
+    "emper_boe": {
+        "look": 1199,
+        "color": 0,
+        "name": "Emper Crown"
+    },
+    "roh_air": {
+        "look": 324,
+        "color": 0,
+        "name": "Roh Air"
+    },
+    "buto_ijo": {
+        "look": 269,
+        "color": 0,
+        "name": "Buto Ijo"
+    },
+    "ayam_jantan_agung": {
+        "look": 196,
+        "color": 24,
+        "name": "Ayam Jantan Agung"
+    },
+    "anjing_pembalas": {
+        "look": 138,
+        "color": 20,
+        "name": "Anjing Pembalas"
+    },
+    "crystal_vyrenessa": {
+        "look": 816,
+        "color": 14,
+        "name": "Crystal Vyrenessa"
+    },
+    "banteng_lapar": {
+        "look": 27,
+        "color": 4,
+        "name": "Banteng Lapar"
+    },
+    "no_ilang": {
+        "look": 233,
+        "color": 0,
+        "name": "No Ilang"
+    },
+    "ankra_boss": {
+        "look": 138,
+        "color": 0,
+        "name": "Ankra"
+    },
+    "babi_hutan_gemuk": {
+        "look": 153,
+        "color": 21,
+        "name": "Babi Hutan Gemuk"
+    },
+    "kelelawar_es": {
+        "look": 105,
+        "color": 11,
+        "name": "Kelelawar Es"
+    },
+    "kuda_penjaga": {
+        "look": 134,
+        "color": 6,
+        "name": "Kuda Penjaga"
+    },
+    "hantu_penjaga_pintu": {
+        "look": 167,
+        "color": 31,
+        "name": "Hantu Penjaga Pintu"
+    },
+    "ular_peramal": {
+        "look": 133,
+        "color": 4,
+        "name": "Ular Peramal"
+    },
+    "jenderal_bokeo": {
+        "look": 409,
+        "color": 0,
+        "name": "Jenderal Bokeo"
+    },
+    "zombie_tua": {
+        "look": 113,
+        "color": 11,
+        "name": "Zombie Tua"
+    },
+    "naga_emas": {
+        "look": 108,
+        "color": 22,
+        "name": "Naga Emas"
+    },
+    "kuda_peramal": {
+        "look": 134,
+        "color": 4,
+        "name": "Kuda Peramal"
+    },
+    "zek_boss": {
+        "look": 137,
+        "color": 9,
+        "name": "Zek"
+    },
+    "iblis_nagnang_utara": {
+        "look": 314,
+        "color": 2,
+        "name": "Iblis Utara Nagnang"
+    },
+    "babi_hutan_liar": {
+        "look": 152,
+        "color": 44,
+        "name": "Babi hutan Liar"
+    },
+    "todra_boss": {
+        "look": 129,
+        "color": 0,
+        "name": "Todra"
+    },
+    "chuno": {
+        "look": 234,
+        "color": 0,
+        "name": "Chuno"
+    },
+    "kelinci_sakti": {
+        "look": 131,
+        "color": 2,
+        "name": "Kelinci Sakti"
+    },
+    "tikus_tanah": {
+        "look": 199,
+        "color": 5,
+        "name": "Tikus Tanah"
+    },
+    "peti_harta": {
+        "look": 809,
+        "color": 42,
+        "name": "Peti Harta"
+    },
+    "kelinci_es": {
+        "look": 21,
+        "color": 11,
+        "name": "Kelinci Es"
+    },
+    "tikus_cahaya": {
+        "look": 90,
+        "color": 24,
+        "name": "Tikus Cahaya"
+    },
+    "dreadguard": {
+        "look": 1005,
+        "color": 0,
+        "name": "\\tDreadguard"
+    },
+    "tengkorak_kecil": {
+        "look": 30,
+        "color": 2,
+        "name": "Tengkorak Kecil"
+    },
+    "ular_api": {
+        "look": 33,
+        "color": 31,
+        "name": "Ular Api"
+    },
+    "kuda_api": {
+        "look": 17,
+        "color": 31,
+        "name": "Kuda Api"
+    },
+    "tupai_naga": {
+        "look": 25,
+        "color": 38,
+        "name": "Tupai Naga"
+    },
+    "monyet_perusak_lincah": {
+        "look": 136,
+        "color": 8,
+        "name": "Monyet Perusak Lincah"
+    },
+    "kelelawar_biru": {
+        "look": 105,
+        "color": 2,
+        "name": "Kelelawar Biru"
+    },
+    "spirit_banteng": {
+        "look": 129,
+        "color": 16,
+        "name": "Banteng Liar"
+    },
+    "egogo_hijau": {
+        "look": 115,
+        "color": 1,
+        "name": "Egogo Hijau"
+    },
+    "goblin_mutiara": {
+        "look": 99,
+        "color": 31,
+        "name": "Raksasa Mutiara"
+    },
+    "taesan": {
+        "look": 226,
+        "color": 0,
+        "name": "Taesan"
+    },
+    "anak_ayam_hitam": {
+        "look": 121,
+        "color": 28,
+        "name": "Anak Ayam Hitam"
+    },
+    "mud_giant": {
+        "look": 185,
+        "color": 9,
+        "name": "Raksasa Lumpur"
+    },
+    "belalang_raksasa": {
+        "look": 98,
+        "color": 8,
+        "name": "Belalang Raksasa"
+    },
+    "darkness_ghost_guard": {
+        "look": 981,
+        "color": 0,
+        "name": "Pengawal Hantu Kegelapan"
+    },
+    "banteng_merah": {
+        "look": 27,
+        "color": 31,
+        "name": "Banteng Merah"
+    },
+    "predator_belalang": {
+        "look": 98,
+        "color": 31,
+        "name": "Belalang Predator"
+    },
+    "tengkorak_ju": {
+        "look": 30,
+        "color": 31,
+        "name": "Tengkorak Ju"
+    },
+    "babi_kotor": {
+        "look": 20,
+        "color": 3,
+        "name": "Babi Kotor"
+    },
+    "banteng_penyihir": {
+        "look": 129,
+        "color": 0,
+        "name": "Banteng Penyihir"
+    },
+    "gurita_besar": {
+        "look": 404,
+        "color": 0,
+        "name": "Gurita Besar"
+    },
+    "penjajah_jepang": {
+        "look": 669,
+        "color": 0,
+        "name": "Shinryakusha"
+    },
+    "kuda_petarung": {
+        "look": 17,
+        "color": 8,
+        "name": "Kuda Petarung"
+    },
+    "wanga": {
+        "look": 241,
+        "color": 0,
+        "name": "Wanga"
+    },
+    "belalang_es": {
+        "look": 98,
+        "color": 18,
+        "name": "Belalang Es"
+    },
+    "harimau_hebat": {
+        "look": 107,
+        "color": 3,
+        "name": "Harimau Hebat"
+    },
+    "harimau_cokelat": {
+        "look": 29,
+        "color": 3,
+        "name": "Harimau Cokelat"
+    },
+    "ratu_rimba": {
+        "look": 1048,
+        "color": 0,
+        "name": "Ratu Rimba"
+    },
+    "naga_peramal": {
+        "look": 132,
+        "color": 4,
+        "name": "Naga Peramal"
+    },
+    "babi_liar_pemarah": {
+        "look": 153,
+        "color": 8,
+        "name": "Babi Liar Pemarah"
+    },
+    "lobster": {
+        "look": 168,
+        "color": 2,
+        "name": "Lobster"
+    },
+    "kuda_pembela": {
+        "look": 134,
+        "color": 8,
+        "name": "Kuda Pembela"
+    },
+    "tengkorak_sal_pembalas": {
+        "look": 31,
+        "color": 12,
+        "name": "Tengkorak Sal Pembalas"
+    },
+    "snow_rabbit": {
+        "look": 125,
+        "color": 29,
+        "name": "Kelinci Salju"
+    },
+    "weak_snow_devil": {
+        "look": 116,
+        "color": 4,
+        "name": "Iblis Salju Lemah"
+    },
+    "harimau_besar": {
+        "look": 29,
+        "color": 6,
+        "name": "Harimau Besar"
+    },
+    "naga_pemarah": {
+        "look": 108,
+        "color": 23,
+        "name": "Naga Pemarah"
+    },
+    "laba_laba": {
+        "look": 97,
+        "color": 0,
+        "name": "Laba-Laba"
+    },
+    "tengkorak_ee": {
+        "look": 30,
+        "color": 2,
+        "name": "Tengkorak Ee"
+    },
+    "summon_fox": {
+        "look": 22,
+        "color": 10,
+        "name": "Summon Fox"
+    },
+    "domba_penjaga": {
+        "look": 135,
+        "color": 6,
+        "name": "Domba Penjaga"
+    },
+    "baebo": {
+        "look": 229,
+        "color": 0,
+        "name": "Baebo"
+    },
+    "zoan_anjing": {
+        "look": 138,
+        "color": 0,
+        "name": "Anjing Mistik"
+    },
+    "banteng_lumpur": {
+        "look": 27,
+        "color": 5,
+        "name": "Banteng Lumpur"
+    },
+    "roh_kelinci": {
+        "look": 131,
+        "color": 25,
+        "name": "Roh Kelinci"
+    },
+    "gorila_intan": {
+        "look": 127,
+        "color": 19,
+        "name": "Gorila Intan"
+    },
+    "benteng_hijau": {
+        "look": 152,
+        "color": 0,
+        "name": "Benteng Hijau"
+    },
+    "ular_cahaya": {
+        "look": 184,
+        "color": 25,
+        "name": "Ular Cahaya"
+    },
+    "harimau_penyihir": {
+        "look": 130,
+        "color": 1,
+        "name": "Harimau Penyihir"
+    },
+    "anak_babi_gemuk": {
+        "look": 20,
+        "color": 3,
+        "name": "Anak Babi Gemuk"
+    },
+    "iga_ninja_ma": {
+        "look": 277,
+        "color": 0,
+        "name": "Iga Ninja Ma"
+    },
+    "spirit_banteng_guard4": {
+        "look": 129,
+        "color": 6,
+        "name": "Banteng Melet"
+    },
+    "domba_kotor": {
+        "look": 173,
+        "color": 5,
+        "name": "Domba Kotor"
+    },
+    "tengkorak_pal": {
+        "look": 31,
+        "color": 13,
+        "name": "Tengkorak Pal"
+    },
+    "hantu_sipil": {
+        "look": 167,
+        "color": 11,
+        "name": "Hantu Sipil"
+    },
+    "kera_roh": {
+        "look": 136,
+        "color": 4,
+        "name": "Kera Roh"
+    },
+    "grim_executor": {
+        "look": 932,
+        "color": 0,
+        "name": "\\tGrim Executioner"
+    },
+    "beruang": {
+        "look": 24,
+        "color": 5,
+        "name": "Beruang"
+    },
+    "sadistic_giant": {
+        "look": 185,
+        "color": 5,
+        "name": "Raksasa Sadis"
+    },
+    "log_giant": {
+        "look": 185,
+        "color": 30,
+        "name": "Raksasa Kayu"
+    },
+    "naga_pembalas": {
+        "look": 132,
+        "color": 9,
+        "name": "Naga Pembalas"
+    },
+    "tupai_terkuat": {
+        "look": 25,
+        "color": 46,
+        "name": "Tupai Terkuat"
+    },
+    "jenderal_sangeo": {
+        "look": 412,
+        "color": 0,
+        "name": "Jenderal Sangeo"
+    },
+    "monkra_boss": {
+        "look": 136,
+        "color": 20,
+        "name": "Monkra"
+    },
+    "hiu_ekor_satu": {
+        "look": 411,
+        "color": 0,
+        "name": "Hiu Ekor Satu"
+    },
+    "babi_lendir": {
+        "look": 20,
+        "color": 16,
+        "name": "Babi Lendir"
+    },
+    "zoan_ayam": {
+        "look": 137,
+        "color": 0,
+        "name": "Ayam Mistik"
+    },
+    "kalajengking_besar": {
+        "look": 171,
+        "color": 10,
+        "name": "Kalajengking Besar"
+    },
+    "senohistori": {
+        "look": 398,
+        "color": 0,
+        "name": "Senohistori"
+    },
+    "pohon_kuno": {
+        "look": 760,
+        "color": 30,
+        "name": "Pohon Kuno"
+    },
+    "rubah_darah": {
+        "look": 22,
+        "color": 31,
+        "name": "Rubah Darah"
+    },
+    "tengkorak_penjahat": {
+        "look": 30,
+        "color": 2,
+        "name": "Tengkorak Penjahat"
+    },
+    "raja_perampok_gunung": {
+        "look": 155,
+        "color": 7,
+        "name": "Raja Perampok Gunung"
+    },
+    "training_dummy2": {
+        "look": 0,
+        "color": 0,
+        "name": "Dummy"
+    },
+    "babi_tua_cahaya": {
+        "look": 122,
+        "color": 25,
+        "name": "Babi Tua Cahaya"
+    },
+    "kelinci_jantan_kutub": {
+        "look": 131,
+        "color": 3,
+        "name": "Kelinci Jantan Kutub"
+    },
+    "domba_penyihir": {
+        "look": 135,
+        "color": 1,
+        "name": "Domba Penyihir"
+    },
+    "ayam_hitam_cemani": {
+        "look": 124,
+        "color": 3,
+        "name": "Ayam Hitam Cemani"
+    },
+    "purple_deer": {
+        "look": 190,
+        "color": 7,
+        "name": "Rusa Ungu"
+    },
+    "lobster_hijau": {
+        "look": 168,
+        "color": 1,
+        "name": "Lobster Hijau"
+    },
+    "sin_mong": {
+        "look": 238,
+        "color": 0,
+        "name": "Sin Mong"
+    },
+    "kelinci_naga": {
+        "look": 21,
+        "color": 29,
+        "name": "Kelinci Naga"
+    },
+    "forsaken_cavalier": {
+        "look": 1007,
+        "color": 0,
+        "name": "\\tForsaken Cavalier"
+    },
+    "event_halloween_penduduk": {
+        "look": 0,
+        "color": 0,
+        "name": "Penduduk"
+    },
+    "naga_surgawi1": {
+        "look": 186,
+        "color": 2,
+        "name": "Ignaroth"
+    },
+    "panda": {
+        "look": 24,
+        "color": 10,
+        "name": "Panda"
+    },
+    "kalajengking_putih": {
+        "look": 171,
+        "color": 11,
+        "name": "Kalajengking Putih"
+    },
+    "naga_langit": {
+        "look": 186,
+        "color": 11,
+        "name": "Naga Langit"
+    },
+    "ayam_pembela": {
+        "look": 137,
+        "color": 1,
+        "name": "Ayam Pembela"
+    },
+    "tupai": {
+        "look": 25,
+        "color": 3,
+        "name": "Tupai"
+    },
+    "world_boss_1": {
+        "look": 1578,
+        "color": 13,
+        "name": "Naga Kuno"
+    },
+    "prajurit_tengkorak_tua": {
+        "look": 30,
+        "color": 2,
+        "name": "Prajurit Tengkorak Tua"
+    },
+    "tengkorak_penyihir": {
+        "look": 30,
+        "color": 10,
+        "name": "Tengkorak Penyihir"
+    },
+    "tengkorak_chil": {
+        "look": 30,
+        "color": 1,
+        "name": "Tengkorak Chil"
+    },
+    "ahli_nujum": {
+        "look": 30,
+        "color": 2,
+        "name": "Ahli Nujum"
+    },
+    "daenamu": {
+        "look": 253,
+        "color": 0,
+        "name": "Daenamu"
+    },
+    "tikus_pelindung": {
+        "look": 128,
+        "color": 2,
+        "name": "Tikus Pelindung"
+    },
+    "jiwa_sihir": {
+        "look": 0,
+        "color": 0,
+        "name": "Jiwa Sihir"
+    },
+    "ular_pembela": {
+        "look": 133,
+        "color": 8,
+        "name": "Ular Pembela"
+    },
+    "shio_tikus_lunar": {
+        "look": 128,
+        "color": 0,
+        "name": "Shio Tikus"
+    },
+    "batu_air": {
+        "look": 816,
+        "color": 12,
+        "name": "Batu Air"
+    },
+    "kuda_kayu": {
+        "look": 17,
+        "color": 5,
+        "name": "Kuda Kayu"
+    },
+    "anak_ayam_liar": {
+        "look": 121,
+        "color": 11,
+        "name": "Anak Ayam Liar"
+    },
+    "monyet_perusak": {
+        "look": 136,
+        "color": 26,
+        "name": "Monyet Perusak"
+    },
+    "canrok_boss": {
+        "look": 138,
+        "color": 11,
+        "name": "Canrok"
+    },
+    "mukryong": {
+        "look": 132,
+        "color": 20,
+        "name": "Mukryong"
+    },
+    "banteng_peramal": {
+        "look": 129,
+        "color": 0,
+        "name": "Banteng Peramal"
+    },
+    "ayam_tempur_liar": {
+        "look": 196,
+        "color": 24,
+        "name": "Ayam Tempur Liar"
+    },
+    "babi_tua": {
+        "look": 19,
+        "color": 29,
+        "name": "Babi Tua"
+    },
+    "domba_peramal": {
+        "look": 135,
+        "color": 4,
+        "name": "Domba Peramal"
+    },
+    "ular_putih": {
+        "look": 26,
+        "color": 11,
+        "name": "Ular Putih"
+    },
+    "world_boss_1578_echo": {
+        "look": 1857,
+        "color": 0,
+        "name": "Naga Penjaga"
+    },
+    "babi_hutan": {
+        "look": 153,
+        "color": 11,
+        "name": "Babi Hutan Galak"
+    },
+    "naga_amarah": {
+        "look": 186,
+        "color": 28,
+        "name": "Naga Amarah"
+    },
+    "satan_helper": {
+        "look": 119,
+        "color": 13,
+        "name": "Pembantu Setan"
+    },
+    "tupai_pemukul": {
+        "look": 25,
+        "color": 2,
+        "name": "Tupai Pemukul"
+    },
+    "tharuk": {
+        "look": 1047,
+        "color": 0,
+        "name": "Tharuk"
+    },
+    "serigala_putih": {
+        "look": 23,
+        "color": 11,
+        "name": "Serigala Putih"
+    },
+    "ratu_sundari_guard": {
+        "look": 1053,
+        "color": 18,
+        "name": "Ratu Sundari Guard"
+    },
+    "kalajengking_raksasa": {
+        "look": 171,
+        "color": 3,
+        "name": "Kalajengking Raksasa"
+    },
+    "shio_domba_lunar": {
+        "look": 135,
+        "color": 0,
+        "name": "Shio Domba"
+    },
+    "ular_roh_mistik": {
+        "look": 133,
+        "color": 4,
+        "name": "Ular Roh Mistik"
+    },
+    "prajurit_terkutuk": {
+        "look": 31,
+        "color": 10,
+        "name": "Prajurit Terkutuk"
+    },
+    "monyet_peramal": {
+        "look": 136,
+        "color": 11,
+        "name": "Monyet Peramal"
+    },
+    "batu_tanah": {
+        "look": 816,
+        "color": 0,
+        "name": "Batu Tanah"
+    },
+    "kuda_summon": {
+        "look": 17,
+        "color": 3,
+        "name": "Kuda"
+    },
+    "harimau_biru": {
+        "look": 29,
+        "color": 2,
+        "name": "Harimau Biru"
+    },
+    "rubah_hitam": {
+        "look": 22,
+        "color": 10,
+        "name": "Rubah Hitam"
+    },
+    "raja_domba_lunar": {
+        "look": 135,
+        "color": 0,
+        "name": "Raja Domba Lunar"
+    },
+    "zoan_tikus": {
+        "look": 128,
+        "color": 0,
+        "name": "Tikus Mistik"
+    },
+    "goblin_bayaran": {
+        "look": 99,
+        "color": 2,
+        "name": "Raksasa Bayaran"
+    },
+    "weak_polar_bear": {
+        "look": 117,
+        "color": 29,
+        "name": "Beruang Kutub Lemah"
+    },
+    "batu_angin": {
+        "look": 816,
+        "color": 26,
+        "name": "Batu Angin"
+    },
+    "putri_duyung_cantik": {
+        "look": 417,
+        "color": 0,
+        "name": "Putri Duyung Cantik"
+    },
+    "tupai_penjaga_gerbang": {
+        "look": 25,
+        "color": 30,
+        "name": "Tupai Penjaga Gerbang"
+    },
+    "banteng_pembela": {
+        "look": 129,
+        "color": 8,
+        "name": "Banteng Pembela"
+    },
+    "mob_debug": {
+        "look": 116,
+        "color": 0,
+        "name": "Debug Mob"
+    },
+    "hantu_biru": {
+        "look": 167,
+        "color": 24,
+        "name": "Hantu Biru"
+    },
+    "monyet_jepang": {
+        "look": 268,
+        "color": 0,
+        "name": "Monyet Jepang"
+    },
+    "grand_peco": {
+        "look": 137,
+        "color": 11,
+        "name": "Grand Peco"
+    },
+    "babi_pelindung": {
+        "look": 139,
+        "color": 2,
+        "name": "Babi Pelindung"
+    },
+    "boksu_ri": {
+        "look": 408,
+        "color": 0,
+        "name": "Boksu-Ri"
+    },
+    "prajurit_hippocampus": {
+        "look": 419,
+        "color": 0,
+        "name": "Prajurit Hippokampus"
+    },
+    "shio_naga_lunar": {
+        "look": 132,
+        "color": 0,
+        "name": "Shio Naga"
+    },
+    "gim_yi": {
+        "look": 142,
+        "color": 4,
+        "name": "Gim Yi"
+    },
+    "raga_boss": {
+        "look": 135,
+        "color": 20,
+        "name": "Raga"
+    },
+    "raja_monyet_lunar": {
+        "look": 136,
+        "color": 0,
+        "name": "Raja Monyet Lunar"
+    },
+    "ayam_emas": {
+        "look": 196,
+        "color": 30,
+        "name": "Ayam Emas"
+    },
+    "tupai_cerdas": {
+        "look": 25,
+        "color": 20,
+        "name": "Tupai Cerdas"
+    },
+    "roh_awan": {
+        "look": 325,
+        "color": 0,
+        "name": "Roh Awan"
+    },
+    "hantu_maling": {
+        "look": 167,
+        "color": 7,
+        "name": "Hantu Maling"
+    },
+    "kuda_pemarah": {
+        "look": 17,
+        "color": 31,
+        "name": "Kuda Pemarah"
+    },
+    "mob_gm": {
+        "look": 17,
+        "color": 0,
+        "name": "Mob GM"
+    },
+    "tikus": {
+        "look": 199,
+        "color": 10,
+        "name": "Tikus"
+    },
+    "ular_piton": {
+        "look": 33,
+        "color": 0,
+        "name": "Ular piton"
+    },
+    "spirit_banteng_guard3": {
+        "look": 129,
+        "color": 7,
+        "name": "Banteng Lumut"
+    },
+    "laba_laba_putih": {
+        "look": 97,
+        "color": 11,
+        "name": "Laba-Laba Putih"
+    },
+    "anjing_garang": {
+        "look": 93,
+        "color": 11,
+        "name": "Anjing Garang"
+    },
+    "penyihir_sute": {
+        "look": 110,
+        "color": 0,
+        "name": "Sute"
+    },
+    "kuda_pelindung": {
+        "look": 134,
+        "color": 2,
+        "name": "Kuda Pelindung"
+    },
+    "boksoon": {
+        "look": 407,
+        "color": 0,
+        "name": "Boksoon"
+    },
+    "kelinci_pelompat_liar": {
+        "look": 21,
+        "color": 29,
+        "name": "Kelinci Pelompat Liar"
+    },
+    "harimau_kurus": {
+        "look": 107,
+        "color": 8,
+        "name": "Harimau Kurus"
+    },
+    "monyet_pengawal": {
+        "look": 136,
+        "color": 6,
+        "name": "Monyet Pengawal"
+    },
+    "monyet_pelindung": {
+        "look": 136,
+        "color": 1,
+        "name": "Monyet Pelindung"
+    },
+    "tupai_tak_terkalahkan": {
+        "look": 25,
+        "color": 44,
+        "name": "Tupai Tak Terkalahkan"
+    },
+    "goblin_rasio": {
+        "look": 99,
+        "color": 7,
+        "name": "Raksasa Rasio"
+    },
+    "tikus_vampire": {
+        "look": 199,
+        "color": 31,
+        "name": "Tikus Vampire"
+    },
+    "raja_harimau_lunar": {
+        "look": 130,
+        "color": 0,
+        "name": "Raja Harimau Lunar"
+    },
+    "hantu_hitam": {
+        "look": 167,
+        "color": 23,
+        "name": "Hantu Hitam"
+    },
+    "rubah_lava": {
+        "look": 22,
+        "color": 26,
+        "name": "Rubah Lava"
+    },
+    "domba_lusuh": {
+        "look": 173,
+        "color": 4,
+        "name": "Domba Lusuh"
+    },
+    "banteng_ngamuk": {
+        "look": 152,
+        "color": 30,
+        "name": "Banteng Ngamuk"
+    },
+    "tengkorak_je": {
+        "look": 30,
+        "color": 14,
+        "name": "Tengkorak Je"
+    },
+    "raja_ayam": {
+        "look": 137,
+        "color": 10,
+        "name": "Raja Ayam"
+    },
+    "ular_panjang": {
+        "look": 184,
+        "color": 2,
+        "name": "Ular Panjang"
+    },
+    "ayam_liar_gila": {
+        "look": 121,
+        "color": 31,
+        "name": "Ayam Liar Gila"
+    },
+    "satan_assistant": {
+        "look": 118,
+        "color": 14,
+        "name": "Asisten Setan"
+    },
+    "penyihir_tua": {
+        "look": 109,
+        "color": 0,
+        "name": "Penyihir Tua"
+    },
+    "raja_babi_lunar": {
+        "look": 139,
+        "color": 0,
+        "name": "Raja Babi Lunar"
+    },
+    "raja_tikus": {
+        "look": 128,
+        "color": 10,
+        "name": "Raja Tikus"
+    },
+    "harimau_kumbang": {
+        "look": 107,
+        "color": 10,
+        "name": "Harimau Kumbang"
+    },
+    "ubur_ubur_ringan": {
+        "look": 423,
+        "color": 0,
+        "name": "Ubur-Ubur Ringan"
+    },
+    "harimau_murka": {
+        "look": 107,
+        "color": 29,
+        "name": "Harimau Murka"
+    },
+    "kalajengking_merah": {
+        "look": 171,
+        "color": 31,
+        "name": "Kalajengking Merah"
+    },
+    "green_deer": {
+        "look": 190,
+        "color": 1,
+        "name": "Rusa Hijau"
+    },
+    "tiger_surgawi": {
+        "look": 130,
+        "color": 22,
+        "name": "Raja Jinbaekho"
+    },
+    "harimau_roh": {
+        "look": 130,
+        "color": 3,
+        "name": "Harimau Roh"
+    },
+    "domba_pelindung": {
+        "look": 135,
+        "color": 2,
+        "name": "Domba Pelindung"
+    },
+    "kingkong": {
+        "look": 136,
+        "color": 3,
+        "name": "Kingkong"
+    },
+    "ular_penyihir": {
+        "look": 133,
+        "color": 1,
+        "name": "Ular Penyihir"
+    },
+    "laba_laba_cahaya": {
+        "look": 97,
+        "color": 25,
+        "name": "Laba-Laba Cahaya"
+    },
+    "ocher_dear": {
+        "look": 190,
+        "color": 5,
+        "name": "Rusa Oker"
+    },
+    "hipokampus_tikus": {
+        "look": 420,
+        "color": 0,
+        "name": "Hipokampus Tikus"
+    },
+    "naga_pembela": {
+        "look": 132,
+        "color": 8,
+        "name": "Naga Pembela"
+    },
+    "goblin_diamond": {
+        "look": 99,
+        "color": 31,
+        "name": "Raksasa Diamond"
+    },
+    "pimpinan_roh": {
+        "look": 325,
+        "color": 27,
+        "name": "Pimpinan Roh"
+    },
+    "tupai_ajaib": {
+        "look": 25,
+        "color": 21,
+        "name": "Tupai Ajaib"
+    },
+    "monyet_bersemangat": {
+        "look": 126,
+        "color": 19,
+        "name": "Monyet Bersemangat"
+    },
+    "tupai_bertenaga": {
+        "look": 25,
+        "color": 6,
+        "name": "Tupai Bertenaga"
+    },
+    "kuda_pembalas": {
+        "look": 134,
+        "color": 9,
+        "name": "Kuda Pembalas"
+    },
+    "goodearth": {
+        "look": 845,
+        "color": 0,
+        "name": "Goodearth"
+    },
+    "ayam_pulen": {
+        "look": 124,
+        "color": 19,
+        "name": "Ayam Pulen"
+    },
+    "anjing_campuran_berbintik": {
+        "look": 93,
+        "color": 11,
+        "name": "Anjing Campuran Berbintik"
+    },
+    "harimau_pelindung": {
+        "look": 130,
+        "color": 2,
+        "name": "Harimau Pelindung"
+    },
+    "babi_kecil": {
+        "look": 20,
+        "color": 0,
+        "name": "Babi Kecil"
+    },
+    "raja_goblin": {
+        "look": 185,
+        "color": 0,
+        "name": "Raja Raksasa"
+    },
+    "sukma_kelam": {
+        "look": 256,
+        "color": 0,
+        "name": "Sukma Kelam"
+    },
+    "kutu_darah": {
+        "look": 97,
+        "color": 0,
+        "name": "Kutu Darah"
+    },
+    "weak_devil_assistant": {
+        "look": 119,
+        "color": 13,
+        "name": "Asisten Iblis Lemah"
+    },
+    "raja_kuda_lunar": {
+        "look": 134,
+        "color": 0,
+        "name": "Raja Kuda Lunar"
+    },
+    "ice_giant": {
+        "look": 185,
+        "color": 29,
+        "name": "Raksasa Es"
+    },
+    "babi_pembalas": {
+        "look": 139,
+        "color": 9,
+        "name": "Babi Pembalas"
+    },
+    "kelinci_jantan_emas": {
+        "look": 21,
+        "color": 30,
+        "name": "Kelinci Jantan Emas"
+    },
+    "hill_giant": {
+        "look": 185,
+        "color": 12,
+        "name": "Raksasa Bukit"
+    },
+    "domba_pembalas": {
+        "look": 135,
+        "color": 9,
+        "name": "Domba Pembalas"
+    },
+    "jiwa_asap": {
+        "look": 0,
+        "color": 0,
+        "name": "Jiwa Asap"
+    },
+    "roh_monyet": {
+        "look": 136,
+        "color": 7,
+        "name": "Roh Monyet"
+    },
+    "naga_lumut": {
+        "look": 186,
+        "color": 15,
+        "name": "Naga Lumut"
+    },
+    "anjing_lumpur": {
+        "look": 95,
+        "color": 5,
+        "name": "Anjing Lumpur"
+    },
+    "ular_hitam": {
+        "look": 33,
+        "color": 24,
+        "name": "Ular Hitam"
+    },
+    "maryu": {
+        "look": 236,
+        "color": 0,
+        "name": "Maryu"
+    },
+    "gorila_goa_tua": {
+        "look": 127,
+        "color": 8,
+        "name": "Gorila Goa Tua"
+    },
+    "kera_berlian": {
+        "look": 127,
+        "color": 2,
+        "name": "Kera Berlian"
+    },
+    "cacing": {
+        "look": 183,
+        "color": 3,
+        "name": "Cacing"
+    },
+    "chitterlord_boss": {
+        "look": 128,
+        "color": 15,
+        "name": "Chitterlord"
+    },
+    "anjing_penjagal": {
+        "look": 138,
+        "color": 31,
+        "name": "Anjing Penjagal"
+    },
+    "cacing_api": {
+        "look": 183,
+        "color": 20,
+        "name": "Cacing Api"
+    },
+    "demolitionist": {
+        "look": 248,
+        "color": 0,
+        "name": "Demolitionist"
+    },
+    "rongg_boss": {
+        "look": 139,
+        "color": 20,
+        "name": "Rongg"
+    },
+    "raja_kelinci": {
+        "look": 131,
+        "color": 10,
+        "name": "Raja Kelinci"
+    },
+    "giant_zin_te": {
+        "look": 185,
+        "color": 17,
+        "name": "Raksasa Zin Te"
+    },
+    "cacing_lumut": {
+        "look": 183,
+        "color": 1,
+        "name": "Cacing Lumut"
+    },
+    "hantu": {
+        "look": 167,
+        "color": 2,
+        "name": "Hantu"
+    },
+    "lobster_putih": {
+        "look": 168,
+        "color": 11,
+        "name": "Lobster Putih"
+    },
+    "zombie_putih": {
+        "look": 113,
+        "color": 0,
+        "name": "Zombie Putih"
+    },
+    "batu_tambang": {
+        "look": 843,
+        "color": 0,
+        "name": "Batu Tambang Lunak"
+    },
+    "kapten_selatan": {
+        "look": 925,
+        "color": 0,
+        "name": "Kapten Selatan"
+    },
+    "naga_roh_mistik": {
+        "look": 132,
+        "color": 4,
+        "name": "Naga Roh Mistik"
+    },
+    "belalang": {
+        "look": 98,
+        "color": 0,
+        "name": "Belalang"
+    },
+    "anjing_rusuh": {
+        "look": 95,
+        "color": 8,
+        "name": "Anjing Rusuh"
+    },
+    "perampok_merah": {
+        "look": 101,
+        "color": 0,
+        "name": "Perampok Merah"
+    },
+    "ayam_roh": {
+        "look": 137,
+        "color": 4,
+        "name": "Ayam Roh"
+    },
+    "cacing_meteran": {
+        "look": 183,
+        "color": 4,
+        "name": "Cacing Meteran"
+    },
+    "naga_awan": {
+        "look": 108,
+        "color": 3,
+        "name": "Naga Awan"
+    },
+    "babi_penyihir": {
+        "look": 139,
+        "color": 1,
+        "name": "Babi Penyihir"
+    },
+    "cacing_gala": {
+        "look": 183,
+        "color": 4,
+        "name": "Cacing Gala"
+    },
+    "rubah_putih_tua": {
+        "look": 22,
+        "color": 29,
+        "name": "Rubah Putih Tua"
+    },
+    "tupai_beruntung": {
+        "look": 25,
+        "color": 24,
+        "name": "Tupai Beruntung"
+    },
+    "harimau_sakti": {
+        "look": 130,
+        "color": 1,
+        "name": "Harimau Sakti"
+    },
+    "charyeokge": {
+        "look": 398,
+        "color": 0,
+        "name": "Charyeokge"
+    },
+    "tikus_besar": {
+        "look": 317,
+        "color": 0,
+        "name": "Tikus Besar"
+    },
+    "harimau_roh_mistik": {
+        "look": 130,
+        "color": 4,
+        "name": "Harimau Roh Mistik"
+    },
+    "kepiting_bangkrut": {
+        "look": 398,
+        "color": 2,
+        "name": "Kepiting Bangkrut"
+    },
+    "anak_babi_liar": {
+        "look": 20,
+        "color": 44,
+        "name": "Anak Babi Liar"
+    },
+    "kelinci_pejantan_pengawal": {
+        "look": 131,
+        "color": 0,
+        "name": "Kelinci Pejantan Pengawal"
+    },
+    "kuda_roh": {
+        "look": 134,
+        "color": 4,
+        "name": "Kuda Roh"
+    },
+    "kelinci_bulu_halus": {
+        "look": 21,
+        "color": 19,
+        "name": "Kelinci Bulu Halus"
+    },
+    "warthog": {
+        "look": 59,
+        "color": 2,
+        "name": "Warthog"
+    },
+    "ular_darah": {
+        "look": 184,
+        "color": 21,
+        "name": "Ular Darah"
+    },
+    "panda_besi": {
+        "look": 24,
+        "color": 9,
+        "name": "Panda Besi"
+    },
+    "kelinci_lompat": {
+        "look": 21,
+        "color": 11,
+        "name": "Kelinci Lompat"
+    },
+    "lembu_pemarah": {
+        "look": 27,
+        "color": 31,
+        "name": "Lembu Pemarah"
+    },
+    "kucing": {
+        "look": 182,
+        "color": 30,
+        "name": "Kucing"
+    },
+    "chungung": {
+        "look": 250,
+        "color": 0,
+        "name": "Chungung"
+    },
+    "harimau_merah": {
+        "look": 29,
+        "color": 31,
+        "name": "Harimau Merah"
+    },
+    "polar_bear": {
+        "look": 117,
+        "color": 29,
+        "name": "Beruang Kutub"
+    },
+    "baka": {
+        "look": 228,
+        "color": 0,
+        "name": "Baka"
+    },
+    "naga_roh": {
+        "look": 132,
+        "color": 3,
+        "name": "Naga Roh"
+    },
+    "babi_liar_gila": {
+        "look": 153,
+        "color": 7,
+        "name": "Babi Liar Gila"
+    },
+    "lembu_roh": {
+        "look": 129,
+        "color": 4,
+        "name": "Lembu roh"
+    },
+    "celeng_gila": {
+        "look": 153,
+        "color": 0,
+        "name": "Celeng Gila"
+    },
+    "harimau_bayangan": {
+        "look": 107,
+        "color": 16,
+        "name": "Harimau Bayangan"
+    },
+    "shio_ular_lunar": {
+        "look": 133,
+        "color": 0,
+        "name": "Shio Ular"
+    },
+    "ular_gua": {
+        "look": 26,
+        "color": 11,
+        "name": "Ular Gua"
+    },
+    "kapten_utara": {
+        "look": 925,
+        "color": 0,
+        "name": "Kapten Utara"
+    },
+    "ya_hutan": {
+        "look": 267,
+        "color": 0,
+        "name": "Ya"
+    },
+    "domba_sakti": {
+        "look": 135,
+        "color": 1,
+        "name": "Domba Sakti"
+    },
+    "ular_berbisa": {
+        "look": 26,
+        "color": 0,
+        "name": "Ular Berbisa"
+    },
+    "darkness_ghost": {
+        "look": 981,
+        "color": 0,
+        "name": "Hantu Kegelapan"
+    },
+    "serigala_petir": {
+        "look": 23,
+        "color": 30,
+        "name": "Serigala Petir"
+    },
+    "zoan_kera": {
+        "look": 136,
+        "color": 0,
+        "name": "Kera Mistik"
+    },
+    "tengkorak_penjaga_pintu": {
+        "look": 30,
+        "color": 2,
+        "name": "Tengkorak Penjaga Pintu"
+    },
+    "tengkorak_oh_pembalas": {
+        "look": 31,
+        "color": 8,
+        "name": "Tengkorak Oh Pembalas"
+    },
+    "harimau_pembalas": {
+        "look": 130,
+        "color": 9,
+        "name": "Harimau Pembalas"
+    },
+    "shchun": {
+        "look": 237,
+        "color": 0,
+        "name": "Shchun"
+    },
+    "harimau_besi_raksasa": {
+        "look": 107,
+        "color": 12,
+        "name": "Harimau Besi Raksasa"
+    },
+    "jiwa_cahaya": {
+        "look": 0,
+        "color": 0,
+        "name": "Jiwa Cahaya"
+    },
+    "santa_killer": {
+        "look": 194,
+        "color": 0,
+        "name": "Pembunuh Santa"
+    },
+    "ayam_bingung": {
+        "look": 121,
+        "color": 17,
+        "name": "Ayam Bingung"
+    },
+    "hantu_sihir": {
+        "look": 167,
+        "color": 15,
+        "name": "Hantu Sihir"
+    },
+    "suta_boss": {
+        "look": 133,
+        "color": 20,
+        "name": "Suta"
+    },
+    "ular_pasir": {
+        "look": 26,
+        "color": 3,
+        "name": "Ular Pasir"
+    },
+    "babi_sakti": {
+        "look": 139,
+        "color": 1,
+        "name": "Babi Sakti"
+    },
+    "hantu_prajurit": {
+        "look": 167,
+        "color": 28,
+        "name": "Hantu Prajurit"
+    },
+    "hantu_gelap": {
+        "look": 167,
+        "color": 20,
+        "name": "Hantu Gelap"
+    },
+    "tikus_keliling": {
+        "look": 90,
+        "color": 23,
+        "name": "Tikus Keliling"
+    },
+    "chul_bojang": {
+        "look": 232,
+        "color": 0,
+        "name": "Chul Bojang"
+    },
+    "rubah_api": {
+        "look": 22,
+        "color": 25,
+        "name": "Rubah Api"
+    },
+    "leviathan": {
+        "look": 158,
+        "color": 0,
+        "name": "Leviathan"
+    },
+    "siluman_api": {
+        "look": 112,
+        "color": 0,
+        "name": "Siluman Api"
+    },
+    "ayam_hitam": {
+        "look": 121,
+        "color": 10,
+        "name": "Ayam Hitam"
+    },
+    "rumput_liar": {
+        "look": 337,
+        "color": 0,
+        "name": "Rumput Liar"
+    },
+    "ayam_jago_liar": {
+        "look": 196,
+        "color": 29,
+        "name": "Ayam Jago Liar"
+    },
+    "banteng_perkasa": {
+        "look": 27,
+        "color": 3,
+        "name": "Banteng Perkasa"
+    },
+    "bayi_kepiting": {
+        "look": 399,
+        "color": 0,
+        "name": "Bayi Kepiting"
+    },
+    "monyet_rusuh": {
+        "look": 126,
+        "color": 14,
+        "name": "Monyet Rusuh"
+    },
+    "naga_surgawi2": {
+        "look": 186,
+        "color": 4,
+        "name": "Aqualyss"
+    },
+    "roh_ayam": {
+        "look": 137,
+        "color": 4,
+        "name": "Roh Ayam"
+    },
+    "monyet_kutub": {
+        "look": 136,
+        "color": 14,
+        "name": "Monyet Kutub"
+    },
+    "barrier_mob": {
+        "look": 849,
+        "color": 12,
+        "name": "Barrier"
+    },
+    "telur_lintah_binatang": {
+        "look": 114,
+        "color": 4,
+        "name": "Telur Lintah Binatang"
+    },
+    "gunung_api_hijau": {
+        "look": 31,
+        "color": 42,
+        "name": "Gunung Api Hijau"
+    },
+    "ayam_sakti": {
+        "look": 137,
+        "color": 1,
+        "name": "Ayam Sakti"
+    },
+    "gunung_api": {
+        "look": 31,
+        "color": 39,
+        "name": "Gunung Api"
+    },
+    "kelelawar_biru_hijau": {
+        "look": 105,
+        "color": 2,
+        "name": "Kelelawar Biru Racun"
+    },
+    "babi_merah_darah": {
+        "look": 153,
+        "color": 31,
+        "name": "Babi Merah Darah"
+    },
+    "babi_peramal": {
+        "look": 139,
+        "color": 4,
+        "name": "Babi Peramal"
+    },
+    "lodra_boss": {
+        "look": 134,
+        "color": 15,
+        "name": "Lodra"
+    },
+    "tengkorak_sal": {
+        "look": 30,
+        "color": 12,
+        "name": "Tengkorak Sal"
+    },
+    "kuda_penyebur_api": {
+        "look": 17,
+        "color": 31,
+        "name": "Kuda Penyebur Api"
+    },
+    "jenderal_ineo": {
+        "look": 418,
+        "color": 0,
+        "name": "Jenderal Ineo"
+    },
+    "gorila_raksasa": {
+        "look": 127,
+        "color": 18,
+        "name": "Gorila Raksasa"
+    },
+    "babi_keras_kepala": {
+        "look": 19,
+        "color": 6,
+        "name": "Babi Keras Kepala"
+    },
+    "yupchun": {
+        "look": 240,
+        "color": 0,
+        "name": "Yupchun"
+    },
+    "harimau_pembela": {
+        "look": 130,
+        "color": 8,
+        "name": "Harimau Pembela"
+    },
+    "telur_lintah_hijau": {
+        "look": 115,
+        "color": 5,
+        "name": "Telur Lintah Hijau"
+    },
+    "banteng_penjaga": {
+        "look": 129,
+        "color": 0,
+        "name": "Banteng Penjaga"
+    },
+    "babi_hutan_jepang": {
+        "look": 293,
+        "color": 0,
+        "name": "Babi Besar"
+    },
+    "upir": {
+        "look": 110,
+        "color": 32,
+        "name": "Upir"
+    },
+    "monyet_cerah": {
+        "look": 126,
+        "color": 11,
+        "name": "Monyet Cerah"
+    },
+    "londo_kompeni": {
+        "look": 677,
+        "color": 30,
+        "name": "Guntai"
+    },
+    "hantu_pengawal": {
+        "look": 167,
+        "color": 9,
+        "name": "Hantu Pengawal"
+    },
+    "ular_sadis": {
+        "look": 33,
+        "color": 24,
+        "name": "Ular Sadis"
+    },
+    "pohon_quest_rally": {
+        "look": 751,
+        "color": 0,
+        "name": "Pohon Emas"
+    },
+    "tengkorak_pedang": {
+        "look": 30,
+        "color": 2,
+        "name": "Tengkorak Pedang"
+    },
+    "anjing_sakti": {
+        "look": 138,
+        "color": 1,
+        "name": "Anjing Sakti"
+    },
+    "hantu_merah": {
+        "look": 167,
+        "color": 31,
+        "name": "Hantu Merah"
+    },
+    "iblis_nagnang_selatan": {
+        "look": 314,
+        "color": 0,
+        "name": "Iblis Selatan Nagnang"
+    },
+    "egogo": {
+        "look": 115,
+        "color": 0,
+        "name": "Egogo"
+    },
+    "ikan_terbang_buruk": {
+        "look": 443,
+        "color": 0,
+        "name": "Ikan Terbang Buruk"
+    },
+    "tikus_pembela": {
+        "look": 128,
+        "color": 8,
+        "name": "Tikus Pembela"
+    },
+    "kuda_cahaya": {
+        "look": 17,
+        "color": 24,
+        "name": "Kuda Cahaya"
+    },
+    "lembu_sakti": {
+        "look": 129,
+        "color": 1,
+        "name": "Lembu Sakti"
+    },
+    "roh_api": {
+        "look": 323,
+        "color": 0,
+        "name": "Roh Api"
+    },
+    "cacing_badai": {
+        "look": 183,
+        "color": 24,
+        "name": "Cacing Badai"
+    },
+    "chaega": {
+        "look": 246,
+        "color": 0,
+        "name": "Chaega"
+    },
+    "gamryong": {
+        "look": 132,
+        "color": 15,
+        "name": "Gamryong"
+    },
+    "hantu_hijau": {
+        "look": 167,
+        "color": 1,
+        "name": "Hantu Hijau"
+    },
+    "banteng_roh": {
+        "look": 129,
+        "color": 3,
+        "name": "Banteng Roh"
+    },
+    "nature_call": {
+        "look": 21,
+        "color": 11,
+        "name": "Natur Call"
+    },
+    "general_gilim": {
+        "look": 230,
+        "color": 0,
+        "name": "General Gilim"
+    },
+    "raja_lembu": {
+        "look": 129,
+        "color": 10,
+        "name": "Raja Lembu"
+    },
+    "peti_ash": {
+        "look": 809,
+        "color": 3,
+        "name": "Peti Harta Ashborne"
+    },
+    "naga_sakti": {
+        "look": 132,
+        "color": 1,
+        "name": "Naga Sakti"
+    },
+    "banteng_pelindung": {
+        "look": 129,
+        "color": 2,
+        "name": "Banteng Pelindung"
+    },
+    "srigala_keturunan": {
+        "look": 95,
+        "color": 2,
+        "name": "Srigala Keturunan"
+    },
+    "kelinci_hijau": {
+        "look": 21,
+        "color": 1,
+        "name": "Kelinci Hijau"
+    },
+    "banteng_perwira": {
+        "look": 152,
+        "color": 6,
+        "name": "Banteng Perwira"
+    },
+    "tupai_lincah": {
+        "look": 25,
+        "color": 23,
+        "name": "Tupai Lincah"
+    },
+    "gagak_carrion": {
+        "look": 92,
+        "color": 0,
+        "name": "Gagak Carrion"
+    },
+    "lobster_hitam": {
+        "look": 168,
+        "color": 10,
+        "name": "Lobster Hitam"
+    },
+    "raja_kera": {
+        "look": 136,
+        "color": 10,
+        "name": "Raja Kera"
+    },
+    "babi_gemuk": {
+        "look": 19,
+        "color": 13,
+        "name": "Babi Gemuk"
+    },
+    "rubah_ekor_sembilan": {
+        "look": 34,
+        "color": 11,
+        "name": "Rubah Ekor Sembilan"
+    },
+    "harimau_gelap": {
+        "look": 107,
+        "color": 7,
+        "name": "Harimau Gelap"
+    },
+    "vyrenessa": {
+        "look": 1049,
+        "color": 0,
+        "name": "Vyrenessa Abyss"
+    },
+    "domba_pembela": {
+        "look": 135,
+        "color": 8,
+        "name": "Domba Pembela"
+    },
+    "rakun_hutan": {
+        "look": 275,
+        "color": 0,
+        "name": "Rakun"
+    },
+    "archer_jinlang": {
+        "look": 245,
+        "color": 0,
+        "name": "Archer Jinlang"
+    },
+    "gerhana": {
+        "look": 131,
+        "color": 4,
+        "name": "Gerhana"
+    },
+    "tengkorak_hitam": {
+        "look": 30,
+        "color": 10,
+        "name": "Tengkorak Hitam"
+    },
+    "kobra": {
+        "look": 33,
+        "color": 4,
+        "name": "Kobra"
+    },
+    "lipan_raksasa": {
+        "look": 32,
+        "color": 11,
+        "name": "Lipan Raksasa"
+    },
+    "raja_naga_lunar": {
+        "look": 132,
+        "color": 0,
+        "name": "Raja Naga Lunar"
+    },
+    "blue_deer": {
+        "look": 190,
+        "color": 2,
+        "name": "Rusa Biru"
+    },
+    "tower_mob": {
+        "look": 683,
+        "color": 0,
+        "name": "Jenderal Perang"
+    },
+    "rusa": {
+        "look": 88,
+        "color": 3,
+        "name": "Rusa"
+    },
+    "ubur_ubur_beban": {
+        "look": 422,
+        "color": 0,
+        "name": "Ubur-Ubur Beban"
+    },
+    "bulan_quest": {
+        "look": 393,
+        "color": 0,
+        "name": "Bulan"
+    },
+    "raja_ayam_lunar": {
+        "look": 137,
+        "color": 0,
+        "name": "Raja Ayam Lunar"
+    },
+    "laba_laba_perangkap": {
+        "look": 97,
+        "color": 4,
+        "name": "Laba-Laba Perangkap"
+    },
+    "kuda_penyihir": {
+        "look": 134,
+        "color": 1,
+        "name": "Kuda Penyihir"
+    },
+    "golden_deer": {
+        "look": 190,
+        "color": 30,
+        "name": "Rusa Emas"
+    },
+    "tengkorak_il": {
+        "look": 30,
+        "color": 7,
+        "name": "Tengkorak Il"
+    },
+    "kuda_keliling": {
+        "look": 17,
+        "color": 23,
+        "name": "Kuda Keliling"
+    },
+    "iga_ninja_su": {
+        "look": 274,
+        "color": 0,
+        "name": "Iga Ninja Su"
+    },
+    "tikus_petarung": {
+        "look": 199,
+        "color": 8,
+        "name": "Tikus Petarung"
+    },
+    "raja_tikus_lunar": {
+        "look": 128,
+        "color": 0,
+        "name": "Raja Tikus Lunar"
+    },
+    "laba_laba_raksasa": {
+        "look": 97,
+        "color": 14,
+        "name": "Laba-Laba Raksasa"
+    },
+    "goblin_zamrud": {
+        "look": 99,
+        "color": 1,
+        "name": "Raksasa Zamrud"
+    },
+    "ular_penjaga": {
+        "look": 133,
+        "color": 6,
+        "name": "Ular Penjaga"
+    },
+    "kepiting_jepang": {
+        "look": 287,
+        "color": 0,
+        "name": "Kepiting Jepang"
+    },
+    "iblis_nagnang_timur": {
+        "look": 314,
+        "color": 4,
+        "name": "Iblis Timur Nagnang"
+    },
+    "roh_lentern": {
+        "look": 257,
+        "color": 0,
+        "name": "Roh Lentern"
+    },
+    "domba_hitam": {
+        "look": 173,
+        "color": 28,
+        "name": "Domba Hitam"
+    },
+    "harimau_jeruk": {
+        "look": 107,
+        "color": 20,
+        "name": "Harimau Jeruk"
+    },
+    "kelinci_pelompat": {
+        "look": 21,
+        "color": 29,
+        "name": "Kelinci Pelompat"
+    },
+    "jowang": {
+        "look": 224,
+        "color": 0,
+        "name": "Jowang"
+    },
+    "shio_lembu_lunar": {
+        "look": 129,
+        "color": 0,
+        "name": "Shio Lembu"
+    },
+    "hiu_berleher_ganda": {
+        "look": 410,
+        "color": 0,
+        "name": "Hiu Berleher Ganda"
+    },
+    "kuda": {
+        "look": 17,
+        "color": 3,
+        "name": "Kuda"
+    },
+    "tiger_surgawi2": {
+        "look": 130,
+        "color": 4,
+        "name": "Cheonbeom"
+    },
+    "bokhong": {
+        "look": 408,
+        "color": 31,
+        "name": "Bokhong"
+    },
+    "shio_ayam_lunar": {
+        "look": 137,
+        "color": 0,
+        "name": "Shio Ayam"
+    },
+    "lobster_pasir": {
+        "look": 168,
+        "color": 5,
+        "name": "Lobster Pasir"
+    },
+    "banteng_pembalas": {
+        "look": 129,
+        "color": 9,
+        "name": "Banteng Pembalas"
+    },
+    "iga_ninja_young": {
+        "look": 278,
+        "color": 0,
+        "name": "Iga Ninja Young"
+    },
+    "kuda_danau": {
+        "look": 17,
+        "color": 8,
+        "name": "Kuda Danau"
+    },
+    "perampok_gunung_pembantai": {
+        "look": 146,
+        "color": 5,
+        "name": "Perampok Gunung Pembantai"
+    },
+    "boroz_boss": {
+        "look": 139,
+        "color": 15,
+        "name": "Boroz"
+    },
+    "monyet_rusuh_gila": {
+        "look": 126,
+        "color": 12,
+        "name": "Monyet Rusuh Gila"
+    },
+    "event_halloween_pengejar": {
+        "look": 1432,
+        "color": 0,
+        "name": "Hantu Penasaran"
+    },
+    "shio_babi_lunar": {
+        "look": 139,
+        "color": 0,
+        "name": "Shio Babi"
+    },
+    "fierce_deer": {
+        "look": 190,
+        "color": 9,
+        "name": "Rusa Ganas"
+    },
+    "evil_santa": {
+        "look": 191,
+        "color": 0,
+        "name": "Santa Jahat"
+    },
+    "monyet_tajir_lincah": {
+        "look": 126,
+        "color": 2,
+        "name": "Monyet Tajir Lincah"
+    },
+    "tikus_roh": {
+        "look": 128,
+        "color": 4,
+        "name": "Tikus Roh"
+    },
+    "tengkorak_sam": {
+        "look": 30,
+        "color": 14,
+        "name": "Tengkorak Sam"
+    },
+    "kapten_hiu": {
+        "look": 412,
+        "color": 0,
+        "name": "Perwira Hiu"
+    },
+    "kelinci_raksasa": {
+        "look": 21,
+        "color": 22,
+        "name": "Kelinci Raksasa"
+    },
+    "tikus_api": {
+        "look": 90,
+        "color": 31,
+        "name": "Tikus Api"
+    },
+    "pohon_rimba": {
+        "look": 760,
+        "color": 22,
+        "name": "Pohon Rimba"
+    },
+    "ratu_rimba_kuat": {
+        "look": 1048,
+        "color": 7,
+        "name": "Ratu Rimba Kuat"
+    },
+    "gurita_trigonal": {
+        "look": 405,
+        "color": 0,
+        "name": "Gurita Trigonal"
+    },
+    "kelinci_jantan": {
+        "look": 21,
+        "color": 25,
+        "name": "Kelinci Jantan"
+    },
+    "anjing_petarung": {
+        "look": 95,
+        "color": 10,
+        "name": "Anjing Petarung"
+    },
+    "kalajengking_gurun": {
+        "look": 171,
+        "color": 30,
+        "name": "Kalajengking Gurun"
+    },
+    "kongo": {
+        "look": 127,
+        "color": 11,
+        "name": "Kongo"
+    },
+    "jenderal_muneo": {
+        "look": 406,
+        "color": 0,
+        "name": "Jenderal Muneo"
+    },
+    "shio_kuda_lunar": {
+        "look": 134,
+        "color": 31,
+        "name": "Shio Kuda"
+    },
+    "domba_garut": {
+        "look": 173,
+        "color": 10,
+        "name": "Domba Garut"
+    },
+    "pangeran_cheongui": {
+        "look": 403,
+        "color": 0,
+        "name": "Pangeran Cheongui"
+    },
+    "harimau_liar": {
+        "look": 107,
+        "color": 9,
+        "name": "Harimau Liar"
+    },
+    "rubah_perak": {
+        "look": 255,
+        "color": 0,
+        "name": "Rubah Perak"
+    },
+    "tikus_api_membara": {
+        "look": 91,
+        "color": 19,
+        "name": "Tikus Api Membara"
+    },
+    "reseverd": {
+        "look": 158,
+        "color": 0,
+        "name": "reseverd"
+    },
+    "tupai_kaya": {
+        "look": 25,
+        "color": 31,
+        "name": "Tupai Kaya"
+    },
+    "ular_biasa": {
+        "look": 184,
+        "color": 0,
+        "name": "Ular Biasa"
+    },
+    "shio_monyet_lunar": {
+        "look": 136,
+        "color": 0,
+        "name": "Shio Monyet"
+    },
+    "anjing_putih": {
+        "look": 18,
+        "color": 11,
+        "name": "Anjing Putih"
+    },
+    "tikus_sakti": {
+        "look": 128,
+        "color": 1,
+        "name": "Tikus Sakti"
+    },
+    "tengkorak_ee_pembalas": {
+        "look": 31,
+        "color": 2,
+        "name": "Tengkorak Ee Pembalas"
+    },
+    "lembu_besar": {
+        "look": 27,
+        "color": 5,
+        "name": "Lembu Besar"
+    },
+    "rudolph": {
+        "look": 190,
+        "color": 12,
+        "name": "Rudolph"
+    },
+    "dukun_penyihir": {
+        "look": 109,
+        "color": 1,
+        "name": "Dukun Penyihir"
+    },
+    "belalang_buta": {
+        "look": 98,
+        "color": 6,
+        "name": "Belalang Buta"
+    },
+    "zoan_kelinci": {
+        "look": 131,
+        "color": 0,
+        "name": "Kelinci Mistik"
+    },
+    "babi_hitam": {
+        "look": 19,
+        "color": 28,
+        "name": "Babi Hitam"
+    },
+    "kelelawar_besar": {
+        "look": 105,
+        "color": 7,
+        "name": "Kelelawar Besar"
+    },
+    "shio_harimau_lunar": {
+        "look": 130,
+        "color": 0,
+        "name": "Shio Harimau"
+    },
+    "tikus_pembalas": {
+        "look": 128,
+        "color": 9,
+        "name": "Tikus Pembalas"
+    },
+    "naga_kotor": {
+        "look": 186,
+        "color": 8,
+        "name": "Naga Kotor"
+    },
+    "tupai_kepala": {
+        "look": 25,
+        "color": 29,
+        "name": "Tupai Kepala"
+    },
+    "harimau_galak": {
+        "look": 107,
+        "color": 52,
+        "name": "Harimau Galak"
+    },
+    "gurita_janggan": {
+        "look": 404,
+        "color": 2,
+        "name": "Gurita Janggan"
+    },
+    "anjing_berbusah": {
+        "look": 95,
+        "color": 2,
+        "name": "Anjing Berbusah"
+    },
+    "kera_sakti": {
+        "look": 136,
+        "color": 1,
+        "name": "Kera Sakti"
+    },
+    "hwangung": {
+        "look": 251,
+        "color": 0,
+        "name": "Hwangung"
+    },
+    "naga_lendir": {
+        "look": 186,
+        "color": 7,
+        "name": "Naga Lendir"
+    },
+    "domba_roh_mistik": {
+        "look": 135,
+        "color": 4,
+        "name": "Domba Roh Mistik"
+    },
+    "banteng_kotor": {
+        "look": 27,
+        "color": 6,
+        "name": "Banteng Kotor"
+    },
+    "spirit_banteng_guard5": {
+        "look": 129,
+        "color": 4,
+        "name": "Banteng Kuku"
+    },
+    "naga_penyihir": {
+        "look": 132,
+        "color": 1,
+        "name": "Naga Penyihir"
+    },
+    "tengkorak_ja": {
+        "look": 30,
+        "color": 7,
+        "name": "Tengkorak Ja"
+    },
+    "ayam_pengecut": {
+        "look": 196,
+        "color": 2,
+        "name": "Ayam Pengecut"
+    },
+    "ratu_sundari": {
+        "look": 1053,
+        "color": 0,
+        "name": "Ratu Sundari"
+    },
+    "ayam_jantan_pedang": {
+        "look": 137,
+        "color": 20,
+        "name": "Ayam Jantan Pedang"
+    },
+    "ayam_pembalas": {
+        "look": 137,
+        "color": 0,
+        "name": "Ayam Pembalas"
+    },
+    "babi_liar": {
+        "look": 20,
+        "color": 5,
+        "name": "Babi Liar"
+    },
+    "ular_sakti": {
+        "look": 133,
+        "color": 1,
+        "name": "Ular Sakti"
+    },
+    "prajurit_tengkorak": {
+        "look": 30,
+        "color": 13,
+        "name": "Prajurit Tengkorak"
+    },
+    "perampok_biru": {
+        "look": 102,
+        "color": 0,
+        "name": "Perampok Biru"
+    },
+    "hantu_jahat": {
+        "look": 167,
+        "color": 12,
+        "name": "Hantu Jahat"
+    },
+    "siluman_awan": {
+        "look": 167,
+        "color": 11,
+        "name": "Siluman Awan"
+    },
+    "tengkorak_uk": {
+        "look": 30,
+        "color": 4,
+        "name": "Tengkorak Uk"
+    },
+    "kelinci_jantan_cahaya": {
+        "look": 21,
+        "color": 25,
+        "name": "Kelinci Jantan Cahaya"
+    },
+    "banteng_hitam": {
+        "look": 27,
+        "color": 28,
+        "name": "Banteng Hitam"
+    },
+    "tupai_serangan": {
+        "look": 25,
+        "color": 7,
+        "name": "Tupai Serang"
+    },
+    "tengkorak_sa": {
+        "look": 31,
+        "color": 31,
+        "name": "Tengkorak Sa"
+    },
+    "kalajengking": {
+        "look": 171,
+        "color": 2,
+        "name": "Kalajengking"
+    },
+    "kelinci_berdebar": {
+        "look": 21,
+        "color": 3,
+        "name": "Kelinci Berdebar"
+    },
+    "tikus_penguntit": {
+        "look": 120,
+        "color": 2,
+        "name": "Tikus Penguntit"
+    },
+    "jenderal_haepari": {
+        "look": 424,
+        "color": 0,
+        "name": "Jenderal Haepari"
+    },
+    "laru_boss": {
+        "look": 135,
+        "color": 15,
+        "name": "Laru"
+    },
+    "babi_penjaga": {
+        "look": 139,
+        "color": 6,
+        "name": "Babi Penjaga"
+    },
+    "katak_jepang": {
+        "look": 286,
+        "color": 0,
+        "name": "Katak Jepang"
+    },
+    "kuda_tanah": {
+        "look": 17,
+        "color": 5,
+        "name": "Kuda Tanah"
+    },
+    "ular_roh": {
+        "look": 133,
+        "color": 3,
+        "name": "Ular Roh"
+    },
+    "londo_agresif": {
+        "look": 659,
+        "color": 0,
+        "name": "Shinkoteki"
+    },
+    "hantu_cilik": {
+        "look": 167,
+        "color": 11,
+        "name": "Hantu Cilik"
+    },
+    "giant_zang_ze": {
+        "look": 185,
+        "color": 2,
+        "name": "Raksasa Zang Ze"
+    },
+    "tikus_sengit": {
+        "look": 199,
+        "color": 10,
+        "name": "Tikus Sengit"
+    },
+    "orang_utan": {
+        "look": 127,
+        "color": 12,
+        "name": "Orang Utan"
+    },
+    "wali_kelinci": {
+        "look": 131,
+        "color": 31,
+        "name": "Wali Kelinci"
+    },
+    "spirit_banteng_guard1": {
+        "look": 129,
+        "color": 11,
+        "name": "Banteng Iler"
+    },
+    "red_deer": {
+        "look": 190,
+        "color": 31,
+        "name": "Rusa Merah"
+    },
+    "kelelawar_tua": {
+        "look": 105,
+        "color": 10,
+        "name": "Kelelawar Tua"
+    },
+    "bee_in": {
+        "look": 242,
+        "color": 0,
+        "name": "Bee In"
+    },
+    "ayam_liar": {
+        "look": 196,
+        "color": 4,
+        "name": "Ayam Liar"
+    },
+    "hell_shadow": {
+        "look": 0,
+        "color": 0,
+        "name": "Hell Shadow"
+    },
+    "kelinci_peramal": {
+        "look": 131,
+        "color": 2,
+        "name": "Kelinci Peramal"
+    },
+    "kelinci_gila": {
+        "look": 21,
+        "color": 3,
+        "name": "Kelinci Gila"
+    },
+    "naga_lumpur": {
+        "look": 186,
+        "color": 3,
+        "name": "Naga Lumpur"
+    },
+    "babi_roh": {
+        "look": 139,
+        "color": 4,
+        "name": "Babi Roh"
+    },
+    "laba_laba_hitam": {
+        "look": 97,
+        "color": 10,
+        "name": "Laba-Laba Hitam"
+    },
+    "lobster_emas": {
+        "look": 168,
+        "color": 30,
+        "name": "Lobster Emas"
+    },
+    "anjing_petir": {
+        "look": 95,
+        "color": 30,
+        "name": "Anjing Petir"
+    },
+    "anjing_pembunuh": {
+        "look": 138,
+        "color": 20,
+        "name": "Anjing Pembunuh"
+    },
+    "harimau": {
+        "look": 29,
+        "color": 5,
+        "name": "Harimau"
+    },
+    "tengkorak_penyerang": {
+        "look": 30,
+        "color": 0,
+        "name": "Tengkorak Penyerang"
+    },
+    "keraunon": {
+        "look": 1023,
+        "color": 0,
+        "name": "Keraunon"
+    },
+    "raja_kelinci_lunar": {
+        "look": 131,
+        "color": 0,
+        "name": "Raja Kelinci Lunar"
+    }
+}

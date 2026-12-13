@@ -1,1 +1,1576 @@
-[{"rate":100000,"result":"wooden_shield","count":1,"ingredients":[{"item":"wooden_sword","amount":1},{"item":"wooden_sword","amount":1},{"item":"wooden_sword","amount":1}]},{"rate":50000,"result":"enigma_dish","count":1,"ingredients":[{"item":"rat_meat","amount":12},{"item":"snake_meat","amount":12},{"item":"pork","amount":12},{"item":"beef","amount":12},{"item":"tiger_meat","amount":12},{"item":"horseflesh","amount":12},{"item":"wolf_meat","amount":12}]},{"rate":20000,"result":"enigma_scroll","count":1,"ingredients":[{"item":"kematian_bangyin","amount":1},{"item":"mica","amount":2},{"item":"topaz","amount":2}]},{"rate":70000,"result":"topaz","count":1,"ingredients":[{"item":"obsidian","amount":1},{"item":"orange_stone","amount":1}]},{"rate":50000,"result":"burgundy_shield","count":1,"ingredients":[{"item":"wooden_shield","amount":1},{"item":"iron_sword","amount":1},{"item":"iron_saber","amount":1},{"item":"power_pike","amount":1},{"item":"war_hat","amount":1},{"item":"irama_laut","amount":1},{"item":"akik_stone","amount":1}]},{"rate":19999,"result":"iga_ninja_sword","count":1,"ingredients":[{"item":"racun_iga_ninja","amount":1},{"item":"simbol_iga_ninja","amount":1},{"item":"sepotong_tembaga","amount":1},{"item":"besi_naga_hitam","amount":1},{"item":"piaw_ninja","amount":1}]},{"rate":29999,"result":"tara_clothes","count":1,"ingredients":[{"item":"monkey_pelt","amount":1},{"item":"silver_fox_fur","amount":1},{"item":"invader_knife","amount":1}]},{"rate":29999,"result":"tara_dress","count":1,"ingredients":[{"item":"racoon_pelt","amount":1},{"item":"silver_fox_fur","amount":1},{"item":"invader_knife","amount":1}]},{"rate":100000,"result":"ilbon_knife_kabut","count":1,"ingredients":[{"item":"ilbon_knife","amount":1},{"item":"titik_ilbon","amount":1},{"item":"mica","amount":2}]},{"rate":100000,"result":"ilbon_knife_bintang","count":1,"ingredients":[{"item":"ilbon_knife_kabut","amount":1},{"item":"titik_ilbon","amount":1},{"item":"mica","amount":2}]},{"rate":100000,"result":"ilbon_knife_bulan","count":1,"ingredients":[{"item":"ilbon_knife_bintang","amount":1},{"item":"titik_ilbon","amount":1},{"item":"mica","amount":2}]},{"rate":100000,"result":"ilbon_knife_matahari","count":1,"ingredients":[{"item":"ilbon_knife_bulan","amount":1},{"item":"titik_ilbon","amount":1},{"item":"mica","amount":2}]},{"rate":45000,"result":"logam_api","count":1,"ingredients":[{"item":"essen_api","amount":1},{"item":"logam_karat","amount":1}]},{"rate":100000,"result":"batu_asap_diviner","count":1,"ingredients":[{"item":"bola_api_diviner","amount":1},{"item":"bola_cahaya_diviner","amount":1},{"item":"bola_asap_diviner","amount":1},{"item":"bola_sihir_diviner","amount":1}]},{"rate":25000,"result":"five_star_poison","count":1,"ingredients":[{"item":"son_poison","amount":1},{"item":"tae_poison","amount":1},{"item":"gon_poison","amount":1},{"item":"gun_poison","amount":1},{"item":"jin_poison","amount":1}]},{"rate":25000,"result":"barbarian_grass","count":1,"ingredients":[{"item":"star_grass","amount":1},{"item":"moon_grass","amount":1},{"item":"sun_grass","amount":1}]},{"rate":25000,"result":"oh_iron","count":1,"ingredients":[{"item":"craftsman_stone","amount":1},{"item":"pieces_of_iron_powder","amount":5}]},{"rate":25000,"result":"hyun_iron","count":1,"ingredients":[{"item":"oh_iron","amount":5},{"item":"mineral_stone","amount":1}]},{"rate":100000,"result":"jimat_path_api","count":1,"ingredients":[{"item":"batu_api_diviner","amount":1},{"item":"kayu_api_diviner","amount":1},{"item":"opal_stone","amount":1}]},{"rate":100000,"result":"jimat_path_asap","count":1,"ingredients":[{"item":"batu_asap_diviner","amount":1},{"item":"kayu_asap_diviner","amount":1},{"item":"opal_stone","amount":1}]},{"rate":100000,"result":"jimat_path_sihir","count":1,"ingredients":[{"item":"batu_sihir_diviner","amount":1},{"item":"kayu_sihir_diviner","amount":1},{"item":"opal_stone","amount":1}]},{"rate":100000,"result":"jimat_path_cahaya","count":1,"ingredients":[{"item":"batu_cahaya_diviner","amount":1},{"item":"kayu_cahaya_diviner","amount":1},{"item":"opal_stone","amount":1}]},{"rate":50000,"result":"opal_stone","count":1,"ingredients":[{"item":"mica","amount":1},{"item":"topaz","amount":1}]},{"rate":35000,"result":"iron_hat","count":1,"ingredients":[{"item":"iron_powder","amount":1},{"item":"pieces_of_iron_powder","amount":2},{"item":"piece_of_copper","amount":1}]},{"rate":25000,"result":"heart_hat","count":1,"ingredients":[{"item":"white_branch","amount":1},{"item":"piece_of_copper","amount":1}]},{"rate":15000,"result":"guard_hat","count":1,"ingredients":[{"item":"iron_hat","amount":1},{"item":"heart_hat","amount":1},{"item":"craftsman_stone","amount":2}]},{"rate":10000,"result":"protector_hat","count":1,"ingredients":[{"item":"guard_hat","amount":1},{"item":"oh_iron","amount":1},{"item":"five_star_poison","amount":1},{"item":"craftsman_stone","amount":1}]},{"rate":10000,"result":"heaven_hat","count":1,"ingredients":[{"item":"protector_hat","amount":1},{"item":"bull_horn","amount":1},{"item":"craftsman_bone","amount":1}]},{"rate":10000,"result":"dragon_hat","count":1,"ingredients":[{"item":"heaven_hat","amount":1},{"item":"craftsman_stone","amount":1},{"item":"oh_iron","amount":1},{"item":"five_star_poison","amount":1}]},{"rate":15000,"result":"thunder_javelin","count":1,"ingredients":[{"item":"iron_powder","amount":5},{"item":"pieces_of_iron_powder","amount":1},{"item":"wooden_stick","amount":1},{"item":"black_mica","amount":1}]},{"rate":15000,"result":"mist_electra","count":1,"ingredients":[{"item":"electra","amount":1},{"item":"five_star_poison","amount":1},{"item":"barbarian_grass","amount":1},{"item":"thousand_years_twigs","amount":1},{"item":"craftsman_stone","amount":1}]},{"rate":15000,"result":"elektra_bintang_kabut","count":1,"ingredients":[{"item":"mist_electra","amount":1},{"item":"craftsman_stone","amount":1},{"item":"oh_iron","amount":1},{"item":"thousand_years_twigs","amount":1},{"item":"barbarian_grass","amount":1},{"item":"five_star_poison","amount":1}]},{"rate":35000,"result":"tung_glove","count":1,"ingredients":[{"item":"pieces_of_iron_powder","amount":2},{"item":"piece_of_copper","amount":1}]},{"rate":30000,"result":"heart_glove","count":1,"ingredients":[{"item":"quartz","amount":1},{"item":"piece_of_copper","amount":1}]},{"rate":25000,"result":"guard_glove","count":1,"ingredients":[{"item":"tung_glove","amount":1},{"item":"heart_glove","amount":1},{"item":"craftsman_stone","amount":1}]},{"rate":15000,"result":"lotus_glove","count":1,"ingredients":[{"item":"guard_glove","amount":1},{"item":"five_star_poison","amount":1},{"item":"oh_iron","amount":1},{"item":"craftsman_stone","amount":1}]},{"rate":10000,"result":"heaven_glove","count":1,"ingredients":[{"item":"lotus_glove","amount":1},{"item":"oh_iron","amount":1},{"item":"barbarian_grass","amount":1},{"item":"five_star_poison","amount":1},{"item":"old_pine_twigs","amount":1},{"item":"black_mica","amount":1}]},{"rate":10000,"result":"dragon_glove","count":1,"ingredients":[{"item":"heaven_glove","amount":1},{"item":"black_mica","amount":1},{"item":"oh_iron","amount":2},{"item":"eagle_feather","amount":1}]},{"rate":15000,"result":"set_stick","count":1,"ingredients":[{"item":"iron_powder","amount":5},{"item":"pieces_of_iron_powder","amount":2},{"item":"wooden_stick","amount":1},{"item":"rattlesnake_tail","amount":1},{"item":"quartz","amount":1},{"item":"craftsman_stone","amount":1}]},{"rate":15000,"result":"mist_spiky_dagger","count":1,"ingredients":[{"item":"spiky_dagger","amount":1},{"item":"five_star_poison","amount":1},{"item":"barbarian_grass","amount":1},{"item":"thousand_years_twigs","amount":1},{"item":"craftsman_stone","amount":1}]},{"rate":15000,"result":"senjata_taring_kabut","count":1,"ingredients":[{"item":"mist_spiky_dagger","amount":1},{"item":"craftsman_stone","amount":1},{"item":"oh_iron","amount":1},{"item":"thousand_years_twigs","amount":1},{"item":"barbarian_grass","amount":1},{"item":"five_star_poison","amount":1}]},{"rate":35000,"result":"night_bracelet","count":1,"ingredients":[{"item":"iron_powder","amount":2},{"item":"piece_of_copper","amount":1}]},{"rate":30000,"result":"time_bracelet","count":1,"ingredients":[{"item":"black_mica","amount":1},{"item":"piece_of_copper","amount":1}]},{"rate":25000,"result":"protector_bracelet","count":1,"ingredients":[{"item":"night_bracelet","amount":1},{"item":"time_bracelet","amount":1},{"item":"craftsman_stone","amount":1}]},{"rate":15000,"result":"mighty_bracelet","count":1,"ingredients":[{"item":"protector_bracelet","amount":1},{"item":"five_star_poison","amount":1},{"item":"oh_iron","amount":1},{"item":"craftsman_stone","amount":1}]},{"rate":10000,"result":"heaven_bracelet","count":1,"ingredients":[{"item":"mighty_bracelet","amount":1},{"item":"old_pine_twigs","amount":1},{"item":"barbarian_grass","amount":1},{"item":"five_star_poison","amount":1},{"item":"oh_iron","amount":1},{"item":"hard_stone","amount":1}]},{"rate":10000,"result":"dragon_bracelet","count":1,"ingredients":[{"item":"heaven_bracelet","amount":1},{"item":"hard_stone","amount":1},{"item":"oh_iron","amount":2},{"item":"eagle_feather","amount":1}]},{"rate":15000,"result":"magical_dragon_staff","count":1,"ingredients":[{"item":"iron_powder","amount":5},{"item":"pieces_of_iron_powder","amount":2},{"item":"wooden_stick","amount":1},{"item":"bees","amount":1},{"item":"obsolete_metal_fox","amount":1},{"item":"craftsman_stone","amount":1}]},{"rate":15000,"result":"mist_star_staff","count":1,"ingredients":[{"item":"star_staff","amount":1},{"item":"five_star_poison","amount":1},{"item":"barbarian_grass","amount":1},{"item":"thousand_years_twigs","amount":1},{"item":"quartz","amount":1}]},{"rate":15000,"result":"tongkat_naga_kabut","count":1,"ingredients":[{"item":"mist_star_staff","amount":1},{"item":"craftsman_stone","amount":1},{"item":"oh_iron","amount":1},{"item":"thousand_years_twigs","amount":1},{"item":"barbarian_grass","amount":1},{"item":"five_star_poison","amount":1}]},{"rate":35000,"result":"tiger_ring","count":1,"ingredients":[{"item":"pieces_of_iron_powder","amount":1},{"item":"iron_powder","amount":1},{"item":"piece_of_copper","amount":1}]},{"rate":30000,"result":"animal_ring","count":1,"ingredients":[{"item":"hard_stone","amount":1},{"item":"piece_of_copper","amount":1}]},{"rate":25000,"result":"silver_jewel_ring","count":1,"ingredients":[{"item":"tiger_ring","amount":1},{"item":"animal_ring","amount":1},{"item":"craftsman_stone","amount":1}]},{"rate":15000,"result":"pure_gold_ring","count":1,"ingredients":[{"item":"silver_jewel_ring","amount":1},{"item":"five_star_poison","amount":1},{"item":"oh_iron","amount":1},{"item":"craftsman_stone","amount":1}]},{"rate":10000,"result":"heaven_ring","count":1,"ingredients":[{"item":"pure_gold_ring","amount":1},{"item":"old_pine_twigs","amount":1},{"item":"barbarian_grass","amount":1},{"item":"five_star_poison","amount":1},{"item":"oh_iron","amount":1},{"item":"quartz","amount":1}]},{"rate":10000,"result":"dragon_ring","count":1,"ingredients":[{"item":"heaven_ring","amount":1},{"item":"quartz","amount":1},{"item":"oh_iron","amount":2},{"item":"eagle_feather","amount":1}]},{"rate":15000,"result":"snow_spear","count":1,"ingredients":[{"item":"iron_powder","amount":5},{"item":"pieces_of_iron_powder","amount":2},{"item":"wooden_stick","amount":1},{"item":"craftsman_stone","amount":1}]},{"rate":15000,"result":"mist_titan_spear","count":1,"ingredients":[{"item":"titan_spear","amount":1},{"item":"five_star_poison","amount":1},{"item":"barbarian_grass","amount":1},{"item":"thousand_years_twigs","amount":1},{"item":"quartz","amount":1}]},{"rate":15000,"result":"tombak_dewa_titan","count":1,"ingredients":[{"item":"mist_titan_spear","amount":1},{"item":"craftsman_stone","amount":1},{"item":"oh_iron","amount":1},{"item":"thousand_years_twigs","amount":1},{"item":"barbarian_grass","amount":1},{"item":"five_star_poison","amount":1}]},{"rate":35000,"result":"ye_scarf","count":1,"ingredients":[{"item":"pieces_of_iron_powder","amount":1},{"item":"piece_of_copper","amount":1}]},{"rate":30000,"result":"bi_scarf","count":1,"ingredients":[{"item":"mineral_stone","amount":1},{"item":"piece_of_copper","amount":1}]},{"rate":25000,"result":"senji_scarf","count":1,"ingredients":[{"item":"ye_scarf","amount":1},{"item":"bi_scarf","amount":1},{"item":"craftsman_stone","amount":1}]},{"rate":15000,"result":"ryu_scarf","count":1,"ingredients":[{"item":"senji_scarf","amount":1},{"item":"five_star_poison","amount":1},{"item":"oh_iron","amount":1},{"item":"craftsman_stone","amount":1}]},{"rate":10000,"result":"heaven_scarf","count":1,"ingredients":[{"item":"ryu_scarf","amount":1},{"item":"old_pine_twigs","amount":1},{"item":"mineral_stone","amount":1},{"item":"barbarian_grass","amount":1},{"item":"five_star_poison","amount":1},{"item":"oh_iron","amount":1}]},{"rate":10000,"result":"dragon_scarf","count":1,"ingredients":[{"item":"heaven_scarf","amount":1},{"item":"mineral_stone","amount":1},{"item":"oh_iron","amount":2},{"item":"eagle_feather","amount":1}]},{"rate":15000,"result":"fan_of_wind","count":1,"ingredients":[{"item":"iron_powder","amount":5},{"item":"pieces_of_iron_powder","amount":2},{"item":"craftsman_stone","amount":1},{"item":"hard_stone","amount":1},{"item":"quartz","amount":1},{"item":"mineral_stone","amount":1}]},{"rate":15000,"result":"fan_of_god","count":1,"ingredients":[{"item":"fan_of_wind","amount":1},{"item":"bamboo_twigs","amount":1},{"item":"old_pine_twigs","amount":1},{"item":"hard_stone","amount":1},{"item":"craftsman_stone","amount":1}]},{"rate":5000,"result":"fan_of_heaven","count":1,"ingredients":[{"item":"fan_of_god","amount":1},{"item":"barbarian_grass","amount":1},{"item":"hyun_iron","amount":1}]},{"rate":5000,"result":"crescent_moon_blade","count":1,"ingredients":[{"item":"iron_powder","amount":5},{"item":"pieces_of_iron_powder","amount":2},{"item":"shiny_stone","amount":1},{"item":"black_mica","amount":1}]},{"rate":5000,"result":"holy_sword","count":1,"ingredients":[{"item":"craftsman_stone","amount":5},{"item":"pieces_of_iron_powder","amount":2},{"item":"shiny_stone","amount":1},{"item":"black_mica","amount":1}]},{"rate":5000,"result":"god_of_light_spear","count":1,"ingredients":[{"item":"iron_powder","amount":5},{"item":"pieces_of_iron_powder","amount":2},{"item":"wooden_stick","amount":1},{"item":"hyun_iron","amount":1},{"item":"five_star_poison","amount":1},{"item":"barbarian_grass","amount":1},{"item":"craftsman_stone","amount":1}]},{"rate":15000,"result":"spear_of_stealth","count":1,"ingredients":[{"item":"thunder_javelin","amount":1},{"item":"snow_spear","amount":1},{"item":"five_star_poison","amount":1},{"item":"red_twigs","amount":1}]},{"rate":15000,"result":"darkness_rod","count":1,"ingredients":[{"item":"mist_titan_spear","amount":1},{"item":"five_star_poison","amount":1},{"item":"barbarian_grass","amount":1},{"item":"thousand_years_twigs","amount":1},{"item":"hyun_iron","amount":1},{"item":"craftsman_stone","amount":1}]}]
+[
+    {
+        "rate": 100000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "wooden_sword"
+            },
+            {
+                "amount": 1,
+                "item": "wooden_sword"
+            },
+            {
+                "amount": 1,
+                "item": "wooden_sword"
+            }
+        ],
+        "result": "wooden_shield"
+    },
+    {
+        "rate": 50000,
+        "ingredients": [
+            {
+                "amount": 12,
+                "item": "rat_meat"
+            },
+            {
+                "amount": 12,
+                "item": "snake_meat"
+            },
+            {
+                "amount": 12,
+                "item": "pork"
+            },
+            {
+                "amount": 12,
+                "item": "beef"
+            },
+            {
+                "amount": 12,
+                "item": "tiger_meat"
+            },
+            {
+                "amount": 12,
+                "item": "horseflesh"
+            },
+            {
+                "amount": 12,
+                "item": "wolf_meat"
+            }
+        ],
+        "result": "enigma_dish"
+    },
+    {
+        "rate": 20000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "kematian_bangyin"
+            },
+            {
+                "amount": 2,
+                "item": "mica"
+            },
+            {
+                "amount": 2,
+                "item": "topaz"
+            }
+        ],
+        "result": "enigma_scroll"
+    },
+    {
+        "rate": 70000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "obsidian"
+            },
+            {
+                "amount": 1,
+                "item": "orange_stone"
+            }
+        ],
+        "result": "topaz"
+    },
+    {
+        "rate": 50000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "wooden_shield"
+            },
+            {
+                "amount": 1,
+                "item": "iron_sword"
+            },
+            {
+                "amount": 1,
+                "item": "iron_saber"
+            },
+            {
+                "amount": 1,
+                "item": "power_pike"
+            },
+            {
+                "amount": 1,
+                "item": "war_hat"
+            },
+            {
+                "amount": 1,
+                "item": "irama_laut"
+            },
+            {
+                "amount": 1,
+                "item": "akik_stone"
+            }
+        ],
+        "result": "burgundy_shield"
+    },
+    {
+        "rate": 19999,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "racun_iga_ninja"
+            },
+            {
+                "amount": 1,
+                "item": "simbol_iga_ninja"
+            },
+            {
+                "amount": 1,
+                "item": "sepotong_tembaga"
+            },
+            {
+                "amount": 1,
+                "item": "besi_naga_hitam"
+            },
+            {
+                "amount": 1,
+                "item": "piaw_ninja"
+            }
+        ],
+        "result": "iga_ninja_sword"
+    },
+    {
+        "rate": 29999,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "monkey_pelt"
+            },
+            {
+                "amount": 1,
+                "item": "silver_fox_fur"
+            },
+            {
+                "amount": 1,
+                "item": "invader_knife"
+            }
+        ],
+        "result": "tara_clothes"
+    },
+    {
+        "rate": 29999,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "racoon_pelt"
+            },
+            {
+                "amount": 1,
+                "item": "silver_fox_fur"
+            },
+            {
+                "amount": 1,
+                "item": "invader_knife"
+            }
+        ],
+        "result": "tara_dress"
+    },
+    {
+        "rate": 100000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "ilbon_knife"
+            },
+            {
+                "amount": 1,
+                "item": "titik_ilbon"
+            },
+            {
+                "amount": 2,
+                "item": "mica"
+            }
+        ],
+        "result": "ilbon_knife_kabut"
+    },
+    {
+        "rate": 100000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "ilbon_knife_kabut"
+            },
+            {
+                "amount": 1,
+                "item": "titik_ilbon"
+            },
+            {
+                "amount": 2,
+                "item": "mica"
+            }
+        ],
+        "result": "ilbon_knife_bintang"
+    },
+    {
+        "rate": 100000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "ilbon_knife_bintang"
+            },
+            {
+                "amount": 1,
+                "item": "titik_ilbon"
+            },
+            {
+                "amount": 2,
+                "item": "mica"
+            }
+        ],
+        "result": "ilbon_knife_bulan"
+    },
+    {
+        "rate": 100000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "ilbon_knife_bulan"
+            },
+            {
+                "amount": 1,
+                "item": "titik_ilbon"
+            },
+            {
+                "amount": 2,
+                "item": "mica"
+            }
+        ],
+        "result": "ilbon_knife_matahari"
+    },
+    {
+        "rate": 45000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "essen_api"
+            },
+            {
+                "amount": 1,
+                "item": "logam_karat"
+            }
+        ],
+        "result": "logam_api"
+    },
+    {
+        "rate": 100000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "bola_api_diviner"
+            },
+            {
+                "amount": 1,
+                "item": "bola_cahaya_diviner"
+            },
+            {
+                "amount": 1,
+                "item": "bola_asap_diviner"
+            },
+            {
+                "amount": 1,
+                "item": "bola_sihir_diviner"
+            }
+        ],
+        "result": "batu_asap_diviner"
+    },
+    {
+        "rate": 25000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "son_poison"
+            },
+            {
+                "amount": 1,
+                "item": "tae_poison"
+            },
+            {
+                "amount": 1,
+                "item": "gon_poison"
+            },
+            {
+                "amount": 1,
+                "item": "gun_poison"
+            },
+            {
+                "amount": 1,
+                "item": "jin_poison"
+            }
+        ],
+        "result": "five_star_poison"
+    },
+    {
+        "rate": 25000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "star_grass"
+            },
+            {
+                "amount": 1,
+                "item": "moon_grass"
+            },
+            {
+                "amount": 1,
+                "item": "sun_grass"
+            }
+        ],
+        "result": "barbarian_grass"
+    },
+    {
+        "rate": 25000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            },
+            {
+                "amount": 5,
+                "item": "pieces_of_iron_powder"
+            }
+        ],
+        "result": "oh_iron"
+    },
+    {
+        "rate": 25000,
+        "ingredients": [
+            {
+                "amount": 5,
+                "item": "oh_iron"
+            },
+            {
+                "amount": 1,
+                "item": "mineral_stone"
+            }
+        ],
+        "result": "hyun_iron"
+    },
+    {
+        "rate": 100000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "batu_api_diviner"
+            },
+            {
+                "amount": 1,
+                "item": "kayu_api_diviner"
+            },
+            {
+                "amount": 1,
+                "item": "opal_stone"
+            }
+        ],
+        "result": "jimat_path_api"
+    },
+    {
+        "rate": 100000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "batu_asap_diviner"
+            },
+            {
+                "amount": 1,
+                "item": "kayu_asap_diviner"
+            },
+            {
+                "amount": 1,
+                "item": "opal_stone"
+            }
+        ],
+        "result": "jimat_path_asap"
+    },
+    {
+        "rate": 100000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "batu_sihir_diviner"
+            },
+            {
+                "amount": 1,
+                "item": "kayu_sihir_diviner"
+            },
+            {
+                "amount": 1,
+                "item": "opal_stone"
+            }
+        ],
+        "result": "jimat_path_sihir"
+    },
+    {
+        "rate": 100000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "batu_cahaya_diviner"
+            },
+            {
+                "amount": 1,
+                "item": "kayu_cahaya_diviner"
+            },
+            {
+                "amount": 1,
+                "item": "opal_stone"
+            }
+        ],
+        "result": "jimat_path_cahaya"
+    },
+    {
+        "rate": 50000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "mica"
+            },
+            {
+                "amount": 1,
+                "item": "topaz"
+            }
+        ],
+        "result": "opal_stone"
+    },
+    {
+        "rate": 35000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "iron_powder"
+            },
+            {
+                "amount": 2,
+                "item": "pieces_of_iron_powder"
+            },
+            {
+                "amount": 1,
+                "item": "piece_of_copper"
+            }
+        ],
+        "result": "iron_hat"
+    },
+    {
+        "rate": 30000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "white_branch"
+            },
+            {
+                "amount": 1,
+                "item": "piece_of_copper"
+            }
+        ],
+        "result": "heart_hat"
+    },
+    {
+        "rate": 25000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "iron_hat"
+            },
+            {
+                "amount": 1,
+                "item": "heart_hat"
+            },
+            {
+                "amount": 2,
+                "item": "craftsman_stone"
+            }
+        ],
+        "result": "guard_hat"
+    },
+    {
+        "rate": 15000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "guard_hat"
+            },
+            {
+                "amount": 1,
+                "item": "oh_iron"
+            },
+            {
+                "amount": 1,
+                "item": "five_star_poison"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            }
+        ],
+        "result": "protector_hat"
+    },
+    {
+        "rate": 10000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "protector_hat"
+            },
+            {
+                "amount": 1,
+                "item": "bull_horn"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_bone"
+            }
+        ],
+        "result": "heaven_hat"
+    },
+    {
+        "rate": 10000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "heaven_hat"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            },
+            {
+                "amount": 1,
+                "item": "oh_iron"
+            },
+            {
+                "amount": 1,
+                "item": "five_star_poison"
+            }
+        ],
+        "result": "dragon_hat"
+    },
+    {
+        "rate": 15000,
+        "ingredients": [
+            {
+                "amount": 5,
+                "item": "iron_powder"
+            },
+            {
+                "amount": 1,
+                "item": "pieces_of_iron_powder"
+            },
+            {
+                "amount": 1,
+                "item": "wooden_stick"
+            },
+            {
+                "amount": 1,
+                "item": "black_mica"
+            }
+        ],
+        "result": "thunder_javelin"
+    },
+    {
+        "rate": 15000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "electra"
+            },
+            {
+                "amount": 1,
+                "item": "five_star_poison"
+            },
+            {
+                "amount": 1,
+                "item": "barbarian_grass"
+            },
+            {
+                "amount": 1,
+                "item": "thousand_years_twigs"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            }
+        ],
+        "result": "mist_electra"
+    },
+    {
+        "rate": 15000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "mist_electra"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            },
+            {
+                "amount": 1,
+                "item": "oh_iron"
+            },
+            {
+                "amount": 1,
+                "item": "thousand_years_twigs"
+            },
+            {
+                "amount": 1,
+                "item": "barbarian_grass"
+            },
+            {
+                "amount": 1,
+                "item": "five_star_poison"
+            }
+        ],
+        "result": "elektra_bintang_kabut"
+    },
+    {
+        "rate": 35000,
+        "ingredients": [
+            {
+                "amount": 2,
+                "item": "pieces_of_iron_powder"
+            },
+            {
+                "amount": 1,
+                "item": "piece_of_copper"
+            }
+        ],
+        "result": "tung_glove"
+    },
+    {
+        "rate": 30000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "quartz"
+            },
+            {
+                "amount": 1,
+                "item": "piece_of_copper"
+            }
+        ],
+        "result": "heart_glove"
+    },
+    {
+        "rate": 25000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "tung_glove"
+            },
+            {
+                "amount": 1,
+                "item": "heart_glove"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            }
+        ],
+        "result": "guard_glove"
+    },
+    {
+        "rate": 15000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "guard_glove"
+            },
+            {
+                "amount": 1,
+                "item": "five_star_poison"
+            },
+            {
+                "amount": 1,
+                "item": "oh_iron"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            }
+        ],
+        "result": "lotus_glove"
+    },
+    {
+        "rate": 10000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "lotus_glove"
+            },
+            {
+                "amount": 1,
+                "item": "oh_iron"
+            },
+            {
+                "amount": 1,
+                "item": "barbarian_grass"
+            },
+            {
+                "amount": 1,
+                "item": "five_star_poison"
+            },
+            {
+                "amount": 1,
+                "item": "old_pine_twigs"
+            },
+            {
+                "amount": 1,
+                "item": "black_mica"
+            }
+        ],
+        "result": "heaven_glove"
+    },
+    {
+        "rate": 10000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "heaven_glove"
+            },
+            {
+                "amount": 1,
+                "item": "black_mica"
+            },
+            {
+                "amount": 2,
+                "item": "oh_iron"
+            },
+            {
+                "amount": 1,
+                "item": "eagle_feather"
+            }
+        ],
+        "result": "dragon_glove"
+    },
+    {
+        "rate": 15000,
+        "ingredients": [
+            {
+                "amount": 5,
+                "item": "iron_powder"
+            },
+            {
+                "amount": 2,
+                "item": "pieces_of_iron_powder"
+            },
+            {
+                "amount": 1,
+                "item": "wooden_stick"
+            },
+            {
+                "amount": 1,
+                "item": "rattlesnake_tail"
+            },
+            {
+                "amount": 1,
+                "item": "quartz"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            }
+        ],
+        "result": "set_stick"
+    },
+    {
+        "rate": 15000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "spiky_dagger"
+            },
+            {
+                "amount": 1,
+                "item": "five_star_poison"
+            },
+            {
+                "amount": 1,
+                "item": "barbarian_grass"
+            },
+            {
+                "amount": 1,
+                "item": "thousand_years_twigs"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            }
+        ],
+        "result": "mist_spiky_dagger"
+    },
+    {
+        "rate": 15000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "mist_spiky_dagger"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            },
+            {
+                "amount": 1,
+                "item": "oh_iron"
+            },
+            {
+                "amount": 1,
+                "item": "thousand_years_twigs"
+            },
+            {
+                "amount": 1,
+                "item": "barbarian_grass"
+            },
+            {
+                "amount": 1,
+                "item": "five_star_poison"
+            }
+        ],
+        "result": "senjata_taring_kabut"
+    },
+    {
+        "rate": 35000,
+        "ingredients": [
+            {
+                "amount": 2,
+                "item": "iron_powder"
+            },
+            {
+                "amount": 1,
+                "item": "piece_of_copper"
+            }
+        ],
+        "result": "night_bracelet"
+    },
+    {
+        "rate": 30000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "black_mica"
+            },
+            {
+                "amount": 1,
+                "item": "piece_of_copper"
+            }
+        ],
+        "result": "time_bracelet"
+    },
+    {
+        "rate": 25000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "night_bracelet"
+            },
+            {
+                "amount": 1,
+                "item": "time_bracelet"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            }
+        ],
+        "result": "protector_bracelet"
+    },
+    {
+        "rate": 15000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "protector_bracelet"
+            },
+            {
+                "amount": 1,
+                "item": "five_star_poison"
+            },
+            {
+                "amount": 1,
+                "item": "oh_iron"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            }
+        ],
+        "result": "mighty_bracelet"
+    },
+    {
+        "rate": 10000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "mighty_bracelet"
+            },
+            {
+                "amount": 1,
+                "item": "old_pine_twigs"
+            },
+            {
+                "amount": 1,
+                "item": "barbarian_grass"
+            },
+            {
+                "amount": 1,
+                "item": "five_star_poison"
+            },
+            {
+                "amount": 1,
+                "item": "oh_iron"
+            },
+            {
+                "amount": 1,
+                "item": "hard_stone"
+            }
+        ],
+        "result": "heaven_bracelet"
+    },
+    {
+        "rate": 10000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "heaven_bracelet"
+            },
+            {
+                "amount": 1,
+                "item": "hard_stone"
+            },
+            {
+                "amount": 2,
+                "item": "oh_iron"
+            },
+            {
+                "amount": 1,
+                "item": "eagle_feather"
+            }
+        ],
+        "result": "dragon_bracelet"
+    },
+    {
+        "rate": 15000,
+        "ingredients": [
+            {
+                "amount": 5,
+                "item": "iron_powder"
+            },
+            {
+                "amount": 2,
+                "item": "pieces_of_iron_powder"
+            },
+            {
+                "amount": 1,
+                "item": "wooden_stick"
+            },
+            {
+                "amount": 1,
+                "item": "bees"
+            },
+            {
+                "amount": 1,
+                "item": "obsolete_metal_fox"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            }
+        ],
+        "result": "magical_dragon_staff"
+    },
+    {
+        "rate": 15000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "star_staff"
+            },
+            {
+                "amount": 1,
+                "item": "five_star_poison"
+            },
+            {
+                "amount": 1,
+                "item": "barbarian_grass"
+            },
+            {
+                "amount": 1,
+                "item": "thousand_years_twigs"
+            },
+            {
+                "amount": 1,
+                "item": "quartz"
+            }
+        ],
+        "result": "mist_star_staff"
+    },
+    {
+        "rate": 15000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "mist_star_staff"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            },
+            {
+                "amount": 1,
+                "item": "oh_iron"
+            },
+            {
+                "amount": 1,
+                "item": "thousand_years_twigs"
+            },
+            {
+                "amount": 1,
+                "item": "barbarian_grass"
+            },
+            {
+                "amount": 1,
+                "item": "five_star_poison"
+            }
+        ],
+        "result": "tongkat_naga_kabut"
+    },
+    {
+        "rate": 35000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "pieces_of_iron_powder"
+            },
+            {
+                "amount": 1,
+                "item": "iron_powder"
+            },
+            {
+                "amount": 1,
+                "item": "piece_of_copper"
+            }
+        ],
+        "result": "tiger_ring"
+    },
+    {
+        "rate": 30000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "hard_stone"
+            },
+            {
+                "amount": 1,
+                "item": "piece_of_copper"
+            }
+        ],
+        "result": "animal_ring"
+    },
+    {
+        "rate": 25000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "tiger_ring"
+            },
+            {
+                "amount": 1,
+                "item": "animal_ring"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            }
+        ],
+        "result": "silver_jewel_ring"
+    },
+    {
+        "rate": 15000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "silver_jewel_ring"
+            },
+            {
+                "amount": 1,
+                "item": "five_star_poison"
+            },
+            {
+                "amount": 1,
+                "item": "oh_iron"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            }
+        ],
+        "result": "pure_gold_ring"
+    },
+    {
+        "rate": 10000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "pure_gold_ring"
+            },
+            {
+                "amount": 1,
+                "item": "old_pine_twigs"
+            },
+            {
+                "amount": 1,
+                "item": "barbarian_grass"
+            },
+            {
+                "amount": 1,
+                "item": "five_star_poison"
+            },
+            {
+                "amount": 1,
+                "item": "oh_iron"
+            },
+            {
+                "amount": 1,
+                "item": "quartz"
+            }
+        ],
+        "result": "heaven_ring"
+    },
+    {
+        "rate": 10000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "heaven_ring"
+            },
+            {
+                "amount": 1,
+                "item": "quartz"
+            },
+            {
+                "amount": 2,
+                "item": "oh_iron"
+            },
+            {
+                "amount": 1,
+                "item": "eagle_feather"
+            }
+        ],
+        "result": "dragon_ring"
+    },
+    {
+        "rate": 15000,
+        "ingredients": [
+            {
+                "amount": 5,
+                "item": "iron_powder"
+            },
+            {
+                "amount": 2,
+                "item": "pieces_of_iron_powder"
+            },
+            {
+                "amount": 1,
+                "item": "wooden_stick"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            }
+        ],
+        "result": "snow_spear"
+    },
+    {
+        "rate": 15000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "titan_spear"
+            },
+            {
+                "amount": 1,
+                "item": "five_star_poison"
+            },
+            {
+                "amount": 1,
+                "item": "barbarian_grass"
+            },
+            {
+                "amount": 1,
+                "item": "thousand_years_twigs"
+            },
+            {
+                "amount": 1,
+                "item": "quartz"
+            }
+        ],
+        "result": "mist_titan_spear"
+    },
+    {
+        "rate": 15000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "mist_titan_spear"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            },
+            {
+                "amount": 1,
+                "item": "oh_iron"
+            },
+            {
+                "amount": 1,
+                "item": "thousand_years_twigs"
+            },
+            {
+                "amount": 1,
+                "item": "barbarian_grass"
+            },
+            {
+                "amount": 1,
+                "item": "five_star_poison"
+            }
+        ],
+        "result": "tombak_dewa_titan"
+    },
+    {
+        "rate": 35000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "pieces_of_iron_powder"
+            },
+            {
+                "amount": 1,
+                "item": "piece_of_copper"
+            }
+        ],
+        "result": "ye_scarf"
+    },
+    {
+        "rate": 30000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "mineral_stone"
+            },
+            {
+                "amount": 1,
+                "item": "piece_of_copper"
+            }
+        ],
+        "result": "bi_scarf"
+    },
+    {
+        "rate": 25000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "ye_scarf"
+            },
+            {
+                "amount": 1,
+                "item": "bi_scarf"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            }
+        ],
+        "result": "senji_scarf"
+    },
+    {
+        "rate": 15000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "senji_scarf"
+            },
+            {
+                "amount": 1,
+                "item": "five_star_poison"
+            },
+            {
+                "amount": 1,
+                "item": "oh_iron"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            }
+        ],
+        "result": "ryu_scarf"
+    },
+    {
+        "rate": 10000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "ryu_scarf"
+            },
+            {
+                "amount": 1,
+                "item": "old_pine_twigs"
+            },
+            {
+                "amount": 1,
+                "item": "mineral_stone"
+            },
+            {
+                "amount": 1,
+                "item": "barbarian_grass"
+            },
+            {
+                "amount": 1,
+                "item": "five_star_poison"
+            },
+            {
+                "amount": 1,
+                "item": "oh_iron"
+            }
+        ],
+        "result": "heaven_scarf"
+    },
+    {
+        "rate": 10000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "heaven_scarf"
+            },
+            {
+                "amount": 1,
+                "item": "mineral_stone"
+            },
+            {
+                "amount": 2,
+                "item": "oh_iron"
+            },
+            {
+                "amount": 1,
+                "item": "eagle_feather"
+            }
+        ],
+        "result": "dragon_scarf"
+    },
+    {
+        "rate": 15000,
+        "ingredients": [
+            {
+                "amount": 5,
+                "item": "iron_powder"
+            },
+            {
+                "amount": 2,
+                "item": "pieces_of_iron_powder"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            },
+            {
+                "amount": 1,
+                "item": "hard_stone"
+            },
+            {
+                "amount": 1,
+                "item": "quartz"
+            },
+            {
+                "amount": 1,
+                "item": "mineral_stone"
+            }
+        ],
+        "result": "fan_of_wind"
+    },
+    {
+        "rate": 15000,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "fan_of_wind"
+            },
+            {
+                "amount": 1,
+                "item": "bamboo_twigs"
+            },
+            {
+                "amount": 1,
+                "item": "old_pine_twigs"
+            },
+            {
+                "amount": 1,
+                "item": "hard_stone"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            }
+        ],
+        "result": "fan_of_god"
+    },
+    {
+        "rate": 4999,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "fan_of_god"
+            },
+            {
+                "amount": 1,
+                "item": "barbarian_grass"
+            },
+            {
+                "amount": 1,
+                "item": "hyun_iron"
+            }
+        ],
+        "result": "fan_of_heaven"
+    },
+    {
+        "rate": 999,
+        "ingredients": [
+            {
+                "amount": 5,
+                "item": "iron_powder"
+            },
+            {
+                "amount": 2,
+                "item": "pieces_of_iron_powder"
+            },
+            {
+                "amount": 1,
+                "item": "shiny_stone"
+            },
+            {
+                "amount": 1,
+                "item": "black_mica"
+            }
+        ],
+        "result": "crescent_moon_blade"
+    },
+    {
+        "rate": 999,
+        "ingredients": [
+            {
+                "amount": 5,
+                "item": "craftsman_stone"
+            },
+            {
+                "amount": 2,
+                "item": "pieces_of_iron_powder"
+            },
+            {
+                "amount": 1,
+                "item": "shiny_stone"
+            },
+            {
+                "amount": 1,
+                "item": "black_mica"
+            }
+        ],
+        "result": "holy_sword"
+    },
+    {
+        "rate": 999,
+        "ingredients": [
+            {
+                "amount": 5,
+                "item": "iron_powder"
+            },
+            {
+                "amount": 2,
+                "item": "pieces_of_iron_powder"
+            },
+            {
+                "amount": 1,
+                "item": "wooden_stick"
+            },
+            {
+                "amount": 1,
+                "item": "hyun_iron"
+            },
+            {
+                "amount": 1,
+                "item": "five_star_poison"
+            },
+            {
+                "amount": 1,
+                "item": "barbarian_grass"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            }
+        ],
+        "result": "god_of_light_spear"
+    },
+    {
+        "rate": 14999,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "thunder_javelin"
+            },
+            {
+                "amount": 1,
+                "item": "snow_spear"
+            },
+            {
+                "amount": 1,
+                "item": "five_star_poison"
+            },
+            {
+                "amount": 1,
+                "item": "red_twigs"
+            }
+        ],
+        "result": "spear_of_stealth"
+    },
+    {
+        "rate": 14999,
+        "ingredients": [
+            {
+                "amount": 1,
+                "item": "mist_titan_spear"
+            },
+            {
+                "amount": 1,
+                "item": "five_star_poison"
+            },
+            {
+                "amount": 1,
+                "item": "barbarian_grass"
+            },
+            {
+                "amount": 1,
+                "item": "thousand_years_twigs"
+            },
+            {
+                "amount": 1,
+                "item": "hyun_iron"
+            },
+            {
+                "amount": 1,
+                "item": "craftsman_stone"
+            }
+        ],
+        "result": "darkness_rod"
+    }
+]

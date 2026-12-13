@@ -1,50 +1,47 @@
-# Nexia Classic Website
+# Nexia Classic — Website Live
 
-Source website [Nexia Classic](https://www.nexiaclassic.com/), disalin dari folder kerja `website_nexiaclassic` pada 13 Desember 2026.
+Salinan berkas yang terpasang di [nexiaclassic.com](https://nexiaclassic.com/), diambil dari `/var/www/html/` melalui SFTP pada 13 Desember 2026. Berkas dicocokkan dengan checksum SHA-256 dari VPS. HTML, CSS, JavaScript, dan halaman Wiki juga dibandingkan dengan respons HTTPS situs live.
 
-## Isi repository
+## Struktur website
 
-- `index.html`, `main.js`, `style.css`: halaman utama.
-- `assets/`: gambar, sprite, ikon, animasi, dan stylesheet website.
-- `wiki/`: halaman Wiki, source HTML/JavaScript, data publik, gambar peta, serta tools pembangunnya. Petunjuk rinci ada di [wiki/README.md](wiki/README.md).
-- `content/`, `tools/build_public_guides.py`: isi panduan dan pembangunnya.
-- `panduan/`, `panduan-pemula/`, `quest/`, `raid/`, `download/`: halaman panduan dan unduhan.
-- `robots.txt`, `sitemap.xml`: pengaturan indeks mesin pencari.
-- `update_status.sh`: updater status, ranking publik, dan data item untuk server Linux.
-- `server_private/`: contoh konfigurasi dan bantuan pemasangan server. Folder ini tidak boleh dipublikasikan di document root.
+```text
+assets/
+wiki/
+creations.json
+enexia_sprites.js
+googled21725c4e973ac33.html
+index.html
+items_db.json
+items_map.json
+main.js
+mobs_db.json
+robots.txt
+sitemap.xml
+status.json
+style.css
+wiki_data.js
+```
 
-Repository berisi snapshot source dan aset web yang ada saat ini. Installer game, APK, arsip patch, folder pengujian patch, file backup, serta salinan deployment `website_core/` tidak disertakan. Folder `download/` di sini hanya berisi halaman web.
+Struktur di atas mengikuti folder live. README dan file konfigurasi Git hanya dokumentasi repository.
+
+Halaman panduan tambahan, folder `website_core`, paket client/installer, script administrasi server, serta source/tools build lokal yang tidak terpasang di VPS tidak disertakan. Backup `.bak` juga dikecualikan. Versi lokal sebelumnya tetap tersimpan pada riwayat Git.
 
 ## Preview lokal
 
-Gunakan Python 3 dari root repository:
+Dari root repository, jalankan Python 3:
 
 ```sh
 python -m http.server 8080
 ```
 
-Buka `http://localhost:8080/`. Halaman dan aset utama bisa diperiksa tanpa database game. Tautan eksternal dan fitur server tetap memakai layanan yang dirujuk source saat ini. URL Wiki tanpa ekstensi memerlukan aturan rewrite Nginx; untuk preview Python gunakan `wiki/index.html`, `wiki/maps.html`, dan halaman HTML lainnya.
+Buka `http://localhost:8080/`. Untuk halaman Wiki pada server preview sederhana gunakan `wiki/index.html`, `wiki/maps.html`, `wiki/monsters.html`, dan halaman `.html` lainnya. URL Wiki tanpa ekstensi pada website live menggunakan konfigurasi rewrite server yang tidak berada di document root ini.
 
-## Membangun halaman
+## Mengubah dan memasang
 
-Panduan publik:
+File halaman utama adalah `index.html`, `style.css`, dan `main.js`. Folder `wiki/` berisi HTML, data, dan aset yang benar-benar terpasang pada versi live; tidak perlu menjalankan tools build lokal untuk memakai snapshot ini.
 
-```sh
-python tools/build_public_guides.py
-```
+Untuk pemasangan manual, gunakan dua folder dan file publik pada struktur di atas. Jangan upload folder `.git`, file konfigurasi Git, atau README ke document root.
 
-Wiki:
+`status.json`, `items_db.json`, `creations.json`, dan `mobs_db.json` merupakan snapshot data saat pengambilan, bukan koneksi langsung ke database game. Pembaruan data di VPS tetap mengikuti updater server yang sudah ada di luar repository ini.
 
-```sh
-python wiki/tools/build.py
-```
-
-Kedua proses menggunakan standard library Python. Tools persiapan data tambahan di `wiki/tools/` dapat memerlukan Node.js, Pillow, renderer map, atau source game lokal; lihat README Wiki. Dump database game tidak disertakan.
-
-## Pemasangan
-
-Upload halaman publik dan aset sesuai struktur repository ke document root website. Halaman Wiki yang sudah dibangun ikut disertakan sehingga tidak perlu membangun ulang di VPS untuk menampilkan snapshot ini.
-
-Jangan menaruh `server_private/`, `update_status.sh`, tools pembangun, atau kredensial database di document root publik. Jalankan updater sebagai tugas server sesuai konfigurasi yang sudah digunakan. Buat konfigurasi MySQL lokal dari `server_private/my.cnf.example` dengan hak akses file yang sesuai; contoh tersebut hanya berisi placeholder password.
-
-Menambahkan source ke GitHub tidak memasang perubahan ke VPS dan tidak mengubah deployment website yang sedang berjalan. Repository ini belum mengatur deployment otomatis.
+Repository ini tidak mengatur deployment otomatis. Pembaruan GitHub tidak mengubah file pada VPS.

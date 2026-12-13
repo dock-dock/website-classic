@@ -1,6 +1,0 @@
-[client]
-host=127.0.0.1
-port=3306
-user=classic_web
-password=GANTI_PASSWORD_DATABASE
-database=classicDB
